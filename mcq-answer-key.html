@@ -1,0 +1,2834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML Fundamentals and Forms - MCQ Answer Key</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:820px;margin:30px auto;padding:0 15px;background:#f7f7f7;color:#222;line-height:1.5;}
+h1{color:#2f5d50;border-bottom:3px solid #2f5d50;padding-bottom:8px;margin-top:50px;}
+h2{color:#a3512b;margin-top:35px;font-size:19px;}
+.count{color:#888;font-size:14px;font-weight:normal;}
+.q-block{background:#fff;border:1px solid #ddd;border-radius:6px;padding:14px 18px;margin-bottom:14px;}
+.q-text{font-size:16px;margin-top:0;}
+.opts{list-style:none;padding-left:0;margin:10px 0;}
+.opts li{padding:6px 10px;margin:4px 0;border-radius:4px;background:#fafafa;border:1px solid #eee;font-family:Consolas,Menlo,monospace;font-size:14px;}
+.correct-opt{background:#e3f7e1 !important;border-color:#8fd18a !important;font-weight:bold;}
+.tag{background:#2f5d50;color:#fff;font-size:11px;padding:2px 6px;border-radius:3px;margin-left:6px;font-family:Arial,sans-serif;}
+.explain{font-size:14px;color:#555;margin-bottom:0;}
+.toc{background:#fff;border:1px solid #ccc;border-radius:8px;padding:20px 25px;margin-bottom:30px;}
+.toc h2{margin-top:0;color:#2f5d50;}
+.toc ul{line-height:1.9;}
+.toc a{color:#a3512b;text-decoration:none;}
+.toc a:hover{text-decoration:underline;}
+.subtitle{text-align:center;color:#666;}
+</style>
+</head>
+<body>
+<h1 style="text-align:center;border:none;">HTML Fundamentals &amp; Semantic HTML/Forms</h1>
+<p class="subtitle">Full MCQ Answer Key — 278 Questions</p>
+<div class="toc"><h2>Contents</h2><ul><li><a href="#unit1">Unit I — HTML Fundamentals</a><ul><li><a href="#unit1-topic-0">Internet &amp; Web Technologies Basics</a></li><li><a href="#unit1-topic-1">Client-Server Architecture</a></li><li><a href="#unit1-topic-2">HTML5 Fundamentals</a></li><li><a href="#unit1-topic-3">HTML Document Structure</a></li><li><a href="#unit1-topic-4">HTML Elements &amp; Attributes</a></li><li><a href="#unit1-topic-5">Text Formatting</a></li><li><a href="#unit1-topic-6">Lists</a></li><li><a href="#unit1-topic-7">Hyperlinks &amp; Images</a></li><li><a href="#unit1-topic-8">SVG Graphics</a></li><li><a href="#unit1-topic-9">Multimedia: Audio, Video &amp; Iframes</a></li><li><a href="#unit1-topic-10">SEO Fundamentals &amp; HTML Best Practices</a></li></ul></li><li><a href="#unit2">Unit II — Semantic HTML and Forms</a><ul><li><a href="#unit2-topic-0">Semantic HTML Elements</a></li><li><a href="#unit2-topic-1">Page Structure &amp; Layout</a></li><li><a href="#unit2-topic-2">Accessibility Fundamentals</a></li><li><a href="#unit2-topic-3">Forms &amp; Form Controls</a></li><li><a href="#unit2-topic-4">Input Types &amp; Attributes</a></li><li><a href="#unit2-topic-5">Form Validation Basics</a></li><li><a href="#unit2-topic-6">Tables &amp; Data Representation</a></li><li><a href="#unit2-topic-7">Accessibility Standards (WCAG/ARIA)</a></li><li><a href="#unit2-topic-8">Responsive Content Structuring</a></li></ul></li></ul></div>
+<h1 id="unit1">Unit I — HTML Fundamentals</h1>
+<h2 id="unit1-topic-0">Internet &amp; Web Technologies Basics <span class="count">(12 questions)</span></h2>
+<div class="q-block">
+  <p class="q-text"><strong>1.</strong> What does HTTP stand for?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) HyperText Transfer Protocol <span class="tag">correct</span></li>
+    <li class="">B) High Transfer Text Protocol</li>
+    <li class="">C) HyperText Transmission Process</li>
+    <li class="">D) Host Transfer Text Protocol</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> HTTP (HyperText Transfer Protocol) is the foundational protocol for transferring web pages and resources between client and server.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>2.</strong> What is the main difference between the Internet and the World Wide Web?</p>
+  <ul class="opts">
+    <li class="">A) They are exactly the same thing</li>
+    <li class="correct-opt">B) The Internet is the global network infrastructure; the Web is a service (documents/pages) that runs on top of it <span class="tag">correct</span></li>
+    <li class="">C) The Web is older than the Internet</li>
+    <li class="">D) The Internet only carries email, the Web carries everything else</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The Internet is the underlying physical/network infrastructure connecting computers globally, while the Web is one of many services (like email, FTP) that use that infrastructure.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>3.</strong> Which protocol is the secure, encrypted version of HTTP?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) HTTPS <span class="tag">correct</span></li>
+    <li class="">B) FTP</li>
+    <li class="">C) SMTP</li>
+    <li class="">D) HTTP2</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> HTTPS adds TLS/SSL encryption on top of HTTP, securing data in transit between browser and server.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>4.</strong> What does a URL primarily identify?</p>
+  <ul class="opts">
+    <li class="">A) A user's email address</li>
+    <li class="correct-opt">B) The location and means of accessing a resource on the web <span class="tag">correct</span></li>
+    <li class="">C) Only the file extension of a resource</li>
+    <li class="">D) A computer's MAC address</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> A URL (Uniform Resource Locator) specifies both the protocol and location needed to retrieve a specific resource.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>5.</strong> Which part of a URL is the 'protocol' or 'scheme'?</p>
+  <ul class="opts">
+    <li class="">A) The part after the domain, like /page.html</li>
+    <li class="correct-opt">B) https:// in https://example.com <span class="tag">correct</span></li>
+    <li class="">C) The domain name itself</li>
+    <li class="">D) The port number</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The scheme (e.g., https://, ftp://) tells the browser which protocol to use to communicate with the server.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>6.</strong> What is a domain name?</p>
+  <ul class="opts">
+    <li class="">A) A numeric IP address only</li>
+    <li class="correct-opt">B) A human-readable address that maps to a server's IP address via DNS <span class="tag">correct</span></li>
+    <li class="">C) The folder structure of a website</li>
+    <li class="">D) A type of web browser</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Domain names are human-friendly labels (like example.com) that DNS translates into the numeric IP addresses computers actually use to locate servers.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>7.</strong> What does DNS stand for and do?</p>
+  <ul class="opts">
+    <li class="">A) Domain Network Service — routes emails</li>
+    <li class="correct-opt">B) Domain Name System — translates domain names into IP addresses <span class="tag">correct</span></li>
+    <li class="">C) Data Network Security — encrypts web traffic</li>
+    <li class="">D) Digital Naming Standard — formats URLs</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> DNS (Domain Name System) acts like a phonebook, converting human-readable domain names into the IP addresses computers use to find each other.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>8.</strong> Which organization/body is primarily responsible for maintaining HTML and web standards?</p>
+  <ul class="opts">
+    <li class="">A) Microsoft</li>
+    <li class="correct-opt">B) W3C (World Wide Web Consortium) and WHATWG <span class="tag">correct</span></li>
+    <li class="">C) Google exclusively</li>
+    <li class="">D) ICANN</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The W3C and WHATWG (Web Hypertext Application Technology Working Group) collaboratively maintain and evolve HTML and related web standards.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>9.</strong> What is a web browser's primary role?</p>
+  <ul class="opts">
+    <li class="">A) To host websites</li>
+    <li class="correct-opt">B) To interpret and render HTML, CSS, and JavaScript into a visual, interactive page <span class="tag">correct</span></li>
+    <li class="">C) To register domain names</li>
+    <li class="">D) To store website source code permanently</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> A browser is a client application that requests, parses, and renders web resources (HTML/CSS/JS) for the user.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>10.</strong> Which of these is an example of a web server software?</p>
+  <ul class="opts">
+    <li class="">A) Google Chrome</li>
+    <li class="correct-opt">B) Apache HTTP Server <span class="tag">correct</span></li>
+    <li class="">C) Microsoft Word</li>
+    <li class="">D) Adobe Photoshop</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Apache (along with Nginx, IIS, etc.) is server software that listens for requests and serves web content; Chrome is a client-side browser, not a server.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>11.</strong> What is the purpose of an IP address?</p>
+  <ul class="opts">
+    <li class="">A) To style a webpage</li>
+    <li class="correct-opt">B) To uniquely identify a device on a network so data can be routed to it <span class="tag">correct</span></li>
+    <li class="">C) To encrypt website traffic</li>
+    <li class="">D) To store cookies</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> An IP address is a unique numerical identifier assigned to each device on a network, enabling data to be correctly routed to and from it.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>12.</strong> What does 'Web 2.0' generally refer to?</p>
+  <ul class="opts">
+    <li class="">A) The second version of HTML</li>
+    <li class="correct-opt">B) A shift toward user-generated content, interactivity, and social web applications <span class="tag">correct</span></li>
+    <li class="">C) A faster version of the Internet's physical cables</li>
+    <li class="">D) A deprecated web standard</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Web 2.0 describes the evolution of the web toward interactive, user-generated, and social platforms, as opposed to the mostly static 'read-only' Web 1.0.</p>
+</div>
+<h2 id="unit1-topic-1">Client-Server Architecture <span class="count">(10 questions)</span></h2>
+<div class="q-block">
+  <p class="q-text"><strong>13.</strong> In client-server architecture, what role does the 'client' play?</p>
+  <ul class="opts">
+    <li class="">A) It stores and serves all website files permanently</li>
+    <li class="correct-opt">B) It requests resources/services and displays them to the user <span class="tag">correct</span></li>
+    <li class="">C) It only manages databases</li>
+    <li class="">D) It has no role in typical web use</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The client (typically a browser) initiates requests to a server and renders the response for the user.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>14.</strong> What typically happens first when you type a URL and press Enter?</p>
+  <ul class="opts">
+    <li class="">A) The page renders instantly with no network activity</li>
+    <li class="correct-opt">B) The browser resolves the domain via DNS, then sends an HTTP request to the resolved server IP <span class="tag">correct</span></li>
+    <li class="">C) The server pushes data without any request</li>
+    <li class="">D) The URL is stored locally and never sent anywhere</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The browser first performs DNS resolution to find the server's IP, then sends an HTTP request to that server to fetch the resource.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>15.</strong> What is an HTTP request method used to retrieve data without sending a body?</p>
+  <ul class="opts">
+    <li class="">A) POST</li>
+    <li class="correct-opt">B) GET <span class="tag">correct</span></li>
+    <li class="">C) DELETE</li>
+    <li class="">D) PATCH</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> GET is used to retrieve/read resources and typically doesn't include a request body, unlike POST which sends data to the server.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>16.</strong> Which HTTP method is most commonly used to submit form data that creates or changes something on the server?</p>
+  <ul class="opts">
+    <li class="">A) GET</li>
+    <li class="">B) HEAD</li>
+    <li class="correct-opt">C) POST <span class="tag">correct</span></li>
+    <li class="">D) OPTIONS</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> POST is typically used to submit data intended to create or modify a resource on the server, and its data isn't appended to the URL.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>17.</strong> What is an HTTP status code in the 200 range generally indicate?</p>
+  <ul class="opts">
+    <li class="">A) Client error</li>
+    <li class="">B) Server error</li>
+    <li class="correct-opt">C) Success <span class="tag">correct</span></li>
+    <li class="">D) Redirection</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> 2xx status codes (like 200 OK) indicate the request was successfully received, understood, and processed.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>18.</strong> What does a 404 HTTP status code mean?</p>
+  <ul class="opts">
+    <li class="">A) Server error</li>
+    <li class="">B) Successful request</li>
+    <li class="correct-opt">C) Resource not found <span class="tag">correct</span></li>
+    <li class="">D) Redirect to another page</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> 404 Not Found means the server couldn't find the requested resource at that URL.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>19.</strong> What does a 500 status code generally indicate?</p>
+  <ul class="opts">
+    <li class="">A) The page loaded successfully</li>
+    <li class="correct-opt">B) A problem occurred on the server while processing the request <span class="tag">correct</span></li>
+    <li class="">C) The client sent a malformed request</li>
+    <li class="">D) The resource moved permanently</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> 5xx codes indicate server-side errors — the server failed to fulfill a valid request due to an internal problem.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>20.</strong> In a typical 3-tier web architecture, which tier handles business logic?</p>
+  <ul class="opts">
+    <li class="">A) Presentation tier (browser/UI)</li>
+    <li class="correct-opt">B) Application/logic tier (server-side code) <span class="tag">correct</span></li>
+    <li class="">C) Data tier (database)</li>
+    <li class="">D) There is no such tier</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The application/logic tier processes business rules and coordinates between the presentation layer and the data layer.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>21.</strong> What best describes 'client-side' versus 'server-side' processing?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) Client-side runs in the browser (e.g., JavaScript); server-side runs on the web server (e.g., PHP, Node.js) before sending a response <span class="tag">correct</span></li>
+    <li class="">B) They are interchangeable terms for the same thing</li>
+    <li class="">C) Client-side always means faster processing</li>
+    <li class="">D) Server-side code always runs in the browser too</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Client-side code executes in the user's browser after the page loads, while server-side code executes on the server before the response is even sent.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>22.</strong> What is the role of a database in client-server web architecture?</p>
+  <ul class="opts">
+    <li class="">A) It renders the final HTML directly to the user</li>
+    <li class="correct-opt">B) It persistently stores and retrieves data used by the server-side application <span class="tag">correct</span></li>
+    <li class="">C) It replaces the need for a web server</li>
+    <li class="">D) It only stores CSS files</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Databases store structured data that the server-side application queries and uses to generate dynamic responses for clients.</p>
+</div>
+<h2 id="unit1-topic-2">HTML5 Fundamentals <span class="count">(12 questions)</span></h2>
+<div class="q-block">
+  <p class="q-text"><strong>23.</strong> What does HTML stand for?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) HyperText Markup Language <span class="tag">correct</span></li>
+    <li class="">B) Home Tool Markup Language</li>
+    <li class="">C) HyperTransfer Markup Logic</li>
+    <li class="">D) HyperText Machine Language</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> HTML stands for HyperText Markup Language, the standard language for creating web pages.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>24.</strong> What is the correct doctype declaration for HTML5?</p>
+  <ul class="opts">
+    <li class="">A) &lt;!DOCTYPE html5&gt;</li>
+    <li class="">B) &lt;!DOCTYPE HTML PUBLIC&gt;</li>
+    <li class="correct-opt">C) &lt;!DOCTYPE html&gt; <span class="tag">correct</span></li>
+    <li class="">D) &lt;html5&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> HTML5 simplified the doctype to just &lt;!DOCTYPE html&gt;, unlike the long, versioned doctypes used in earlier HTML/XHTML versions.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>25.</strong> Which of these is a new structural/semantic element introduced in HTML5?</p>
+  <ul class="opts">
+    <li class="">A) &lt;div&gt;</li>
+    <li class="">B) &lt;span&gt;</li>
+    <li class="correct-opt">C) &lt;article&gt; <span class="tag">correct</span></li>
+    <li class="">D) &lt;font&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;article&gt;, along with &lt;section&gt;, &lt;nav&gt;, &lt;aside&gt;, &lt;header&gt;, and &lt;footer&gt;, was introduced in HTML5 to add semantic meaning to page structure.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>26.</strong> Which HTML5 element replaced the common practice of using &lt;div id="footer"&gt;?</p>
+  <ul class="opts">
+    <li class="">A) &lt;bottom&gt;</li>
+    <li class="correct-opt">B) &lt;footer&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;end&gt;</li>
+    <li class="">D) &lt;pagefoot&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> HTML5 introduced the native &lt;footer&gt; element as a semantic replacement for generic divs used to represent page/section footers.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>27.</strong> Which of these tags is deprecated/obsolete in HTML5?</p>
+  <ul class="opts">
+    <li class="">A) &lt;section&gt;</li>
+    <li class="correct-opt">B) &lt;font&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;article&gt;</li>
+    <li class="">D) &lt;figure&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;font&gt; was deprecated in favor of CSS for styling text; it's obsolete in HTML5.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>28.</strong> What is a key improvement HTML5 introduced for embedding video/audio?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) Native &lt;video&gt; and &lt;audio&gt; tags, removing the need for third-party plugins like Flash <span class="tag">correct</span></li>
+    <li class="">B) HTML5 removed all ability to embed media</li>
+    <li class="">C) It required Java applets for media</li>
+    <li class="">D) It only supported audio, not video</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> HTML5 introduced native &lt;video&gt; and &lt;audio&gt; elements, eliminating the earlier dependency on plugins like Flash for media playback.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>29.</strong> Which attribute is used to specify the character encoding of an HTML5 document?</p>
+  <ul class="opts">
+    <li class="">A) &lt;meta lang="UTF-8"&gt;</li>
+    <li class="">B) &lt;meta encoding="UTF-8"&gt;</li>
+    <li class="correct-opt">C) &lt;meta charset="UTF-8"&gt; <span class="tag">correct</span></li>
+    <li class="">D) &lt;meta type="UTF-8"&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The charset attribute on &lt;meta&gt; declares the document's character encoding, typically UTF-8 in modern HTML5 pages.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>30.</strong> Which HTML5 API allows web pages to store data locally in the browser without cookies?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) Web Storage API (localStorage/sessionStorage) <span class="tag">correct</span></li>
+    <li class="">B) FTP API</li>
+    <li class="">C) DNS API</li>
+    <li class="">D) SMTP API</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The Web Storage API introduced localStorage and sessionStorage, letting sites store key-value data directly in the browser.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>31.</strong> Which HTML5 element is used for drawing graphics via JavaScript?</p>
+  <ul class="opts">
+    <li class="">A) &lt;svg&gt; only</li>
+    <li class="correct-opt">B) &lt;canvas&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;draw&gt;</li>
+    <li class="">D) &lt;graphics&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;canvas&gt; provides a scriptable bitmap drawing surface, a key HTML5 addition for dynamic graphics.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>32.</strong> Is HTML5 case-sensitive regarding tag names, e.g. &lt;DIV&gt; vs &lt;div&gt;?</p>
+  <ul class="opts">
+    <li class="">A) Yes, tags must always be lowercase or the page fails to load</li>
+    <li class="correct-opt">B) No, HTML tag names are not case-sensitive, though lowercase is the conventional best practice <span class="tag">correct</span></li>
+    <li class="">C) Only attribute names are case-sensitive, not tags</li>
+    <li class="">D) Only true in XHTML, not HTML5</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> HTML5 tag names are not case-sensitive (unlike XML/XHTML), though writing them in lowercase is the widely followed convention.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>33.</strong> Which of the following is NOT a valid reason HTML5 was developed?</p>
+  <ul class="opts">
+    <li class="">A) To support modern web applications with native APIs</li>
+    <li class="">B) To provide better semantic structure for accessibility and SEO</li>
+    <li class="correct-opt">C) To remove the need for CSS entirely <span class="tag">correct</span></li>
+    <li class="">D) To reduce reliance on third-party plugins for media</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> HTML5 did not aim to remove CSS — CSS remains essential for styling; HTML5 focused on semantics, APIs, and native media support.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>34.</strong> Which HTML5 input type is specifically designed for capturing a color value via a color picker?</p>
+  <ul class="opts">
+    <li class="">A) &lt;input type="colour"&gt;</li>
+    <li class="correct-opt">B) &lt;input type="color"&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;input type="pick"&gt;</li>
+    <li class="">D) &lt;input type="hue"&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> type="color" (American spelling) renders a native color-picker input introduced in HTML5.</p>
+</div>
+<h2 id="unit1-topic-3">HTML Document Structure <span class="count">(12 questions)</span></h2>
+<div class="q-block">
+  <p class="q-text"><strong>35.</strong> Which tag must be the very first tag in an HTML5 document (before &lt;html&gt;)?</p>
+  <ul class="opts">
+    <li class="">A) &lt;head&gt;</li>
+    <li class="correct-opt">B) &lt;!DOCTYPE html&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;title&gt;</li>
+    <li class="">D) &lt;body&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The doctype declaration must appear first, before the &lt;html&gt; root element, to tell the browser to render in standards mode.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>36.</strong> Which element is the root element that wraps all content in an HTML document?</p>
+  <ul class="opts">
+    <li class="">A) &lt;body&gt;</li>
+    <li class="">B) &lt;head&gt;</li>
+    <li class="correct-opt">C) &lt;html&gt; <span class="tag">correct</span></li>
+    <li class="">D) &lt;root&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;html&gt; is the root element containing both &lt;head&gt; and &lt;body&gt;.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>37.</strong> What is contained inside the &lt;head&gt; section of a document?</p>
+  <ul class="opts">
+    <li class="">A) Only the visible page content</li>
+    <li class="correct-opt">B) Metadata such as title, character set, and linked stylesheets — not visible content <span class="tag">correct</span></li>
+    <li class="">C) Only images</li>
+    <li class="">D) The navigation menu visible on the page</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;head&gt; holds metadata and resource links (title, meta tags, CSS, etc.) that aren't directly rendered as visible page content.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>38.</strong> Which element defines the text shown in a browser's tab?</p>
+  <ul class="opts">
+    <li class="">A) &lt;head&gt;</li>
+    <li class="correct-opt">B) &lt;title&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;meta&gt;</li>
+    <li class="">D) &lt;caption&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;title&gt; sets the text displayed in the browser's tab and used as the default bookmark name.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>39.</strong> What does the lang attribute on the &lt;html&gt; tag specify?</p>
+  <ul class="opts">
+    <li class="">A) The programming language used in scripts</li>
+    <li class="correct-opt">B) The primary language of the document's content <span class="tag">correct</span></li>
+    <li class="">C) The location of the linked CSS file</li>
+    <li class="">D) The character encoding</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> lang="en" (for example) declares the document's primary language, aiding accessibility tools, search engines, and browser features like translation.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>40.</strong> Where should the meta viewport tag typically be placed for responsive design?</p>
+  <ul class="opts">
+    <li class="">A) Inside &lt;body&gt;, right before closing tag</li>
+    <li class="correct-opt">B) Inside &lt;head&gt; <span class="tag">correct</span></li>
+    <li class="">C) Inside &lt;footer&gt;</li>
+    <li class="">D) It doesn't matter, any location works identically</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The viewport meta tag belongs in &lt;head&gt; and controls how the page scales/sizes on mobile devices; placing it elsewhere is invalid.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>41.</strong> Which meta tag configures the responsive viewport scaling commonly used for mobile-friendly pages?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt; <span class="tag">correct</span></li>
+    <li class="">B) &lt;meta name="mobile" content="true"&gt;</li>
+    <li class="">C) &lt;meta charset="viewport"&gt;</li>
+    <li class="">D) &lt;meta responsive="true"&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> This standard viewport meta tag tells mobile browsers to match the page width to the device's screen width and set the initial zoom level.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>42.</strong> Can a valid HTML5 document have more than one &lt;body&gt; element?</p>
+  <ul class="opts">
+    <li class="">A) Yes, unlimited bodies are allowed</li>
+    <li class="correct-opt">B) No — a document can only have exactly one &lt;body&gt; element <span class="tag">correct</span></li>
+    <li class="">C) Yes, but only two maximum</li>
+    <li class="">D) Only in XHTML</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> An HTML document must have exactly one &lt;body&gt; element containing all visible content.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>43.</strong> What is the purpose of comments in HTML, written as &lt;!-- comment --&gt;?</p>
+  <ul class="opts">
+    <li class="">A) They are executed as JavaScript</li>
+    <li class="correct-opt">B) They are notes for developers and are ignored by the browser during rendering <span class="tag">correct</span></li>
+    <li class="">C) They change the page's character encoding</li>
+    <li class="">D) They are required in every HTML file</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> HTML comments are not rendered or executed; they exist purely to leave notes within the source code for developers.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>44.</strong> Which best describes 'whitespace collapsing' behavior in HTML rendering?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) Multiple spaces/line breaks in source code are collapsed into a single space when rendered (except inside &lt;pre&gt;) <span class="tag">correct</span></li>
+    <li class="">B) HTML never collapses any whitespace</li>
+    <li class="">C) All whitespace is always removed entirely</li>
+    <li class="">D) Whitespace only collapses inside &lt;script&gt; tags</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> By default, browsers collapse consecutive whitespace characters into a single space in rendered output, except within &lt;pre&gt;, which preserves it exactly.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>45.</strong> Is it valid to omit the &lt;html&gt;, &lt;head&gt;, or &lt;body&gt; tags and still have a browser render the page?</p>
+  <ul class="opts">
+    <li class="">A) No, browsers refuse to render without them</li>
+    <li class="correct-opt">B) Yes — browsers apply an implicit parsing algorithm that inserts these tags even if omitted from the source, though omitting them is not best practice <span class="tag">correct</span></li>
+    <li class="">C) Only &lt;body&gt; can be omitted, not the others</li>
+    <li class="">D) This causes the page to display as plain text only</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> HTML's parsing algorithm is forgiving and will implicitly construct &lt;html&gt;, &lt;head&gt;, and &lt;body&gt; even if missing from the source, though explicitly including them is recommended best practice.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>46.</strong> What is the correct nesting order of core structural tags?</p>
+  <ul class="opts">
+    <li class="">A) &lt;body&gt; containing &lt;html&gt; containing &lt;head&gt;</li>
+    <li class="correct-opt">B) &lt;html&gt; containing &lt;head&gt; then &lt;body&gt; as siblings <span class="tag">correct</span></li>
+    <li class="">C) &lt;head&gt; containing both &lt;html&gt; and &lt;body&gt;</li>
+    <li class="">D) There is no defined nesting order</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The correct structure is &lt;html&gt; as root, containing &lt;head&gt; first, followed by &lt;body&gt; as its sibling.</p>
+</div>
+<h2 id="unit1-topic-4">HTML Elements &amp; Attributes <span class="count">(14 questions)</span></h2>
+<div class="q-block">
+  <p class="q-text"><strong>47.</strong> What is the difference between an HTML 'element' and a 'tag'?</p>
+  <ul class="opts">
+    <li class="">A) They are exactly the same with no distinction</li>
+    <li class="correct-opt">B) A tag is the markup notation (like &lt;p&gt;); an element includes the tags plus their content, e.g. &lt;p&gt;Hello&lt;/p&gt; <span class="tag">correct</span></li>
+    <li class="">C) An element is only the closing tag</li>
+    <li class="">D) A tag can only be used once per page</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Technically, a 'tag' refers to the markup syntax itself, while an 'element' encompasses the opening tag, content, and closing tag together.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>48.</strong> Which of these is an example of a 'void' (self-closing, no content) element?</p>
+  <ul class="opts">
+    <li class="">A) &lt;p&gt;</li>
+    <li class="">B) &lt;div&gt;</li>
+    <li class="correct-opt">C) &lt;br&gt; <span class="tag">correct</span></li>
+    <li class="">D) &lt;span&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;br&gt; is a void element — it has no closing tag and cannot contain content, unlike container elements like &lt;p&gt; or &lt;div&gt;.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>49.</strong> What is the correct syntax for an HTML attribute?</p>
+  <ul class="opts">
+    <li class="">A) attributename:value</li>
+    <li class="">B) attributename=value (unquoted required)</li>
+    <li class="correct-opt">C) attributename="value" <span class="tag">correct</span></li>
+    <li class="">D) attribute-&gt;value</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Standard HTML attribute syntax uses name="value", with the value wrapped in quotes (single or double) as best practice.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>50.</strong> Which attribute is considered a 'global attribute', usable on virtually any HTML element?</p>
+  <ul class="opts">
+    <li class="">A) href</li>
+    <li class="">B) src</li>
+    <li class="correct-opt">C) class <span class="tag">correct</span></li>
+    <li class="">D) alt</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> class (along with id, style, title, lang, data-*, etc.) is a global attribute applicable to nearly all HTML elements, unlike href which is specific to certain elements.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>51.</strong> What is the purpose of the id attribute?</p>
+  <ul class="opts">
+    <li class="">A) To apply CSS styles to multiple elements at once</li>
+    <li class="correct-opt">B) To uniquely identify a single element within the page <span class="tag">correct</span></li>
+    <li class="">C) To define the element's text content</li>
+    <li class="">D) To set an element's default value</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> id must be unique per page and is used to specifically target one element (for CSS, JavaScript, or fragment links), unlike class which can apply to many elements.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>52.</strong> Can the same id value be used on multiple elements in one page?</p>
+  <ul class="opts">
+    <li class="">A) Yes, freely</li>
+    <li class="correct-opt">B) No — id values must be unique within a single document <span class="tag">correct</span></li>
+    <li class="">C) Yes, but only twice maximum</li>
+    <li class="">D) Only if they're in different sections</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> id values must be unique across the entire document; duplicating them is invalid HTML and can break JavaScript/CSS targeting.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>53.</strong> Can the same class value be applied to multiple elements on a page?</p>
+  <ul class="opts">
+    <li class="">A) No, class must be unique like id</li>
+    <li class="correct-opt">B) Yes — class is designed to group multiple elements sharing common styling or behavior <span class="tag">correct</span></li>
+    <li class="">C) Only if they are the same tag type</li>
+    <li class="">D) Only within the same parent container</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Unlike id, class is explicitly designed to be reused across many elements to apply shared styles or JavaScript behavior.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>54.</strong> What does the data-* attribute prefix allow you to do?</p>
+  <ul class="opts">
+    <li class="">A) Style elements directly without CSS</li>
+    <li class="correct-opt">B) Create custom, non-standard attributes to store extra data on elements, accessible via JavaScript <span class="tag">correct</span></li>
+    <li class="">C) Define a new HTML tag</li>
+    <li class="">D) Encrypt the element's content</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> data-* attributes let developers embed custom data on HTML elements without violating HTML validity, retrievable in JS via dataset.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>55.</strong> What is a 'boolean attribute' in HTML, e.g. disabled or checked?</p>
+  <ul class="opts">
+    <li class="">A) An attribute that must be set to true or false explicitly, like disabled="true"</li>
+    <li class="correct-opt">B) An attribute whose mere presence (regardless of value) means true, and whose absence means false <span class="tag">correct</span></li>
+    <li class="">C) An attribute only usable inside &lt;script&gt;</li>
+    <li class="">D) An attribute that toggles between two colors</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Boolean attributes like disabled or checked are true simply by being present in the markup, regardless of any value assigned to them; omitting them means false.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>56.</strong> Which of the following correctly disables an input field using a boolean attribute?</p>
+  <ul class="opts">
+    <li class="">A) &lt;input disabled="false"&gt;</li>
+    <li class="correct-opt">B) &lt;input disabled&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;input disable="yes"&gt;</li>
+    <li class="">D) &lt;input active="false"&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Simply including the boolean attribute disabled (with or without a value) disables the field; there's no need for disabled="true".</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>57.</strong> What is the difference between the title attribute and the alt attribute?</p>
+  <ul class="opts">
+    <li class="">A) They are identical in function</li>
+    <li class="correct-opt">B) title shows a tooltip on hover for any element; alt provides fallback/accessible text specifically for images (and is required for meaningful images) <span class="tag">correct</span></li>
+    <li class="">C) alt is for tooltips; title is for images</li>
+    <li class="">D) Neither has any visible effect</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> title is a global attribute that shows a tooltip on hover on virtually any element, while alt is specific to elements like &lt;img&gt; and describes the image content for accessibility/fallback.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>58.</strong> Which attribute would you use to make an element non-editable but still submitted with a form (on an input)?</p>
+  <ul class="opts">
+    <li class="">A) disabled</li>
+    <li class="correct-opt">B) readonly <span class="tag">correct</span></li>
+    <li class="">C) hidden</li>
+    <li class="">D) locked</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> readonly prevents user editing but still includes the field's value in form submission, unlike disabled which excludes it entirely.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>59.</strong> What happens if you use an attribute that doesn't exist for a given element, e.g. &lt;p href="x"&gt;?</p>
+  <ul class="opts">
+    <li class="">A) Browser crashes immediately</li>
+    <li class="correct-opt">B) Browsers generally ignore unrecognized/invalid attributes without crashing, though it's invalid HTML <span class="tag">correct</span></li>
+    <li class="">C) It's automatically converted into a valid attribute</li>
+    <li class="">D) The page becomes unreadable</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Browsers are lenient and typically just ignore attributes that don't apply to a given element, rather than failing to render the page.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>60.</strong> Is HTML attribute order (e.g., class before id, or vice versa) significant to how the browser interprets an element?</p>
+  <ul class="opts">
+    <li class="">A) Yes, order changes rendering behavior</li>
+    <li class="correct-opt">B) No — attribute order within a tag does not affect how the browser interprets or renders the element <span class="tag">correct</span></li>
+    <li class="">C) Yes, but only for form elements</li>
+    <li class="">D) Only significant in XHTML</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The order in which attributes are written inside a tag has no effect on parsing or rendering; browsers process them regardless of sequence.</p>
+</div>
+<h2 id="unit1-topic-5">Text Formatting <span class="count">(14 questions)</span></h2>
+<div class="q-block">
+  <p class="q-text"><strong>61.</strong> Which tag makes text bold with strong semantic importance?</p>
+  <ul class="opts">
+    <li class="">A) &lt;b&gt;</li>
+    <li class="correct-opt">B) &lt;strong&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;bold&gt;</li>
+    <li class="">D) &lt;i&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;strong&gt; indicates strong importance and is typically rendered bold, carrying semantic weight unlike the purely visual &lt;b&gt;.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>62.</strong> Which tag is used purely for visual bold styling with no semantic meaning?</p>
+  <ul class="opts">
+    <li class="">A) &lt;strong&gt;</li>
+    <li class="correct-opt">B) &lt;b&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;em&gt;</li>
+    <li class="">D) &lt;mark&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;b&gt; applies bold styling without implying any added importance, unlike &lt;strong&gt;.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>63.</strong> Which tag conveys emphasis, typically rendered in italics?</p>
+  <ul class="opts">
+    <li class="">A) &lt;i&gt;</li>
+    <li class="correct-opt">B) &lt;em&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;mark&gt;</li>
+    <li class="">D) &lt;u&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;em&gt; semantically marks emphasized text, generally rendered italic by default.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>64.</strong> Which tag is purely for italic styling without semantic emphasis?</p>
+  <ul class="opts">
+    <li class="">A) &lt;em&gt;</li>
+    <li class="correct-opt">B) &lt;i&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;strong&gt;</li>
+    <li class="">D) &lt;small&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;i&gt; is used for stylistically offset text (like technical terms) rendered italic, without implying emphasis.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>65.</strong> Which tag highlights text for reference, like using a highlighter pen?</p>
+  <ul class="opts">
+    <li class="">A) &lt;em&gt;</li>
+    <li class="correct-opt">B) &lt;mark&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;strong&gt;</li>
+    <li class="">D) &lt;u&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;mark&gt; highlights text, typically rendered with a yellow background by default.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>66.</strong> Which tag represents deleted content, typically shown with a strikethrough?</p>
+  <ul class="opts">
+    <li class="">A) &lt;s&gt;</li>
+    <li class="correct-opt">B) &lt;del&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;strike&gt;</li>
+    <li class="">D) &lt;remove&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;del&gt; semantically marks deleted content; &lt;s&gt; is similar but represents content that is no longer accurate/relevant rather than a tracked deletion.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>67.</strong> Which tag represents inserted content, typically shown underlined?</p>
+  <ul class="opts">
+    <li class="">A) &lt;add&gt;</li>
+    <li class="correct-opt">B) &lt;ins&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;new&gt;</li>
+    <li class="">D) &lt;insert&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;ins&gt; semantically marks inserted content, rendered underlined by default.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>68.</strong> Which tag creates subscript text, positioned below the baseline?</p>
+  <ul class="opts">
+    <li class="">A) &lt;sup&gt;</li>
+    <li class="correct-opt">B) &lt;sub&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;low&gt;</li>
+    <li class="">D) &lt;small&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;sub&gt; lowers text below the normal line, commonly used for chemical formulas like H2O.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>69.</strong> Which tag creates superscript text, positioned above the baseline?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) &lt;sup&gt; <span class="tag">correct</span></li>
+    <li class="">B) &lt;sub&gt;</li>
+    <li class="">C) &lt;top&gt;</li>
+    <li class="">D) &lt;high&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;sup&gt; raises text above the normal line, commonly used for exponents like x2.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>70.</strong> Which tag is used to denote a short inline quotation, with browsers auto-adding quote marks?</p>
+  <ul class="opts">
+    <li class="">A) &lt;quote&gt;</li>
+    <li class="">B) &lt;blockquote&gt;</li>
+    <li class="correct-opt">C) &lt;q&gt; <span class="tag">correct</span></li>
+    <li class="">D) &lt;cite&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;q&gt; is for short inline quotations; browsers automatically render surrounding quotation marks.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>71.</strong> Which tag is used for longer, block-level quotations set apart from surrounding text?</p>
+  <ul class="opts">
+    <li class="">A) &lt;q&gt;</li>
+    <li class="correct-opt">B) &lt;blockquote&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;cite&gt;</li>
+    <li class="">D) &lt;quote&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;blockquote&gt; is used for extended quotations, typically indented and displayed as its own block.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>72.</strong> Which tag marks the title of a creative work, like a book or film?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) &lt;cite&gt; <span class="tag">correct</span></li>
+    <li class="">B) &lt;title&gt;</li>
+    <li class="">C) &lt;dfn&gt;</li>
+    <li class="">D) &lt;q&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;cite&gt; references the title of a creative work being cited, such as a book, movie, or song.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>73.</strong> Which tag is used to mark the defining instance of a term within a sentence?</p>
+  <ul class="opts">
+    <li class="">A) &lt;term&gt;</li>
+    <li class="correct-opt">B) &lt;dfn&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;define&gt;</li>
+    <li class="">D) &lt;abbr&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;dfn&gt; marks the specific point in text where a term is being defined.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>74.</strong> Which attribute on &lt;abbr&gt; displays the expanded form of an abbreviation on hover?</p>
+  <ul class="opts">
+    <li class="">A) full</li>
+    <li class="">B) expand</li>
+    <li class="correct-opt">C) title <span class="tag">correct</span></li>
+    <li class="">D) alt</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The title attribute on &lt;abbr&gt; holds the full expansion, shown as a tooltip when the user hovers over the abbreviation.</p>
+</div>
+<h2 id="unit1-topic-6">Lists <span class="count">(12 questions)</span></h2>
+<div class="q-block">
+  <p class="q-text"><strong>75.</strong> Which tag creates an unordered (bulleted) list?</p>
+  <ul class="opts">
+    <li class="">A) &lt;ol&gt;</li>
+    <li class="correct-opt">B) &lt;ul&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;list&gt;</li>
+    <li class="">D) &lt;dl&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;ul&gt; creates an unordered list, rendered with bullet markers by default.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>76.</strong> Which tag creates an ordered (numbered) list?</p>
+  <ul class="opts">
+    <li class="">A) &lt;ul&gt;</li>
+    <li class="correct-opt">B) &lt;ol&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;nl&gt;</li>
+    <li class="">D) &lt;li&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;ol&gt; creates an ordered list, rendered with numbers by default.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>77.</strong> Which tag defines an individual list item, used inside both &lt;ul&gt; and &lt;ol&gt;?</p>
+  <ul class="opts">
+    <li class="">A) &lt;item&gt;</li>
+    <li class="correct-opt">B) &lt;li&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;dt&gt;</li>
+    <li class="">D) &lt;point&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;li&gt; represents a single list item and is valid inside &lt;ul&gt;, &lt;ol&gt;, or &lt;menu&gt;.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>78.</strong> Which tags together form a description list?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) &lt;dl&gt;, &lt;dt&gt;, &lt;dd&gt; <span class="tag">correct</span></li>
+    <li class="">B) &lt;ul&gt;, &lt;li&gt;, &lt;dt&gt;</li>
+    <li class="">C) &lt;list&gt;, &lt;term&gt;, &lt;desc&gt;</li>
+    <li class="">D) &lt;ol&gt;, &lt;dt&gt;, &lt;dd&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;dl&gt; is the description list container, &lt;dt&gt; holds the term, and &lt;dd&gt; holds its definition/description.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>79.</strong> What does the reversed attribute do on an &lt;ol&gt;?</p>
+  <ul class="opts">
+    <li class="">A) Reverses the physical order of list items in the DOM</li>
+    <li class="correct-opt">B) Reverses only the counting direction (numbers count down) while item order in the DOM stays the same <span class="tag">correct</span></li>
+    <li class="">C) Removes numbering entirely</li>
+    <li class="">D) Converts the list to unordered</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> reversed only changes the direction numbers count in; it does not physically reorder the &lt;li&gt; elements.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>80.</strong> What does the start attribute do on an &lt;ol&gt;?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) Sets the starting number for the list <span class="tag">correct</span></li>
+    <li class="">B) Sets the starting color</li>
+    <li class="">C) Sets which browser can render the list</li>
+    <li class="">D) Has no effect in HTML5</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> start defines the number the list begins counting from, e.g. start="5" begins at 5.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>81.</strong> Which type value on &lt;ol&gt; produces lowercase Roman numerals (i, ii, iii)?</p>
+  <ul class="opts">
+    <li class="">A) type="I"</li>
+    <li class="correct-opt">B) type="i" <span class="tag">correct</span></li>
+    <li class="">C) type="a"</li>
+    <li class="">D) type="1"</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Lowercase 'i' produces lowercase Roman numerals, while uppercase 'I' produces uppercase Roman numerals.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>82.</strong> What is the effect of the value attribute placed on an individual &lt;li&gt; inside an &lt;ol&gt;?</p>
+  <ul class="opts">
+    <li class="">A) No effect inside ol</li>
+    <li class="correct-opt">B) Overrides that item's number, and subsequent items continue counting from there <span class="tag">correct</span></li>
+    <li class="">C) Only works with ul</li>
+    <li class="">D) Deletes the item</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> value sets a specific number for that list item, and following items without a value continue incrementing from that point.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>83.</strong> By default, how do nested &lt;ul&gt; lists typically render bullet style across 3 levels of depth?</p>
+  <ul class="opts">
+    <li class="">A) All three levels use the same bullet (disc)</li>
+    <li class="correct-opt">B) Disc, then circle, then square <span class="tag">correct</span></li>
+    <li class="">C) Square, then circle, then disc</li>
+    <li class="">D) Numbers are used instead of bullets at deeper levels</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Default browser stylesheets cycle bullet styles for nested unordered lists: disc → circle → square by nesting depth.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>84.</strong> Where must a nested list be placed to be properly nested under a specific parent list item?</p>
+  <ul class="opts">
+    <li class="">A) Directly inside the &lt;ul&gt; or &lt;ol&gt; without a wrapping &lt;li&gt;</li>
+    <li class="correct-opt">B) Inside the &lt;li&gt; of the item it should be nested under <span class="tag">correct</span></li>
+    <li class="">C) Immediately before the parent list</li>
+    <li class="">D) It cannot be nested at all</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> A properly nested sub-list must be placed inside the &lt;li&gt; element of the item it's logically under, not as a sibling of the parent list itself.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>85.</strong> Can a description list (&lt;dl&gt;) have multiple &lt;dd&gt; elements following a single &lt;dt&gt;?</p>
+  <ul class="opts">
+    <li class="">A) No, only one dd is allowed per dt</li>
+    <li class="correct-opt">B) Yes — multiple dd elements represent multiple definitions/descriptions for that one term <span class="tag">correct</span></li>
+    <li class="">C) Only if wrapped in a ul</li>
+    <li class="">D) This is invalid and browsers reject it</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> A single &lt;dt&gt; can be followed by multiple &lt;dd&gt; elements, each representing an alternate description for that term.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>86.</strong> Which CSS property (not an HTML attribute) is used to remove bullet/number markers from a list?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) list-style-type: none; <span class="tag">correct</span></li>
+    <li class="">B) display: none;</li>
+    <li class="">C) marker: none;</li>
+    <li class="">D) bullet: none;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> list-style-type: none removes the visual marker while the list remains semantically a list, unlike display:none which hides it entirely.</p>
+</div>
+<h2 id="unit1-topic-7">Hyperlinks &amp; Images <span class="count">(16 questions)</span></h2>
+<div class="q-block">
+  <p class="q-text"><strong>87.</strong> Which tag creates a hyperlink in HTML?</p>
+  <ul class="opts">
+    <li class="">A) &lt;link&gt;</li>
+    <li class="correct-opt">B) &lt;a&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;href&gt;</li>
+    <li class="">D) &lt;hyperlink&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The anchor tag &lt;a&gt;, combined with the href attribute, creates a clickable hyperlink.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>88.</strong> Which attribute of &lt;a&gt; specifies the link's destination URL?</p>
+  <ul class="opts">
+    <li class="">A) src</li>
+    <li class="correct-opt">B) href <span class="tag">correct</span></li>
+    <li class="">C) link</li>
+    <li class="">D) target</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> href holds the destination URL or resource the link points to.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>89.</strong> Which target value opens a link in a new browser tab or window?</p>
+  <ul class="opts">
+    <li class="">A) _self</li>
+    <li class="">B) _top</li>
+    <li class="correct-opt">C) _blank <span class="tag">correct</span></li>
+    <li class="">D) _parent</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> target="_blank" opens the link in a new, unnamed browsing context (tab or window).</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>90.</strong> What is the default value of the target attribute if not specified?</p>
+  <ul class="opts">
+    <li class="">A) _blank</li>
+    <li class="correct-opt">B) _self (same tab/window) <span class="tag">correct</span></li>
+    <li class="">C) _top</li>
+    <li class="">D) _new</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Without a target attribute, links default to _self, opening in the same browsing context.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>91.</strong> What security/privacy risk does rel="noopener" mitigate when used with target="_blank"?</p>
+  <ul class="opts">
+    <li class="">A) SQL injection</li>
+    <li class="correct-opt">B) Tab-nabbing, where the new page could access and manipulate the opening page via window.opener <span class="tag">correct</span></li>
+    <li class="">C) Cross-site scripting entirely</li>
+    <li class="">D) Denial of service attacks</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> rel="noopener" prevents the newly opened page from getting a JavaScript reference back to the original page via window.opener, closing a known security gap.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>92.</strong> Which attribute embeds an image into an HTML page?</p>
+  <ul class="opts">
+    <li class="">A) href on &lt;img&gt;</li>
+    <li class="correct-opt">B) src on &lt;img&gt; <span class="tag">correct</span></li>
+    <li class="">C) link on &lt;img&gt;</li>
+    <li class="">D) source on &lt;img&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The src attribute on &lt;img&gt; specifies the path/URL to the image file to display.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>93.</strong> Why is the alt attribute important on &lt;img&gt; tags?</p>
+  <ul class="opts">
+    <li class="">A) It sets the image's file size</li>
+    <li class="correct-opt">B) It provides alternative text for accessibility (screen readers) and displays if the image fails to load <span class="tag">correct</span></li>
+    <li class="">C) It compresses the image</li>
+    <li class="">D) It sets the image's border color</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> alt text is read aloud by screen readers and shown as fallback if the image can't load, making it essential for accessibility and SEO.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>94.</strong> Which tags together associate an image with a visible caption?</p>
+  <ul class="opts">
+    <li class="">A) &lt;img&gt; and &lt;caption&gt;</li>
+    <li class="correct-opt">B) &lt;figure&gt; and &lt;figcaption&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;image&gt; and &lt;desc&gt;</li>
+    <li class="">D) &lt;picture&gt; and &lt;label&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;figure&gt; wraps the image content, and &lt;figcaption&gt; (nested inside it) provides the caption text.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>95.</strong> What does the &lt;picture&gt; element allow you to do that plain &lt;img&gt; cannot alone?</p>
+  <ul class="opts">
+    <li class="">A) Nothing different</li>
+    <li class="correct-opt">B) Provide multiple image sources so the browser picks the best one based on screen size/format support <span class="tag">correct</span></li>
+    <li class="">C) Automatically compress images</li>
+    <li class="">D) Add captions directly</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;picture&gt;, using nested &lt;source&gt; elements, lets the browser choose between different image files based on conditions like viewport width or supported formats.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>96.</strong> Which attribute lets an &lt;img&gt; tag offer multiple image resolutions for the browser to choose from, without needing &lt;picture&gt;?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) srcset <span class="tag">correct</span></li>
+    <li class="">B) sources</li>
+    <li class="">C) resolution</li>
+    <li class="">D) multi-src</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The srcset attribute on &lt;img&gt; itself (combined with sizes) lets the browser natively pick the best-fit image resolution.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>97.</strong> What happens if an &lt;img&gt; tag has a broken src and no alt attribute?</p>
+  <ul class="opts">
+    <li class="">A) Nothing renders at all, completely invisible</li>
+    <li class="correct-opt">B) Most browsers show a broken image icon, sometimes with the file path as fallback text <span class="tag">correct</span></li>
+    <li class="">C) The page fails to load entirely</li>
+    <li class="">D) It's automatically replaced with a placeholder image from the browser's cache</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Without alt text, a broken image typically still shows a small broken-image icon in most browsers, sometimes alongside the raw file path.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>98.</strong> Which link creates a jump to a specific section within the same page, targeting an element with id="section2"?</p>
+  <ul class="opts">
+    <li class="">A) &lt;a href="section2"&gt;</li>
+    <li class="correct-opt">B) &lt;a href="#section2"&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;a href="id=section2"&gt;</li>
+    <li class="">D) &lt;a href="/section2"&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> A hash (#) followed by the target element's id creates an in-page anchor link that scrolls to that element.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>99.</strong> What is the correct syntax for a mailto link that opens the user's email client addressed to someone?</p>
+  <ul class="opts">
+    <li class="">A) &lt;a href="email:test@example.com"&gt;</li>
+    <li class="correct-opt">B) &lt;a href="mailto:test@example.com"&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;a mail="test@example.com"&gt;</li>
+    <li class="">D) &lt;a href="mail-to:test@example.com"&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The mailto: scheme in an href triggers the browser to open the default email client with that address pre-filled.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>100.</strong> What does the download attribute on an &lt;a&gt; tag do?</p>
+  <ul class="opts">
+    <li class="">A) Downloads the entire webpage</li>
+    <li class="correct-opt">B) Prompts the browser to download the linked file rather than navigate to/display it <span class="tag">correct</span></li>
+    <li class="">C) Compresses the linked file</li>
+    <li class="">D) Has no effect in modern browsers</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The download attribute tells the browser to save the linked resource to disk instead of opening/navigating to it.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>101.</strong> Which attribute on &lt;img&gt; helps prevent layout shift by reserving space before the image loads?</p>
+  <ul class="opts">
+    <li class="">A) alt</li>
+    <li class="correct-opt">B) width and height attributes <span class="tag">correct</span></li>
+    <li class="">C) loading</li>
+    <li class="">D) srcset</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Explicitly specifying width and height (even if also styled via CSS) lets the browser reserve the correct space before the image finishes loading, reducing layout shift.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>102.</strong> What does loading="lazy" on an &lt;img&gt; tag achieve?</p>
+  <ul class="opts">
+    <li class="">A) Forces the image to load immediately at high priority</li>
+    <li class="correct-opt">B) Defers loading the image until it's near the visible viewport, improving initial page load performance <span class="tag">correct</span></li>
+    <li class="">C) Reduces the image's file size automatically</li>
+    <li class="">D) Disables the image until clicked</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> loading="lazy" is a native browser hint to defer offscreen images until the user scrolls near them, improving initial load times.</p>
+</div>
+<h2 id="unit1-topic-8">SVG Graphics <span class="count">(12 questions)</span></h2>
+<div class="q-block">
+  <p class="q-text"><strong>103.</strong> What does SVG stand for?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) Scalable Vector Graphics <span class="tag">correct</span></li>
+    <li class="">B) Standard Visual Graphics</li>
+    <li class="">C) Simple Vector Generator</li>
+    <li class="">D) Structured Vector Graphic</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> SVG stands for Scalable Vector Graphics, an XML-based format for describing 2D vector images.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>104.</strong> What is a key advantage of SVG images over raster formats like JPG/PNG?</p>
+  <ul class="opts">
+    <li class="">A) SVGs are always smaller in file size regardless of complexity</li>
+    <li class="correct-opt">B) SVGs scale to any size without losing quality since they're vector-based, not pixel-based <span class="tag">correct</span></li>
+    <li class="">C) SVGs can't be styled with CSS</li>
+    <li class="">D) SVGs load slower than raster images always</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Because SVGs are defined mathematically (paths, shapes) rather than as a fixed pixel grid, they scale infinitely without pixelation.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>105.</strong> Can SVG markup be embedded directly inline within an HTML5 document?</p>
+  <ul class="opts">
+    <li class="">A) No, it always requires an &lt;img&gt; or &lt;object&gt; wrapper</li>
+    <li class="correct-opt">B) Yes, HTML5 parsing rules support embedding &lt;svg&gt; markup directly as native content <span class="tag">correct</span></li>
+    <li class="">C) Only inside &lt;canvas&gt;</li>
+    <li class="">D) Only in XHTML documents</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> HTML5 explicitly supports inline SVG, treated as foreign content parsed directly within the HTML DOM.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>106.</strong> Which SVG element draws a circle?</p>
+  <ul class="opts">
+    <li class="">A) &lt;round&gt;</li>
+    <li class="correct-opt">B) &lt;circle&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;oval&gt;</li>
+    <li class="">D) &lt;ellipse&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;circle&gt; draws a circle using cx, cy (center coordinates) and r (radius) attributes; &lt;ellipse&gt; is for non-circular ovals.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>107.</strong> Which attributes define a circle's position and size in SVG?</p>
+  <ul class="opts">
+    <li class="">A) x, y, size</li>
+    <li class="correct-opt">B) cx, cy, r <span class="tag">correct</span></li>
+    <li class="">C) top, left, radius</li>
+    <li class="">D) posX, posY, diameter</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> cx and cy set the center coordinates, and r sets the radius of an SVG &lt;circle&gt;.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>108.</strong> Which SVG element is used to draw a rectangle?</p>
+  <ul class="opts">
+    <li class="">A) &lt;rectangle&gt;</li>
+    <li class="correct-opt">B) &lt;rect&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;box&gt;</li>
+    <li class="">D) &lt;square&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;rect&gt; draws rectangles, using x, y, width, and height attributes.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>109.</strong> Which SVG attribute controls the interior fill color of a shape?</p>
+  <ul class="opts">
+    <li class="">A) color</li>
+    <li class="correct-opt">B) fill <span class="tag">correct</span></li>
+    <li class="">C) background</li>
+    <li class="">D) bg-color</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The fill attribute sets a shape's interior color in SVG, analogous to background-color in CSS.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>110.</strong> Which SVG attribute controls the outline/border color of a shape?</p>
+  <ul class="opts">
+    <li class="">A) border</li>
+    <li class="">B) outline</li>
+    <li class="correct-opt">C) stroke <span class="tag">correct</span></li>
+    <li class="">D) edge</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> stroke sets the outline color, while stroke-width controls its thickness.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>111.</strong> What does the viewBox attribute on &lt;svg&gt; define?</p>
+  <ul class="opts">
+    <li class="">A) The background image</li>
+    <li class="correct-opt">B) The visible coordinate system/cropped region of the SVG canvas, enabling proper scaling <span class="tag">correct</span></li>
+    <li class="">C) The font used inside the SVG</li>
+    <li class="">D) The animation duration</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> viewBox defines the internal coordinate system and visible area, which is key to making SVGs scale responsively while preserving proportions.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>112.</strong> Which SVG element is used to draw straight lines?</p>
+  <ul class="opts">
+    <li class="">A) &lt;path&gt;</li>
+    <li class="correct-opt">B) &lt;line&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;stroke&gt;</li>
+    <li class="">D) &lt;segment&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;line&gt; draws a straight line between two points using x1,y1 (start) and x2,y2 (end) coordinates. (&lt;path&gt; can also draw lines but is more general-purpose for complex shapes.)</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>113.</strong> Which SVG element is the most flexible/powerful for drawing complex custom shapes using a series of commands?</p>
+  <ul class="opts">
+    <li class="">A) &lt;rect&gt;</li>
+    <li class="correct-opt">B) &lt;path&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;polygon&gt;</li>
+    <li class="">D) &lt;circle&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;path&gt;, using its 'd' attribute with drawing commands (M, L, C, Z, etc.), can construct virtually any complex shape or curve.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>114.</strong> Can SVG elements be styled and animated using CSS?</p>
+  <ul class="opts">
+    <li class="">A) No, SVG only supports its own presentation attributes</li>
+    <li class="correct-opt">B) Yes — SVG elements can be styled with CSS properties and animated with CSS transitions/animations, similar to HTML elements <span class="tag">correct</span></li>
+    <li class="">C) Only fill color can be changed via CSS, nothing else</li>
+    <li class="">D) SVG cannot be manipulated after being drawn</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Modern browsers allow CSS (and JavaScript) to style and animate SVG elements much like regular HTML elements.</p>
+</div>
+<h2 id="unit1-topic-9">Multimedia: Audio, Video &amp; Iframes <span class="count">(14 questions)</span></h2>
+<div class="q-block">
+  <p class="q-text"><strong>115.</strong> Which tag embeds native, playable video content in HTML5?</p>
+  <ul class="opts">
+    <li class="">A) &lt;media&gt;</li>
+    <li class="correct-opt">B) &lt;video&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;movie&gt;</li>
+    <li class="">D) &lt;clip&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;video&gt; is HTML5's native element for embedding video without requiring third-party plugins.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>116.</strong> Which attribute adds default playback controls (play, pause, volume) to a &lt;video&gt; or &lt;audio&gt; element?</p>
+  <ul class="opts">
+    <li class="">A) playable</li>
+    <li class="correct-opt">B) controls <span class="tag">correct</span></li>
+    <li class="">C) buttons</li>
+    <li class="">D) ui</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The boolean controls attribute displays the browser's native playback UI for the media element.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>117.</strong> What does the &lt;source&gt; element inside &lt;video&gt; allow you to do?</p>
+  <ul class="opts">
+    <li class="">A) Add a caption to the video</li>
+    <li class="correct-opt">B) Provide multiple file format options; the browser picks the first one it supports <span class="tag">correct</span></li>
+    <li class="">C) Add background music</li>
+    <li class="">D) Set video dimensions</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Multiple &lt;source&gt; children let the browser fall back through formats (e.g., mp4, webm) and select the first one it can play.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>118.</strong> What does the poster attribute on &lt;video&gt; specify?</p>
+  <ul class="opts">
+    <li class="">A) The video's file size</li>
+    <li class="correct-opt">B) An image shown before playback starts or while the video loads <span class="tag">correct</span></li>
+    <li class="">C) The video's copyright holder</li>
+    <li class="">D) The default caption track</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> poster points to an image displayed in place of the video frame before the user presses play or while it's still loading.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>119.</strong> Which attribute is generally required alongside autoplay for it to actually work in most modern browsers?</p>
+  <ul class="opts">
+    <li class="">A) loop</li>
+    <li class="correct-opt">B) muted <span class="tag">correct</span></li>
+    <li class="">C) controls</li>
+    <li class="">D) preload</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Most modern browser autoplay policies require the media to also be muted for autoplay to proceed without prior user interaction.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>120.</strong> What does the loop attribute do on &lt;video&gt; or &lt;audio&gt;?</p>
+  <ul class="opts">
+    <li class="">A) Plays the media once then stops normally</li>
+    <li class="correct-opt">B) Automatically restarts playback from the beginning once it ends <span class="tag">correct</span></li>
+    <li class="">C) Reverses playback direction</li>
+    <li class="">D) Loops only the audio, not video</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> loop causes the media to restart automatically from the beginning each time it finishes playing.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>121.</strong> Which element adds subtitle or caption text tracks to a &lt;video&gt;?</p>
+  <ul class="opts">
+    <li class="">A) &lt;caption&gt;</li>
+    <li class="correct-opt">B) &lt;track&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;subtitle&gt;</li>
+    <li class="">D) &lt;text&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;track kind="subtitles" src="..."&gt; nested inside &lt;video&gt; adds timed text tracks like subtitles or captions.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>122.</strong> What is the purpose of the kind attribute on &lt;track&gt;?</p>
+  <ul class="opts">
+    <li class="">A) Sets the video's resolution</li>
+    <li class="correct-opt">B) Specifies the type of text track, such as subtitles, captions, descriptions, or chapters <span class="tag">correct</span></li>
+    <li class="">C) Sets the audio codec</li>
+    <li class="">D) Defines the video's aspect ratio</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> kind categorizes the track's purpose — common values include subtitles, captions, descriptions, and chapters.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>123.</strong> What is an &lt;iframe&gt; used for?</p>
+  <ul class="opts">
+    <li class="">A) Playing audio only</li>
+    <li class="correct-opt">B) Embedding another separate HTML document/webpage inline within the current page <span class="tag">correct</span></li>
+    <li class="">C) Formatting text</li>
+    <li class="">D) Creating image galleries</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;iframe&gt; embeds an entirely separate HTML document (like a map, video player, or another site) inline within the current page.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>124.</strong> Which attribute on &lt;iframe&gt; provides an accessible description of its embedded content for screen readers?</p>
+  <ul class="opts">
+    <li class="">A) alt</li>
+    <li class="correct-opt">B) title <span class="tag">correct</span></li>
+    <li class="">C) desc</li>
+    <li class="">D) label</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Unlike images which use alt, iframes should use the title attribute to describe their embedded content's purpose for assistive technology.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>125.</strong> What does an empty sandbox attribute (with no values) do to an &lt;iframe&gt;?</p>
+  <ul class="opts">
+    <li class="">A) Has no effect at all</li>
+    <li class="correct-opt">B) Applies maximum restrictions, disabling scripts, forms, and other capabilities inside the iframe by default <span class="tag">correct</span></li>
+    <li class="">C) Only disables images</li>
+    <li class="">D) Removes the iframe's border</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> An empty sandbox applies the strictest set of restrictions; specific tokens like allow-scripts must be added back individually to re-enable capabilities.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>126.</strong> Which sandbox token re-enables JavaScript execution inside a sandboxed iframe?</p>
+  <ul class="opts">
+    <li class="">A) allow-same-origin</li>
+    <li class="correct-opt">B) allow-scripts <span class="tag">correct</span></li>
+    <li class="">C) allow-forms</li>
+    <li class="">D) allow-popups</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> allow-scripts specifically permits JavaScript to run within an otherwise sandboxed iframe.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>127.</strong> What does the allowfullscreen attribute permit on an &lt;iframe&gt;?</p>
+  <ul class="opts">
+    <li class="">A) Automatically makes the iframe fullscreen on load</li>
+    <li class="correct-opt">B) Allows content inside the iframe (like a video player) to request fullscreen mode via the Fullscreen API <span class="tag">correct</span></li>
+    <li class="">C) Removes scrollbars</li>
+    <li class="">D) Forces the entire browser into fullscreen mode</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> allowfullscreen permits embedded content to programmatically request fullscreen display, commonly needed for embedded video players.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>128.</strong> What performance attribute can be added to an &lt;iframe&gt; to defer loading it until it's near the viewport?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) loading="lazy" <span class="tag">correct</span></li>
+    <li class="">B) defer</li>
+    <li class="">C) async</li>
+    <li class="">D) preload="none"</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> loading="lazy" works on &lt;iframe&gt; just as it does on &lt;img&gt;, deferring offscreen frames until the user scrolls near them.</p>
+</div>
+<h2 id="unit1-topic-10">SEO Fundamentals &amp; HTML Best Practices <span class="count">(15 questions)</span></h2>
+<div class="q-block">
+  <p class="q-text"><strong>129.</strong> What does SEO stand for?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) Search Engine Optimization <span class="tag">correct</span></li>
+    <li class="">B) Site Enhancement Operations</li>
+    <li class="">C) Standard Element Ordering</li>
+    <li class="">D) Secure Encrypted Origin</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> SEO (Search Engine Optimization) refers to practices that improve a website's visibility and ranking in search engine results.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>130.</strong> Why is using a single, descriptive &lt;h1&gt; per page generally recommended for SEO?</p>
+  <ul class="opts">
+    <li class="">A) It has no impact on SEO whatsoever</li>
+    <li class="correct-opt">B) It helps search engines understand the page's primary topic and establishes a clear content hierarchy <span class="tag">correct</span></li>
+    <li class="">C) It's required by HTML validation rules</li>
+    <li class="">D) It only affects page load speed</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> A clear, descriptive h1 helps search engines (and users) quickly identify what the page is primarily about.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>131.</strong> Why is the alt attribute on images considered important for SEO?</p>
+  <ul class="opts">
+    <li class="">A) It has no SEO relevance</li>
+    <li class="correct-opt">B) Search engines can't 'see' images, so alt text helps them understand image content and can improve image search rankings <span class="tag">correct</span></li>
+    <li class="">C) It only affects page loading speed</li>
+    <li class="">D) It's purely a legal requirement with no ranking impact</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Since search engine crawlers can't interpret image pixels, descriptive alt text gives them textual context, which can help with image search visibility.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>132.</strong> Which meta tag provides a short summary of a page's content that may appear in search engine results snippets?</p>
+  <ul class="opts">
+    <li class="">A) &lt;meta name="keywords" content="..."&gt;</li>
+    <li class="correct-opt">B) &lt;meta name="description" content="..."&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;meta name="summary" content="..."&gt;</li>
+    <li class="">D) &lt;meta name="snippet" content="..."&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The meta description tag provides a concise page summary that search engines often display as the results snippet, though they may generate their own if this is missing or deemed unhelpful.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>133.</strong> Why is using semantic HTML (like &lt;article&gt;, &lt;nav&gt;, &lt;header&gt;) beneficial for SEO?</p>
+  <ul class="opts">
+    <li class="">A) It has no SEO benefit</li>
+    <li class="correct-opt">B) It helps search engines better understand page structure and content relationships compared to generic &lt;div&gt; soup <span class="tag">correct</span></li>
+    <li class="">C) It only affects visual styling</li>
+    <li class="">D) It makes pages load faster automatically</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Semantic elements provide meaningful structure that search engines can parse to better understand content relationships and importance.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>134.</strong> What is a 'canonical URL' and why does it matter for SEO?</p>
+  <ul class="opts">
+    <li class="">A) The URL of the site's homepage only</li>
+    <li class="correct-opt">B) A tag specifying the preferred/authoritative version of a page when duplicate or similar content exists at multiple URLs <span class="tag">correct</span></li>
+    <li class="">C) A URL that's automatically the fastest to load</li>
+    <li class="">D) An outdated concept no longer used</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;link rel="canonical" href="..."&gt; tells search engines which URL is the 'master' version among duplicates, preventing duplicate content penalties.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>135.</strong> Why does clean, valid HTML generally benefit both SEO and accessibility?</p>
+  <ul class="opts">
+    <li class="">A) It doesn't — validity is irrelevant to both</li>
+    <li class="correct-opt">B) Well-structured, standards-compliant markup is easier for both search engine crawlers and assistive technologies to parse correctly <span class="tag">correct</span></li>
+    <li class="">C) It only matters for print stylesheets</li>
+    <li class="">D) Valid HTML runs faster in every browser regardless of content</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Clean, semantic, valid markup provides a more predictable, well-structured document that both search engines and assistive technologies can interpret more reliably.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>136.</strong> What is the SEO/best-practice reason to avoid excessive nested &lt;div&gt; elements ('div soup')?</p>
+  <ul class="opts">
+    <li class="">A) Divs are deprecated in HTML5</li>
+    <li class="correct-opt">B) It obscures meaningful content structure, making it harder for search engines and screen readers to interpret hierarchy versus using semantic elements <span class="tag">correct</span></li>
+    <li class="">C) Div elements slow down the CPU significantly</li>
+    <li class="">D) Browsers refuse to render more than 10 nested divs</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Overusing generic, meaningless divs instead of semantic elements makes it harder for crawlers and assistive tech to understand the actual content structure and importance.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>137.</strong> Why does page load speed matter for SEO?</p>
+  <ul class="opts">
+    <li class="">A) It has no bearing on search rankings</li>
+    <li class="correct-opt">B) Search engines like Google factor page speed/performance into ranking algorithms, and slow pages also increase user bounce rates <span class="tag">correct</span></li>
+    <li class="">C) Only mobile pages are affected by speed</li>
+    <li class="">D) Speed only affects video content, not text-based pages</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Search engines explicitly consider page speed as a ranking factor, and slow-loading pages tend to have higher bounce rates, indirectly hurting SEO further.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>138.</strong> What is the purpose of a robots.txt file in relation to SEO?</p>
+  <ul class="opts">
+    <li class="">A) It styles the website for search engines</li>
+    <li class="correct-opt">B) It instructs search engine crawlers which pages/sections of a site they are allowed or disallowed to crawl <span class="tag">correct</span></li>
+    <li class="">C) It's a required HTML tag inside &lt;head&gt;</li>
+    <li class="">D) It sets the site's meta description globally</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> robots.txt is a separate file at the site root that gives crawling instructions to search engine bots, unrelated to any specific HTML tag.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>139.</strong> Which of these is considered an HTML best practice for accessibility and SEO together?</p>
+  <ul class="opts">
+    <li class="">A) Using &lt;div onclick="..."&gt; instead of &lt;button&gt; for clickable actions</li>
+    <li class="correct-opt">B) Using semantic, native interactive elements like &lt;button&gt; and &lt;a&gt; instead of divs with click handlers <span class="tag">correct</span></li>
+    <li class="">C) Avoiding the alt attribute to reduce file size</li>
+    <li class="">D) Using inline styles exclusively instead of CSS classes</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Native interactive elements come with built-in keyboard accessibility and semantic meaning that generic divs with click handlers lack, benefiting both accessibility and SEO.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>140.</strong> Why is mobile-friendliness considered an SEO best practice today?</p>
+  <ul class="opts">
+    <li class="">A) It isn't relevant to SEO at all</li>
+    <li class="correct-opt">B) Search engines use mobile-first indexing, meaning the mobile version of a site is primarily what's used for ranking <span class="tag">correct</span></li>
+    <li class="">C) Mobile-friendliness only affects app store rankings</li>
+    <li class="">D) It was only relevant before 2010</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Google and other engines predominantly use mobile-first indexing, evaluating the mobile version of a page as the primary basis for search rankings.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>141.</strong> What is the recommended best practice for writing HTML attribute values?</p>
+  <ul class="opts">
+    <li class="">A) Never use quotes around any attribute value</li>
+    <li class="correct-opt">B) Consistently quote attribute values (with single or double quotes) even when technically optional, for clarity and to avoid errors <span class="tag">correct</span></li>
+    <li class="">C) Only quote values containing numbers</li>
+    <li class="">D) Use backticks around all attribute values</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> While HTML technically allows unquoted attribute values in some cases, consistently quoting them is best practice to avoid ambiguity and parsing errors, especially with values containing spaces.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>142.</strong> Why is indenting nested HTML elements considered a best practice, even though it has no effect on rendering?</p>
+  <ul class="opts">
+    <li class="">A) It changes how fast the browser parses the file</li>
+    <li class="correct-opt">B) It significantly improves code readability and maintainability for developers, even though browsers ignore whitespace formatting <span class="tag">correct</span></li>
+    <li class="">C) It's required for valid HTML5</li>
+    <li class="">D) It reduces the file's size</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Indentation is purely a developer convenience for readability; browsers collapse/ignore this whitespace when rendering, but it makes the source much easier to maintain.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>143.</strong> Why should inline styles (style="..." directly on elements) generally be avoided as a best practice?</p>
+  <ul class="opts">
+    <li class="">A) They are invalid HTML and won't render</li>
+    <li class="correct-opt">B) They mix content and presentation, making maintenance harder and typically overriding external stylesheets unexpectedly due to specificity <span class="tag">correct</span></li>
+    <li class="">C) Browsers don't support inline styles anymore</li>
+    <li class="">D) They only work in old browsers</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Inline styles tightly couple content structure with presentation, are harder to maintain at scale, and have high CSS specificity that can make overriding them from external stylesheets difficult.</p>
+</div>
+<h1 id="unit2">Unit II — Semantic HTML and Forms</h1>
+<h2 id="unit2-topic-0">Semantic HTML Elements <span class="count">(14 questions)</span></h2>
+<div class="q-block">
+  <p class="q-text"><strong>144.</strong> What does 'semantic HTML' mean?</p>
+  <ul class="opts">
+    <li class="">A) HTML written in a foreign language</li>
+    <li class="correct-opt">B) HTML that uses elements conveying meaning about their content's role, not just visual presentation <span class="tag">correct</span></li>
+    <li class="">C) HTML that only search engines can read</li>
+    <li class="">D) HTML without any CSS applied</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Semantic HTML uses elements like &lt;article&gt; or &lt;nav&gt; that describe the meaning/role of their content, rather than generic containers like &lt;div&gt;.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>145.</strong> Which element represents introductory content for a page or section, often containing a logo, heading, or navigation?</p>
+  <ul class="opts">
+    <li class="">A) &lt;top&gt;</li>
+    <li class="correct-opt">B) &lt;header&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;intro&gt;</li>
+    <li class="">D) &lt;banner&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;header&gt; represents introductory content, typically at the start of a page or a section within it.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>146.</strong> Which element represents self-contained, independently distributable content, like a blog post or news story?</p>
+  <ul class="opts">
+    <li class="">A) &lt;section&gt;</li>
+    <li class="correct-opt">B) &lt;article&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;content&gt;</li>
+    <li class="">D) &lt;post&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;article&gt; represents content that would make sense on its own, such as a blog post, forum post, or news article.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>147.</strong> Which element groups a thematically related set of content, typically introduced with its own heading?</p>
+  <ul class="opts">
+    <li class="">A) &lt;div&gt;</li>
+    <li class="correct-opt">B) &lt;section&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;group&gt;</li>
+    <li class="">D) &lt;segment&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;section&gt; is meant for thematically grouped content, generally paired with a heading, unlike the meaning-free &lt;div&gt;.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>148.</strong> Which element represents content tangentially related to the main content, like a sidebar or pull-quote?</p>
+  <ul class="opts">
+    <li class="">A) &lt;sidebar&gt;</li>
+    <li class="correct-opt">B) &lt;aside&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;related&gt;</li>
+    <li class="">D) &lt;extra&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;aside&gt; represents content indirectly related to the surrounding content, such as a sidebar, glossary, or pull-quote.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>149.</strong> Which element wraps footer content like copyright info or contact links, for a page or a section?</p>
+  <ul class="opts">
+    <li class="">A) &lt;bottom&gt;</li>
+    <li class="correct-opt">B) &lt;footer&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;end&gt;</li>
+    <li class="">D) &lt;foot&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;footer&gt; represents closing/footer content, applicable to the whole page or to any sectioning element like an article.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>150.</strong> Which element wraps a set of primary navigation links?</p>
+  <ul class="opts">
+    <li class="">A) &lt;menu&gt;</li>
+    <li class="correct-opt">B) &lt;nav&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;links&gt;</li>
+    <li class="">D) &lt;navbar&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;nav&gt; semantically identifies a major block of navigation links, distinct from just any list of links.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>151.</strong> Which element represents the dominant, unique content of a document, and should appear only once per page?</p>
+  <ul class="opts">
+    <li class="">A) &lt;content&gt;</li>
+    <li class="correct-opt">B) &lt;main&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;body&gt;</li>
+    <li class="">D) &lt;primary&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;main&gt; wraps the central unique content of the page and should not be duplicated; there should be only one visible &lt;main&gt; per document.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>152.</strong> Can an &lt;article&gt; be nested inside another &lt;article&gt;?</p>
+  <ul class="opts">
+    <li class="">A) No, never allowed under any circumstance</li>
+    <li class="correct-opt">B) Yes — for example, comments on a blog post can be represented as nested articles within the parent article <span class="tag">correct</span></li>
+    <li class="">C) Only inside a &lt;section&gt;, never directly</li>
+    <li class="">D) This is always invalid and browsers reject it</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Nested articles are valid and common, such as representing user comments as self-contained articles nested within a parent blog post article.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>153.</strong> Which element pairs with a media element (like an image) plus a caption?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) &lt;figure&gt; wrapping the media and a &lt;figcaption&gt; <span class="tag">correct</span></li>
+    <li class="">B) &lt;caption&gt; alone</li>
+    <li class="">C) &lt;media&gt; and &lt;desc&gt;</li>
+    <li class="">D) &lt;img&gt; with a caption attribute</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;figure&gt; wraps self-contained content like an image, with an optional &lt;figcaption&gt; providing its caption.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>154.</strong> Per HTML content-model rules, can a &lt;header&gt; element contain another &lt;header&gt; as a descendant?</p>
+  <ul class="opts">
+    <li class="">A) Yes, freely nestable</li>
+    <li class="correct-opt">B) No — a &lt;header&gt; must not contain another &lt;header&gt; or a &lt;footer&gt; as a descendant <span class="tag">correct</span></li>
+    <li class="">C) Only one level of nesting is allowed</li>
+    <li class="">D) There is no restriction</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The spec explicitly disallows &lt;header&gt; (and &lt;footer&gt;) from containing another &lt;header&gt; or &lt;footer&gt; as descendants.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>155.</strong> Is &lt;nav&gt; required to be located inside &lt;header&gt;?</p>
+  <ul class="opts">
+    <li class="">A) Yes, always</li>
+    <li class="correct-opt">B) No — nav can appear anywhere appropriate, including in the footer, sidebar, or standalone, and can be used more than once per page <span class="tag">correct</span></li>
+    <li class="">C) No, but only one nav is allowed per page</li>
+    <li class="">D) Nav is deprecated in HTML5</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;nav&gt; has no required parent and can be used multiple times on a page wherever a distinct block of navigation makes sense.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>156.</strong> What is the key semantic difference between &lt;section&gt; and &lt;div&gt;?</p>
+  <ul class="opts">
+    <li class="">A) No real difference; div is just an older name for section</li>
+    <li class="correct-opt">B) &lt;section&gt; implies thematic significance and ideally has a heading; &lt;div&gt; carries no semantic meaning and is purely a generic container <span class="tag">correct</span></li>
+    <li class="">C) Section can only be used once per page</li>
+    <li class="">D) Div is deprecated in favor of section entirely</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;section&gt; should represent a meaningful thematic grouping (typically with a heading), while &lt;div&gt; exists purely for generic grouping/styling with no semantic weight.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>157.</strong> If content doesn't fit any specific semantic category and is purely for styling/scripting hooks, which element is most appropriate?</p>
+  <ul class="opts">
+    <li class="">A) &lt;section&gt;</li>
+    <li class="">B) &lt;article&gt;</li>
+    <li class="correct-opt">C) &lt;div&gt; <span class="tag">correct</span></li>
+    <li class="">D) &lt;aside&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;div&gt; is the appropriate generic container when no semantic element accurately describes the content's role.</p>
+</div>
+<h2 id="unit2-topic-1">Page Structure &amp; Layout <span class="count">(12 questions)</span></h2>
+<div class="q-block">
+  <p class="q-text"><strong>158.</strong> Which is a typical high-level semantic page layout structure?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;footer&gt; <span class="tag">correct</span></li>
+    <li class="">B) &lt;top&gt;, &lt;middle&gt;, &lt;bottom&gt;</li>
+    <li class="">C) &lt;div1&gt;, &lt;div2&gt;, &lt;div3&gt;</li>
+    <li class="">D) &lt;page&gt;, &lt;content&gt;, &lt;end&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> A common semantic layout uses &lt;header&gt; for the top, &lt;nav&gt; for navigation, &lt;main&gt; for primary content, and &lt;footer&gt; for closing content.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>159.</strong> Where is &lt;nav&gt; commonly placed in a typical page layout?</p>
+  <ul class="opts">
+    <li class="">A) Only inside &lt;footer&gt;</li>
+    <li class="correct-opt">B) Often inside or near &lt;header&gt;, though it can appear elsewhere too <span class="tag">correct</span></li>
+    <li class="">C) Only inside &lt;main&gt;</li>
+    <li class="">D) It cannot be placed in &lt;header&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> While not required, &lt;nav&gt; is very commonly placed within or adjacent to &lt;header&gt; for primary site navigation.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>160.</strong> In a blog layout, where would individual blog posts typically be marked up?</p>
+  <ul class="opts">
+    <li class="">A) Each post as a &lt;section&gt;, never &lt;article&gt;</li>
+    <li class="correct-opt">B) Each post as an &lt;article&gt;, since each is independently meaningful/distributable content <span class="tag">correct</span></li>
+    <li class="">C) Each post inside &lt;aside&gt;</li>
+    <li class="">D) Each post as a &lt;nav&gt; element</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Individual blog posts are self-contained, independently meaningful pieces of content, making &lt;article&gt; the appropriate semantic choice.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>161.</strong> Which layout technique uses CSS to arrange elements into rows and columns based on defined tracks?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) CSS Grid Layout <span class="tag">correct</span></li>
+    <li class="">B) HTML &lt;table&gt; only</li>
+    <li class="">C) Semantic elements alone, without any CSS</li>
+    <li class="">D) &lt;div&gt; nesting alone</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> CSS Grid Layout is a CSS layout system for two-dimensional (rows and columns) page layouts; HTML elements provide structure, but Grid (a CSS feature) handles the visual arrangement.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>162.</strong> Which CSS layout model is commonly used for one-dimensional layouts, like aligning navigation items in a row?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) CSS Flexbox <span class="tag">correct</span></li>
+    <li class="">B) CSS Grid exclusively</li>
+    <li class="">C) HTML tables only</li>
+    <li class="">D) Inline styles only</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Flexbox excels at one-dimensional layouts (a single row or column), making it well-suited for navigation bars, button groups, etc.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>163.</strong> Why is using multiple &lt;main&gt; elements (both visible) on one page considered invalid?</p>
+  <ul class="opts">
+    <li class="">A) It's technically fine and encouraged for complex pages</li>
+    <li class="correct-opt">B) The spec requires there be no more than one visible main content region per document, to avoid ambiguity about the page's primary content <span class="tag">correct</span></li>
+    <li class="">C) Because main is deprecated in HTML5</li>
+    <li class="">D) Because main can only be used inside forms</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The spec explicitly states a document must not have more than one &lt;main&gt; element that isn't hidden, since it represents THE dominant content of that page.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>164.</strong> Can multiple &lt;footer&gt; elements exist validly on a single page?</p>
+  <ul class="opts">
+    <li class="">A) No, only one footer is ever allowed</li>
+    <li class="correct-opt">B) Yes — each sectioning element (like an article) can have its own footer distinct from the page's overall footer <span class="tag">correct</span></li>
+    <li class="">C) Only two footers maximum are allowed</li>
+    <li class="">D) Footers can only exist in the body's direct children</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Multiple footers are valid; each applies to its nearest ancestor sectioning content (like an &lt;article&gt;), not necessarily the whole page.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>165.</strong> What role does &lt;aside&gt; often play in a page layout with a main content area and a sidebar?</p>
+  <ul class="opts">
+    <li class="">A) The main content area itself</li>
+    <li class="correct-opt">B) The sidebar containing tangentially related content, like related links or ads <span class="tag">correct</span></li>
+    <li class="">C) The page's primary navigation</li>
+    <li class="">D) The page's footer</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;aside&gt; commonly represents sidebar content that's related but secondary to the main content, such as related articles or supplementary info.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>166.</strong> Which best practice describes structuring a page with proper heading hierarchy (h1 through h6)?</p>
+  <ul class="opts">
+    <li class="">A) Use headings purely for visual size, skipping levels freely with no concern for order</li>
+    <li class="correct-opt">B) Maintain a logical order (don't skip levels arbitrarily) so headings form a clear, navigable outline for both sighted users and assistive technology <span class="tag">correct</span></li>
+    <li class="">C) Only ever use h1, avoid all other heading levels</li>
+    <li class="">D) Headings have no impact on page structure</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> A logical heading hierarchy (not skipping levels arbitrarily) helps both visual scanning and assistive technology users navigate the page's outline effectively.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>167.</strong> In a well-structured page, should decorative-only visual dividers use semantic elements like &lt;section&gt;?</p>
+  <ul class="opts">
+    <li class="">A) Yes, always use section for any visual separation</li>
+    <li class="correct-opt">B) No — purely decorative/stylistic separation should use a non-semantic &lt;div&gt; or CSS, reserving semantic elements for actual thematic content groupings <span class="tag">correct</span></li>
+    <li class="">C) Use &lt;article&gt; for all decorative dividers</li>
+    <li class="">D) Use &lt;nav&gt; for decorative dividers</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Semantic elements should reflect actual content meaning; purely decorative or presentational grouping is more appropriate with a generic &lt;div&gt;.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>168.</strong> What's a common structural pattern for a card-based layout (e.g., product cards) using semantic HTML?</p>
+  <ul class="opts">
+    <li class="">A) Wrapping each card in &lt;nav&gt;</li>
+    <li class="correct-opt">B) Wrapping each independent card in &lt;article&gt; or &lt;div&gt; depending on whether it represents standalone distributable content <span class="tag">correct</span></li>
+    <li class="">C) Wrapping the entire page in one &lt;header&gt;</li>
+    <li class="">D) Using &lt;aside&gt; for every card</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> If each card represents genuinely standalone content (like a product listing), &lt;article&gt; is appropriate; if it's just a visual grouping without independent meaning, &lt;div&gt; may be more suitable.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>169.</strong> Why might a developer choose CSS Grid over Flexbox for an overall page layout (header, sidebar, main, footer)?</p>
+  <ul class="opts">
+    <li class="">A) Grid cannot handle two-dimensional layouts</li>
+    <li class="correct-opt">B) Grid is well-suited to defining an overall two-dimensional page template with named areas for header/sidebar/main/footer simultaneously <span class="tag">correct</span></li>
+    <li class="">C) Flexbox is always the better choice for full-page layouts</li>
+    <li class="">D) There's no meaningful difference between the two for this use case</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> CSS Grid's two-dimensional nature and support for named template areas make it particularly well-suited for defining an entire page's layout structure at once.</p>
+</div>
+<h2 id="unit2-topic-2">Accessibility Fundamentals <span class="count">(14 questions)</span></h2>
+<div class="q-block">
+  <p class="q-text"><strong>170.</strong> What is the primary goal of web accessibility?</p>
+  <ul class="opts">
+    <li class="">A) Making websites load faster</li>
+    <li class="correct-opt">B) Ensuring people with disabilities (visual, auditory, motor, cognitive) can perceive, understand, navigate, and interact with web content <span class="tag">correct</span></li>
+    <li class="">C) Improving a site's search engine ranking only</li>
+    <li class="">D) Reducing a website's file size</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Accessibility focuses on removing barriers so people with various disabilities can use websites effectively, often benefiting all users in the process.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>171.</strong> What is a screen reader?</p>
+  <ul class="opts">
+    <li class="">A) A tool that displays website source code</li>
+    <li class="correct-opt">B) Assistive technology software that reads aloud or converts on-screen text/content into speech or braille for visually impaired users <span class="tag">correct</span></li>
+    <li class="">C) A tool that scans for viruses on a webpage</li>
+    <li class="">D) A browser extension for taking screenshots</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Screen readers are assistive technology that convert digital text and interface elements into synthesized speech or braille output.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>172.</strong> Why is using semantic HTML elements important for accessibility?</p>
+  <ul class="opts">
+    <li class="">A) It has no accessibility benefit</li>
+    <li class="correct-opt">B) Semantic elements convey meaning and structure that assistive technologies rely on to help users navigate and understand content <span class="tag">correct</span></li>
+    <li class="">C) Only visual styling matters for accessibility</li>
+    <li class="">D) Semantic HTML only affects SEO, not accessibility</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Screen readers and other assistive tech rely heavily on semantic structure (headings, landmarks, lists) to convey meaning and enable efficient navigation.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>173.</strong> Why should alt text on images be meaningful rather than generic (like 'image123.jpg')?</p>
+  <ul class="opts">
+    <li class="">A) Generic alt text is actually preferred by screen readers</li>
+    <li class="correct-opt">B) Meaningful alt text conveys the image's actual purpose/content to users who can't see it, which generic filenames fail to do <span class="tag">correct</span></li>
+    <li class="">C) Alt text has no impact on accessibility</li>
+    <li class="">D) Screen readers ignore alt text entirely</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Descriptive alt text gives visually impaired users the actual context/meaning of an image, which a meaningless filename or generic phrase fails to provide.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>174.</strong> What should alt text be for a purely decorative image that conveys no meaningful content?</p>
+  <ul class="opts">
+    <li class="">A) A long, detailed description</li>
+    <li class="correct-opt">B) An empty string (alt="") so screen readers skip announcing it as unimportant clutter <span class="tag">correct</span></li>
+    <li class="">C) The image's file name</li>
+    <li class="">D) It must always contain at least one word</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> For purely decorative images, an empty alt="" tells assistive technology to skip announcing it, avoiding unnecessary noise for screen reader users.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>175.</strong> Why is sufficient color contrast between text and background important for accessibility?</p>
+  <ul class="opts">
+    <li class="">A) It has no real impact on usability</li>
+    <li class="correct-opt">B) Low contrast text can be difficult or impossible to read for users with low vision or color blindness <span class="tag">correct</span></li>
+    <li class="">C) Contrast only matters for print, not web</li>
+    <li class="">D) It only affects loading speed</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Adequate contrast ensures text remains legible for users with low vision, color blindness, or those viewing screens in bright environments.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>176.</strong> Why is keyboard accessibility (navigating without a mouse) an important accessibility consideration?</p>
+  <ul class="opts">
+    <li class="">A) It's irrelevant since everyone uses a mouse</li>
+    <li class="correct-opt">B) Some users with motor disabilities, or who use assistive devices, rely entirely on keyboard navigation to use a website <span class="tag">correct</span></li>
+    <li class="">C) Keyboard navigation is only relevant for developers, not end users</li>
+    <li class="">D) Only gaming websites need keyboard support</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Users with motor impairments or those using alternative input devices often navigate exclusively via keyboard, making proper tab order and focus states essential.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>177.</strong> What does a visible 'focus indicator' (like an outline around a button when tabbed to) help with?</p>
+  <ul class="opts">
+    <li class="">A) It's purely decorative with no functional purpose</li>
+    <li class="correct-opt">B) It shows keyboard users exactly which element currently has focus, which is essential for navigating without a mouse <span class="tag">correct</span></li>
+    <li class="">C) It only matters for mobile devices</li>
+    <li class="">D) It slows down page rendering</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> A clear focus indicator lets keyboard-only users see exactly where they are on the page as they tab through interactive elements.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>178.</strong> Why should form inputs always have associated &lt;label&gt; elements?</p>
+  <ul class="opts">
+    <li class="">A) Labels are purely decorative with no functional benefit</li>
+    <li class="correct-opt">B) Labels give inputs an accessible name and expand the clickable area, both critical for screen reader users and easier mouse/touch interaction <span class="tag">correct</span></li>
+    <li class="">C) Labels are required only for checkboxes</li>
+    <li class="">D) Browsers reject forms without labels</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Proper labels announce the input's purpose to screen readers and increase the clickable target area, benefiting both accessibility and general usability.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>179.</strong> Why is using only color (e.g., 'click the red button') to convey important information considered an accessibility issue?</p>
+  <ul class="opts">
+    <li class="">A) It isn't an issue at all</li>
+    <li class="correct-opt">B) Users who are colorblind or use screen readers can't perceive color alone, so relying solely on color to convey meaning excludes them <span class="tag">correct</span></li>
+    <li class="">C) Colors don't render consistently across browsers</li>
+    <li class="">D) This only matters for print media</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Relying solely on color excludes colorblind users and screen reader users; important information should also be conveyed through text, icons, or patterns.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>180.</strong> What is the purpose of 'skip navigation' links often found at the top of accessible websites?</p>
+  <ul class="opts">
+    <li class="">A) To skip loading images</li>
+    <li class="correct-opt">B) To let keyboard and screen reader users jump directly past repetitive navigation content to the main content, saving time <span class="tag">correct</span></li>
+    <li class="">C) To skip the page entirely and go to another site</li>
+    <li class="">D) They serve no real accessibility purpose</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Skip links let users bypass repeated navigation menus and jump straight to the main content, saving significant time for keyboard/screen reader users on every page load.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>181.</strong> Why does captioning video content benefit accessibility?</p>
+  <ul class="opts">
+    <li class="">A) It has no accessibility benefit, only aesthetic value</li>
+    <li class="correct-opt">B) Captions make audio/spoken content accessible to deaf or hard-of-hearing users, and benefit users in sound-off environments too <span class="tag">correct</span></li>
+    <li class="">C) Captions are only useful for foreign language content</li>
+    <li class="">D) Captions replace the need for good video quality</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Captions provide access to spoken/audio content for deaf and hard-of-hearing users, while also helping anyone watching without sound.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>182.</strong> What does 'accessible name' refer to for an interactive element like a button?</p>
+  <ul class="opts">
+    <li class="">A) The element's CSS class name</li>
+    <li class="correct-opt">B) The text/label announced by assistive technology to identify that element's purpose to the user <span class="tag">correct</span></li>
+    <li class="">C) The element's internal variable name in JavaScript</li>
+    <li class="">D) The element's HTML tag name only</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The accessible name is the text (from content, aria-label, alt, etc.) that assistive technology announces to describe an element's purpose to the user.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>183.</strong> Why should interactive elements like buttons never be built using non-interactive elements like &lt;div&gt; with just a click handler and no other adjustments?</p>
+  <ul class="opts">
+    <li class="">A) Divs render more slowly than buttons</li>
+    <li class="correct-opt">B) Divs lack native keyboard focusability, keyboard activation (Enter/Space), and semantic role announcement that native &lt;button&gt; provides automatically <span class="tag">correct</span></li>
+    <li class="">C) There's no actual difference between div and button for accessibility</li>
+    <li class="">D) Div elements cannot have click handlers attached in JavaScript</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Native &lt;button&gt; elements come with built-in keyboard focus, activation via Enter/Space, and an announced 'button' role — all of which a bare &lt;div&gt; with a click handler lacks unless manually reimplemented.</p>
+</div>
+<h2 id="unit2-topic-3">Forms &amp; Form Controls <span class="count">(16 questions)</span></h2>
+<div class="q-block">
+  <p class="q-text"><strong>184.</strong> Which tag creates an HTML form?</p>
+  <ul class="opts">
+    <li class="">A) &lt;input&gt;</li>
+    <li class="correct-opt">B) &lt;form&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;fieldset&gt;</li>
+    <li class="">D) &lt;field&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;form&gt; is the container element that wraps all form controls and defines submission behavior via action/method.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>185.</strong> Which attribute on &lt;form&gt; specifies where submitted data should be sent?</p>
+  <ul class="opts">
+    <li class="">A) href</li>
+    <li class="correct-opt">B) action <span class="tag">correct</span></li>
+    <li class="">C) target</li>
+    <li class="">D) destination</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> action specifies the URL that will process the submitted form data.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>186.</strong> Which attribute on &lt;form&gt; specifies the HTTP method used to submit data?</p>
+  <ul class="opts">
+    <li class="">A) type</li>
+    <li class="correct-opt">B) method <span class="tag">correct</span></li>
+    <li class="">C) mode</li>
+    <li class="">D) submit-type</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> method specifies GET or POST as the HTTP method for form submission.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>187.</strong> What is the default method used if a &lt;form&gt; doesn't specify one?</p>
+  <ul class="opts">
+    <li class="">A) POST</li>
+    <li class="correct-opt">B) GET <span class="tag">correct</span></li>
+    <li class="">C) PUT</li>
+    <li class="">D) DELETE</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> If method is omitted, forms default to using GET for submission.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>188.</strong> Which tag creates a clickable button, most commonly used to submit a form?</p>
+  <ul class="opts">
+    <li class="">A) &lt;input type="button"&gt;</li>
+    <li class="correct-opt">B) &lt;button&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;submit&gt;</li>
+    <li class="">D) &lt;click&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;button&gt; is the standard tag for creating buttons; by default (with no type specified) it behaves as a submit button within a form.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>189.</strong> What is the default type of a &lt;button&gt; element if the type attribute is omitted?</p>
+  <ul class="opts">
+    <li class="">A) "button" (does nothing by default)</li>
+    <li class="correct-opt">B) "submit" (submits the form) <span class="tag">correct</span></li>
+    <li class="">C) "reset" (clears the form)</li>
+    <li class="">D) There is no default</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> If unspecified, &lt;button&gt; defaults to type="submit", meaning it will submit its parent form when clicked.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>190.</strong> Which tag creates a multi-line text input field?</p>
+  <ul class="opts">
+    <li class="">A) &lt;input type="text"&gt;</li>
+    <li class="correct-opt">B) &lt;textarea&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;textbox&gt;</li>
+    <li class="">D) &lt;multiline&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;textarea&gt; creates a resizable, multi-line free-text input area, unlike the single-line &lt;input type="text"&gt;.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>191.</strong> Which tag creates a dropdown selection menu?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) &lt;select&gt; <span class="tag">correct</span></li>
+    <li class="">B) &lt;dropdown&gt;</li>
+    <li class="">C) &lt;menu&gt;</li>
+    <li class="">D) &lt;options&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;select&gt;, containing nested &lt;option&gt; elements, creates a dropdown menu of choices.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>192.</strong> Which tag defines an individual choice within a &lt;select&gt; dropdown?</p>
+  <ul class="opts">
+    <li class="">A) &lt;choice&gt;</li>
+    <li class="correct-opt">B) &lt;option&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;item&gt;</li>
+    <li class="">D) &lt;select-item&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;option&gt; defines each selectable choice inside a &lt;select&gt; element.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>193.</strong> Which tags group related form controls together with a visible border and title?</p>
+  <ul class="opts">
+    <li class="">A) &lt;group&gt; and &lt;title&gt;</li>
+    <li class="correct-opt">B) &lt;fieldset&gt; and &lt;legend&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;section&gt; and &lt;h2&gt;</li>
+    <li class="">D) &lt;form&gt; and &lt;label&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;fieldset&gt; visually and semantically groups related controls, while &lt;legend&gt; provides its caption/title.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>194.</strong> Which attribute links a &lt;label&gt; element to a specific form control by matching IDs?</p>
+  <ul class="opts">
+    <li class="">A) target</li>
+    <li class="correct-opt">B) for <span class="tag">correct</span></li>
+    <li class="">C) link</li>
+    <li class="">D) match</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The for attribute on &lt;label&gt; matches the id of the associated input, creating an explicit programmatic association.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>195.</strong> What is the alternative way to associate a label with an input, without using the for/id attributes?</p>
+  <ul class="opts">
+    <li class="">A) There is no alternative method</li>
+    <li class="correct-opt">B) Nesting the input directly inside the &lt;label&gt; element (implicit association) <span class="tag">correct</span></li>
+    <li class="">C) Using a data-label attribute</li>
+    <li class="">D) Placing them next to each other with no formal link needed</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Wrapping the input inside the &lt;label&gt; tags creates an implicit association without needing matching for/id attributes.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>196.</strong> What does the disabled attribute do to a form control?</p>
+  <ul class="opts">
+    <li class="">A) Hides it visually but its value is still submitted</li>
+    <li class="correct-opt">B) Prevents user interaction and excludes its value from form submission entirely <span class="tag">correct</span></li>
+    <li class="">C) Makes it read-only but still submits its value</li>
+    <li class="">D) Removes it from the DOM</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> A disabled control cannot be interacted with, and critically, its value is NOT included when the form is submitted.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>197.</strong> What does the readonly attribute do differently from disabled?</p>
+  <ul class="opts">
+    <li class="">A) They behave identically</li>
+    <li class="correct-opt">B) readonly prevents editing but its value IS still submitted with the form, unlike disabled <span class="tag">correct</span></li>
+    <li class="">C) readonly excludes the value from submission, same as disabled</li>
+    <li class="">D) readonly only works on &lt;select&gt; elements</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> A readonly field can't be edited by the user but its current value is still included in form submission, unlike a disabled field.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>198.</strong> What does &lt;fieldset disabled&gt; do to all form controls nested within it?</p>
+  <ul class="opts">
+    <li class="">A) Only disables the legend text</li>
+    <li class="correct-opt">B) Disables every form control nested inside that fieldset at once <span class="tag">correct</span></li>
+    <li class="">C) Has no cascading effect on children</li>
+    <li class="">D) Only affects the first child control</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Setting disabled on a &lt;fieldset&gt; disables all form controls nested within it in a single step, rather than disabling each individually.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>199.</strong> Which attribute allows an &lt;input&gt; outside a &lt;form&gt;'s DOM tree to still be associated with (and submitted as part of) that form?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) form <span class="tag">correct</span></li>
+    <li class="">B) owner</li>
+    <li class="">C) parent</li>
+    <li class="">D) link-form</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The form attribute on an input can reference a form's id elsewhere in the document, associating it with that form even though it's not nested inside it.</p>
+</div>
+<h2 id="unit2-topic-4">Input Types &amp; Attributes <span class="count">(20 questions)</span></h2>
+<div class="q-block">
+  <p class="q-text"><strong>200.</strong> What is the default value of the type attribute on &lt;input&gt; if omitted?</p>
+  <ul class="opts">
+    <li class="">A) "button"</li>
+    <li class="correct-opt">B) "text" <span class="tag">correct</span></li>
+    <li class="">C) "submit"</li>
+    <li class="">D) No default exists</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> If type is omitted entirely, &lt;input&gt; defaults to behaving as type="text".</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>201.</strong> Which input type masks entered characters, typically as dots, for sensitive data like passwords?</p>
+  <ul class="opts">
+    <li class="">A) type="hidden"</li>
+    <li class="correct-opt">B) type="password" <span class="tag">correct</span></li>
+    <li class="">C) type="secure"</li>
+    <li class="">D) type="mask"</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> type="password" visually masks each character typed, though the underlying value is still plain text unless additional security measures are applied server-side.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>202.</strong> Which input type validates that the entered text matches a basic email address format?</p>
+  <ul class="opts">
+    <li class="">A) type="text"</li>
+    <li class="correct-opt">B) type="email" <span class="tag">correct</span></li>
+    <li class="">C) type="mail"</li>
+    <li class="">D) type="address"</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> type="email" applies built-in browser validation checking for a basic valid email address pattern.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>203.</strong> Which input type is specifically designed for phone numbers?</p>
+  <ul class="opts">
+    <li class="">A) type="phone"</li>
+    <li class="correct-opt">B) type="tel" <span class="tag">correct</span></li>
+    <li class="">C) type="number"</li>
+    <li class="">D) type="contact"</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> type="tel" is intended for telephone numbers; unlike type="number" it doesn't enforce numeric-only validation, since phone numbers can include symbols like + or -.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>204.</strong> Which input type displays a numeric spinner with increment/decrement controls by default in most browsers?</p>
+  <ul class="opts">
+    <li class="">A) type="text"</li>
+    <li class="correct-opt">B) type="number" <span class="tag">correct</span></li>
+    <li class="">C) type="range"</li>
+    <li class="">D) type="numeric"</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> type="number" typically renders native up/down spinner arrows for adjusting the value.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>205.</strong> Which input type renders a slider control for selecting a value within a range, without displaying the exact number by default?</p>
+  <ul class="opts">
+    <li class="">A) type="number"</li>
+    <li class="correct-opt">B) type="range" <span class="tag">correct</span></li>
+    <li class="">C) type="slider"</li>
+    <li class="">D) type="scale"</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> type="range" renders a draggable slider UI, typically without a visible numeric readout unless added separately with JavaScript/output.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>206.</strong> Which input type provides a native date picker UI?</p>
+  <ul class="opts">
+    <li class="">A) type="calendar"</li>
+    <li class="correct-opt">B) type="date" <span class="tag">correct</span></li>
+    <li class="">C) type="day"</li>
+    <li class="">D) type="datetime"</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> type="date" provides a native browser date picker for selecting a specific day, month, and year.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>207.</strong> Which input type is used to select a specific week and year (e.g., Week 32 of 2026)?</p>
+  <ul class="opts">
+    <li class="">A) type="date"</li>
+    <li class="correct-opt">B) type="week" <span class="tag">correct</span></li>
+    <li class="">C) type="month"</li>
+    <li class="">D) type="calendar-week"</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> type="week" is specifically designed for picking a week/year combination via a native picker.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>208.</strong> Which input type is used to select a month and year, without a specific day?</p>
+  <ul class="opts">
+    <li class="">A) type="date"</li>
+    <li class="correct-opt">B) type="month" <span class="tag">correct</span></li>
+    <li class="">C) type="year"</li>
+    <li class="">D) type="calendar"</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> type="month" lets users pick just a month and year, without specifying a day.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>209.</strong> Which input type combines both a date and a time into a single local (no timezone) value?</p>
+  <ul class="opts">
+    <li class="">A) type="date"</li>
+    <li class="correct-opt">B) type="datetime-local" <span class="tag">correct</span></li>
+    <li class="">C) type="time"</li>
+    <li class="">D) type="datetime"</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> type="datetime-local" lets users select both a date and time without timezone information (plain type="datetime" was removed from the spec).</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>210.</strong> Which input type opens a native color picker?</p>
+  <ul class="opts">
+    <li class="">A) type="colour"</li>
+    <li class="correct-opt">B) type="color" <span class="tag">correct</span></li>
+    <li class="">C) type="hue"</li>
+    <li class="">D) type="paint"</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> type="color" (American spelling) renders a color-picker input, typically returning a hex color value.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>211.</strong> Which input type creates a single-selectable option among a mutually exclusive group sharing the same name attribute?</p>
+  <ul class="opts">
+    <li class="">A) type="checkbox"</li>
+    <li class="correct-opt">B) type="radio" <span class="tag">correct</span></li>
+    <li class="">C) type="select"</li>
+    <li class="">D) type="option"</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Radio buttons sharing the same name form a mutually exclusive group where only one can be selected at a time.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>212.</strong> Which input type allows multiple independent true/false selections, not mutually exclusive with others of the same name?</p>
+  <ul class="opts">
+    <li class="">A) type="radio"</li>
+    <li class="correct-opt">B) type="checkbox" <span class="tag">correct</span></li>
+    <li class="">C) type="select"</li>
+    <li class="">D) type="toggle"</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Checkboxes are independent; multiple can be checked simultaneously even if they share the same name (submitting multiple values).</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>213.</strong> Which input type is used to let users select one or more files from their device to upload?</p>
+  <ul class="opts">
+    <li class="">A) type="upload"</li>
+    <li class="correct-opt">B) type="file" <span class="tag">correct</span></li>
+    <li class="">C) type="attachment"</li>
+    <li class="">D) type="document"</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> type="file" opens the browser's native file picker dialog; adding the multiple attribute allows selecting more than one file.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>214.</strong> Which attribute on &lt;input type="file"&gt; restricts which file types the picker will suggest/accept?</p>
+  <ul class="opts">
+    <li class="">A) type</li>
+    <li class="">B) filter</li>
+    <li class="correct-opt">C) accept <span class="tag">correct</span></li>
+    <li class="">D) allow</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The accept attribute (e.g., accept="image/*") restricts/suggests which file types are shown as selectable in the file picker.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>215.</strong> Which input type renders as a clickable button styled with an image instead of default button text?</p>
+  <ul class="opts">
+    <li class="">A) type="button"</li>
+    <li class="correct-opt">B) type="image" <span class="tag">correct</span></li>
+    <li class="">C) type="picture"</li>
+    <li class="">D) type="graphic"</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> type="image" renders a submit-button-like control using a specified image (via src) instead of text, and also submits the click's x/y coordinates.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>216.</strong> Which input type is completely invisible to the user but still submits a fixed value with the form?</p>
+  <ul class="opts">
+    <li class="">A) type="invisible"</li>
+    <li class="correct-opt">B) type="hidden" <span class="tag">correct</span></li>
+    <li class="">C) type="secret"</li>
+    <li class="">D) type="none"</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> type="hidden" is not rendered visually at all but still submits its value attribute along with the rest of the form data.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>217.</strong> What does the placeholder attribute do on a text-based input?</p>
+  <ul class="opts">
+    <li class="">A) Sets a permanent value that gets submitted with the form</li>
+    <li class="correct-opt">B) Displays greyed-out hint text inside the field that disappears on typing and is NOT submitted as data <span class="tag">correct</span></li>
+    <li class="">C) Sets the field's default color</li>
+    <li class="">D) Locks the field from being edited</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> placeholder is purely a visual hint shown when the field is empty; it's never included in the submitted form data, unlike the value attribute.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>218.</strong> What is the effect of the step attribute on &lt;input type="number"&gt;?</p>
+  <ul class="opts">
+    <li class="">A) Sets the number of digits allowed</li>
+    <li class="correct-opt">B) Defines the increment granularity for valid values and spinner controls, e.g. step="5" only allows multiples of 5 from the min <span class="tag">correct</span></li>
+    <li class="">C) Sets the field's width in pixels</li>
+    <li class="">D) Has no functional effect</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> step controls the increment used by the spinner buttons and defines which values are considered valid for constraint validation.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>219.</strong> Which attribute, when added to &lt;input type="text"&gt;, links it to a &lt;datalist&gt; providing autocomplete suggestions?</p>
+  <ul class="opts">
+    <li class="">A) autocomplete</li>
+    <li class="correct-opt">B) list <span class="tag">correct</span></li>
+    <li class="">C) suggestions</li>
+    <li class="">D) options</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The list attribute references a &lt;datalist&gt;'s id, providing a dropdown of suggested (but not restricted) autocomplete values as the user types.</p>
+</div>
+<h2 id="unit2-topic-5">Form Validation Basics <span class="count">(14 questions)</span></h2>
+<div class="q-block">
+  <p class="q-text"><strong>220.</strong> Which attribute makes a form field mandatory before the form can be submitted?</p>
+  <ul class="opts">
+    <li class="">A) mandatory</li>
+    <li class="correct-opt">B) required <span class="tag">correct</span></li>
+    <li class="">C) validate</li>
+    <li class="">D) must-fill</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The boolean required attribute triggers native browser validation, blocking submission if that field is left empty.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>221.</strong> What happens by default when a form with a required empty field is submitted?</p>
+  <ul class="opts">
+    <li class="">A) The form submits anyway, ignoring the empty field</li>
+    <li class="correct-opt">B) The browser blocks submission and shows a native validation message near that field <span class="tag">correct</span></li>
+    <li class="">C) The page crashes</li>
+    <li class="">D) The field is automatically filled with a default value</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Native HTML5 constraint validation prevents submission and displays a browser-generated prompt/message for the invalid field.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>222.</strong> Which attribute on &lt;form&gt; disables the browser's built-in validation entirely on submission?</p>
+  <ul class="opts">
+    <li class="">A) skipvalidate</li>
+    <li class="correct-opt">B) novalidate <span class="tag">correct</span></li>
+    <li class="">C) disable-validation</li>
+    <li class="">D) no-check</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> novalidate on the &lt;form&gt; element tells the browser to skip all native constraint validation checks when submitting.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>223.</strong> Which attribute restricts text input length to a maximum number of characters?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) maxlength <span class="tag">correct</span></li>
+    <li class="">B) max</li>
+    <li class="">C) limit</li>
+    <li class="">D) length</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> maxlength restricts the maximum number of characters a text-based input or textarea will accept.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>224.</strong> Which attribute sets a minimum number of characters required in a text input for it to be considered valid?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) minlength <span class="tag">correct</span></li>
+    <li class="">B) min</li>
+    <li class="">C) required-length</li>
+    <li class="">D) floor</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> minlength enforces a minimum character count for validation purposes on text-based inputs.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>225.</strong> Which attributes together restrict numeric input to a valid range, e.g. between 1 and 100?</p>
+  <ul class="opts">
+    <li class="">A) minlength and maxlength</li>
+    <li class="correct-opt">B) min and max <span class="tag">correct</span></li>
+    <li class="">C) low and high</li>
+    <li class="">D) floor and ceiling</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> min and max define the acceptable numeric (or date/time) range for inputs like type="number", type="range", or type="date".</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>226.</strong> Which attribute allows you to specify a custom regular expression pattern that the input's value must match to be valid?</p>
+  <ul class="opts">
+    <li class="">A) regex</li>
+    <li class="correct-opt">B) pattern <span class="tag">correct</span></li>
+    <li class="">C) format</li>
+    <li class="">D) validate-as</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The pattern attribute accepts a regular expression; the input's value must match it for the field to pass native validation.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>227.</strong> What CSS pseudo-class automatically applies to a form field that currently satisfies all its validation constraints?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) :valid <span class="tag">correct</span></li>
+    <li class="">B) :correct</li>
+    <li class="">C) :passed</li>
+    <li class="">D) :ok</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The :valid CSS pseudo-class matches form controls whose current value satisfies all applicable constraint validation rules.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>228.</strong> What CSS pseudo-class applies to a form field that currently fails its validation constraints?</p>
+  <ul class="opts">
+    <li class="">A) :error</li>
+    <li class="correct-opt">B) :invalid <span class="tag">correct</span></li>
+    <li class="">C) :failed</li>
+    <li class="">D) :wrong</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The :invalid pseudo-class matches controls that do not currently satisfy their validation constraints, commonly used to show red borders/error styling.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>229.</strong> What is the key difference between client-side and server-side form validation?</p>
+  <ul class="opts">
+    <li class="">A) They are identical and redundant to use both</li>
+    <li class="correct-opt">B) Client-side validation (HTML/JS) gives instant feedback in the browser but can be bypassed; server-side validation is the authoritative, secure check that should always also be performed <span class="tag">correct</span></li>
+    <li class="">C) Server-side validation is optional if client-side validation exists</li>
+    <li class="">D) Client-side validation is more secure than server-side</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Client-side validation improves user experience with instant feedback, but since it can be bypassed (e.g., via disabled JS or direct API calls), server-side validation is essential as the true security/data-integrity check.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>230.</strong> Why can client-side-only validation never be fully trusted for security purposes?</p>
+  <ul class="opts">
+    <li class="">A) It's actually completely secure and sufficient on its own</li>
+    <li class="correct-opt">B) Users can disable JavaScript, modify HTML, or send requests directly (bypassing the browser UI entirely), circumventing any client-side checks <span class="tag">correct</span></li>
+    <li class="">C) Client-side validation always fails randomly</li>
+    <li class="">D) Browsers don't support client-side validation</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Since all client-side validation logic and HTML constraints can be bypassed by a motivated user (e.g., via browser dev tools or direct HTTP requests), server-side validation remains essential for actual data integrity and security.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>231.</strong> Which JavaScript method can be used to check if a form field currently passes its HTML5 validation constraints?</p>
+  <ul class="opts">
+    <li class="">A) element.isValid()</li>
+    <li class="correct-opt">B) element.checkValidity() <span class="tag">correct</span></li>
+    <li class="">C) element.validate()</li>
+    <li class="">D) element.testValid()</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> checkValidity() returns true or false based on whether the element currently satisfies its constraint validation rules, and can trigger the invalid event if false.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>232.</strong> Which HTML5 input attribute provides suggested (but not enforced/restrictive) autocomplete values via a linked list?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) &lt;input list="id"&gt; paired with a &lt;datalist&gt; <span class="tag">correct</span></li>
+    <li class="">B) pattern attribute</li>
+    <li class="">C) required attribute</li>
+    <li class="">D) placeholder attribute</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The list attribute pointing to a &lt;datalist&gt;'s id provides suggested values in a dropdown, but unlike &lt;select&gt;, users can still type any custom value.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>233.</strong> What does the multiple attribute do when added to &lt;input type="email"&gt;, in terms of validation?</p>
+  <ul class="opts">
+    <li class="">A) Requires exactly two email addresses</li>
+    <li class="correct-opt">B) Allows a comma-separated list of email addresses, each individually validated against the email format <span class="tag">correct</span></li>
+    <li class="">C) Has no effect on email inputs</li>
+    <li class="">D) Disables validation entirely</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> With multiple, the field accepts a comma-separated list of addresses and validates that each one individually matches a valid email pattern.</p>
+</div>
+<h2 id="unit2-topic-6">Tables &amp; Data Representation <span class="count">(14 questions)</span></h2>
+<div class="q-block">
+  <p class="q-text"><strong>234.</strong> Which tag creates an HTML table?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) &lt;table&gt; <span class="tag">correct</span></li>
+    <li class="">B) &lt;grid&gt;</li>
+    <li class="">C) &lt;data&gt;</li>
+    <li class="">D) &lt;tab&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;table&gt; is the container element for tabular data, holding rows and cells.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>235.</strong> Which tag defines a single row within a table?</p>
+  <ul class="opts">
+    <li class="">A) &lt;td&gt;</li>
+    <li class="correct-opt">B) &lt;tr&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;th&gt;</li>
+    <li class="">D) &lt;row&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;tr&gt; (table row) contains a horizontal set of cells, either &lt;td&gt; or &lt;th&gt;.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>236.</strong> Which tag defines a standard data cell within a table row?</p>
+  <ul class="opts">
+    <li class="">A) &lt;th&gt;</li>
+    <li class="correct-opt">B) &lt;td&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;data&gt;</li>
+    <li class="">D) &lt;cell&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;td&gt; (table data) defines a standard, non-header cell containing data.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>237.</strong> Which tag defines a header cell, typically bold and centered by default?</p>
+  <ul class="opts">
+    <li class="">A) &lt;td&gt;</li>
+    <li class="correct-opt">B) &lt;th&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;head&gt;</li>
+    <li class="">D) &lt;header&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;th&gt; (table header) marks a cell as a header for its row or column, and is semantically distinct from a regular &lt;td&gt;.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>238.</strong> Which attribute on &lt;th&gt; specifies whether it's a header for a row, column, or group?</p>
+  <ul class="opts">
+    <li class="">A) type</li>
+    <li class="correct-opt">B) scope <span class="tag">correct</span></li>
+    <li class="">C) role</li>
+    <li class="">D) header-for</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The scope attribute (values: row, col, rowgroup, colgroup) clarifies what a header cell applies to, important for accessibility.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>239.</strong> Which tag groups the header row(s) of a table semantically?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) &lt;thead&gt; <span class="tag">correct</span></li>
+    <li class="">B) &lt;tbody&gt;</li>
+    <li class="">C) &lt;tfoot&gt;</li>
+    <li class="">D) &lt;theader&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;thead&gt; semantically wraps the header row(s), separate from the main data in &lt;tbody&gt;.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>240.</strong> Which tag groups the main body content rows of a table?</p>
+  <ul class="opts">
+    <li class="">A) &lt;thead&gt;</li>
+    <li class="correct-opt">B) &lt;tbody&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;tfoot&gt;</li>
+    <li class="">D) &lt;tbase&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;tbody&gt; wraps the primary data rows of the table, distinct from header and footer groupings.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>241.</strong> Which tag groups footer row(s), often used for totals or summaries?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) &lt;tfoot&gt; <span class="tag">correct</span></li>
+    <li class="">B) &lt;tbottom&gt;</li>
+    <li class="">C) &lt;tsummary&gt;</li>
+    <li class="">D) &lt;tend&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;tfoot&gt; semantically wraps footer rows, commonly holding totals or summary data.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>242.</strong> Which tag provides a title/caption describing the entire table's content?</p>
+  <ul class="opts">
+    <li class="">A) &lt;title&gt;</li>
+    <li class="correct-opt">B) &lt;caption&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;th colspan="full"&gt;</li>
+    <li class="">D) &lt;label&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;caption&gt; must be the first child of &lt;table&gt; and provides an accessible title for the whole table.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>243.</strong> Which attribute merges a table cell horizontally across multiple columns?</p>
+  <ul class="opts">
+    <li class="">A) rowspan</li>
+    <li class="correct-opt">B) colspan <span class="tag">correct</span></li>
+    <li class="">C) merge</li>
+    <li class="">D) span</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> colspan expands a cell to span across the specified number of columns.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>244.</strong> Which attribute merges a table cell vertically across multiple rows?</p>
+  <ul class="opts">
+    <li class="">A) colspan</li>
+    <li class="correct-opt">B) rowspan <span class="tag">correct</span></li>
+    <li class="">C) vspan</li>
+    <li class="">D) merge-rows</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> rowspan expands a cell to span vertically across the specified number of rows.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>245.</strong> Why is it considered bad practice to use HTML tables purely for visual page layout (rather than tabular data)?</p>
+  <ul class="opts">
+    <li class="">A) Tables cannot be styled with CSS at all</li>
+    <li class="correct-opt">B) It conflates presentation with semantic meaning, confuses screen readers trying to interpret actual data relationships, and is inflexible for responsive design compared to CSS layout tools <span class="tag">correct</span></li>
+    <li class="">C) Browsers no longer support table-based layouts</li>
+    <li class="">D) It's actually still the recommended best practice today</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Using tables for layout misrepresents non-tabular content as data tables to assistive technology, and is far less flexible than modern CSS layout methods like Flexbox/Grid.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>246.</strong> Which attribute association method links a &lt;td&gt; to its corresponding header cell(s) for complex tables, using matching IDs?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) The headers attribute on &lt;td&gt;, referencing the id of the relevant &lt;th&gt; <span class="tag">correct</span></li>
+    <li class="">B) The for attribute on td</li>
+    <li class="">C) The link attribute on th</li>
+    <li class="">D) There is no way to do this</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> For complex tables with multi-level headers, the headers attribute on a &lt;td&gt; can list the id(s) of its associated &lt;th&gt; cells, aiding screen reader interpretation.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>247.</strong> Which is the best semantic choice for presenting a spreadsheet-like dataset (rows of records with consistent columns)?</p>
+  <ul class="opts">
+    <li class="">A) A series of &lt;div&gt; elements styled with CSS Grid</li>
+    <li class="correct-opt">B) A properly structured &lt;table&gt; with &lt;thead&gt;, &lt;tbody&gt;, and appropriate &lt;th&gt; cells <span class="tag">correct</span></li>
+    <li class="">C) An unordered list &lt;ul&gt;</li>
+    <li class="">D) A &lt;pre&gt; block with manually aligned text</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Genuinely tabular data with rows/columns of related values is exactly the semantic use case tables are designed and best suited for.</p>
+</div>
+<h2 id="unit2-topic-7">Accessibility Standards (WCAG/ARIA) <span class="count">(17 questions)</span></h2>
+<div class="q-block">
+  <p class="q-text"><strong>248.</strong> What does WCAG stand for?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) Web Content Accessibility Guidelines <span class="tag">correct</span></li>
+    <li class="">B) World Content Access Group</li>
+    <li class="">C) Web Compliance and Accessibility Grade</li>
+    <li class="">D) Website Coding and Accessibility Guide</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> WCAG (Web Content Accessibility Guidelines) is the internationally recognized standard for web accessibility, published by the W3C.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>249.</strong> What are the four main principles WCAG is organized around, often remembered by the acronym POUR?</p>
+  <ul class="opts">
+    <li class="">A) Portable, Open, Universal, Responsive</li>
+    <li class="correct-opt">B) Perceivable, Operable, Understandable, Robust <span class="tag">correct</span></li>
+    <li class="">C) Practical, Objective, Usable, Reliable</li>
+    <li class="">D) Precise, Ordered, Uniform, Readable</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> POUR stands for Perceivable, Operable, Understandable, and Robust — the four foundational principles underlying all WCAG success criteria.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>250.</strong> WCAG defines three conformance levels. What are they?</p>
+  <ul class="opts">
+    <li class="">A) Bronze, Silver, Gold</li>
+    <li class="correct-opt">B) A, AA, AAA <span class="tag">correct</span></li>
+    <li class="">C) 1, 2, 3</li>
+    <li class="">D) Basic, Standard, Premium</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> WCAG conformance levels are A (minimum), AA (mid-range, most commonly required/targeted), and AAA (highest, most stringent).</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>251.</strong> Which WCAG conformance level is most commonly targeted/required by organizations and legal standards?</p>
+  <ul class="opts">
+    <li class="">A) A</li>
+    <li class="correct-opt">B) AA <span class="tag">correct</span></li>
+    <li class="">C) AAA</li>
+    <li class="">D) There's no common target</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Level AA is widely adopted as the practical standard target by most legal requirements and organizational accessibility policies, balancing rigor with feasibility.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>252.</strong> What does ARIA stand for?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) Accessible Rich Internet Applications <span class="tag">correct</span></li>
+    <li class="">B) Automated Responsive Interface Adjustments</li>
+    <li class="">C) Adaptive Rendering for Internet Accessibility</li>
+    <li class="">D) Assistive Reading Interface Application</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> ARIA (Accessible Rich Internet Applications) is a set of attributes that enhance accessibility, especially for dynamic/custom UI widgets not natively covered by HTML.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>253.</strong> What is the 'first rule of ARIA use'?</p>
+  <ul class="opts">
+    <li class="">A) Always add as many ARIA attributes as possible</li>
+    <li class="correct-opt">B) If a native HTML element or attribute already provides the needed semantics/behavior, use that instead of re-purposing an element with ARIA <span class="tag">correct</span></li>
+    <li class="">C) ARIA should always be used instead of native HTML elements</li>
+    <li class="">D) ARIA attributes should never be combined with HTML5 elements</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The WAI-ARIA spec's first rule advises using native semantic HTML wherever possible, since ARIA only adds semantic meaning/roles without any built-in behavior (like keyboard handling).</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>254.</strong> What does the aria-label attribute do?</p>
+  <ul class="opts">
+    <li class="">A) Sets a visible text label displayed on screen</li>
+    <li class="correct-opt">B) Provides an accessible name for an element, announced by screen readers, without necessarily displaying visible text <span class="tag">correct</span></li>
+    <li class="">C) Changes the element's CSS class</li>
+    <li class="">D) Sets the element's tooltip only on hover</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> aria-label provides a text alternative used specifically for accessibility purposes, read by assistive technology, without needing corresponding visible text.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>255.</strong> What does the aria-hidden="true" attribute do to an element?</p>
+  <ul class="opts">
+    <li class="">A) Deletes the element from the page entirely</li>
+    <li class="correct-opt">B) Hides the element from assistive technology's accessibility tree while it may still be visually present <span class="tag">correct</span></li>
+    <li class="">C) Only hides it from search engines</li>
+    <li class="">D) Makes it completely invisible for all users, including sighted ones</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> aria-hidden="true" removes an element from the accessibility tree (so screen readers skip it) while it can remain visually rendered, often used for purely decorative icons.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>256.</strong> Which ARIA attribute would you use on a live region to announce dynamically updating content (like a chat message or notification) to screen reader users?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) aria-live <span class="tag">correct</span></li>
+    <li class="">B) aria-update</li>
+    <li class="">C) aria-dynamic</li>
+    <li class="">D) aria-notify</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> aria-live (with values like "polite" or "assertive") marks a region whose content changes should be automatically announced by screen readers without requiring focus to move there.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>257.</strong> What is the purpose of the role attribute in ARIA?</p>
+  <ul class="opts">
+    <li class="">A) Sets the element's CSS styling role</li>
+    <li class="correct-opt">B) Defines what type of UI widget/semantic role an element represents to assistive technology, e.g. role="button" or role="alert" <span class="tag">correct</span></li>
+    <li class="">C) Only used for form elements</li>
+    <li class="">D) Controls the element's z-index/stacking order</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> The role attribute explicitly tells assistive technology what kind of widget or landmark an element represents, useful when native HTML doesn't already convey this.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>258.</strong> Why is it discouraged to add role="button" to a &lt;div&gt; instead of just using a native &lt;button&gt; element?</p>
+  <ul class="opts">
+    <li class="">A) role="button" is invalid HTML</li>
+    <li class="correct-opt">B) While role="button" announces it AS a button to screen readers, it does NOT provide the native keyboard focusability and Enter/Space activation that a real &lt;button&gt; gets automatically — those must be manually reimplemented <span class="tag">correct</span></li>
+    <li class="">C) There's no difference; both behave identically automatically</li>
+    <li class="">D) Divs cannot have ARIA roles applied to them at all</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> ARIA roles only affect the accessibility tree's semantic announcement — they don't grant any of the native keyboard interaction behaviors a real &lt;button&gt; provides out of the box, which then must be manually coded (tabindex, keydown handlers, etc.).</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>259.</strong> What does WCAG's 'Perceivable' principle primarily address?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) Whether content and UI components are presentable to users in ways they can perceive (e.g., text alternatives for images, captions for video) <span class="tag">correct</span></li>
+    <li class="">B) Whether a page loads quickly</li>
+    <li class="">C) Whether the site works in every browser</li>
+    <li class="">D) Whether the site uses semantic HTML exclusively</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Perceivable ensures information and UI components can be perceived by users through at least one sense, such as providing text alternatives for non-text content.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>260.</strong> What does WCAG's 'Operable' principle primarily address?</p>
+  <ul class="opts">
+    <li class="">A) Color scheme choices</li>
+    <li class="correct-opt">B) Whether all UI components and navigation can be operated by various input methods, including keyboard-only use, without requiring functionality only mouse users can access <span class="tag">correct</span></li>
+    <li class="">C) Server response times</li>
+    <li class="">D) Database structure</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Operable ensures interface components and navigation are usable via multiple input methods, notably including full keyboard operability without requiring a mouse.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>261.</strong> What does WCAG's 'Understandable' principle primarily address?</p>
+  <ul class="opts">
+    <li class="">A) Whether the underlying code is understandable to developers only</li>
+    <li class="correct-opt">B) Whether information and the operation of the UI are understandable to users, including readable text and predictable interface behavior <span class="tag">correct</span></li>
+    <li class="">C) Server-side logic clarity</li>
+    <li class="">D) Database schema design</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Understandable focuses on making content readable/comprehensible and ensuring the interface behaves in predictable, learnable ways for users.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>262.</strong> What does WCAG's 'Robust' principle primarily address?</p>
+  <ul class="opts">
+    <li class="">A) Physical durability of servers</li>
+    <li class="correct-opt">B) Content being robust enough to be reliably interpreted by a wide variety of user agents, including current and future assistive technologies <span class="tag">correct</span></li>
+    <li class="">C) Only applies to mobile devices</li>
+    <li class="">D) Password security strength</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Robust ensures content can be reliably interpreted across a broad range of user agents and assistive technologies, both now and as they evolve, largely through valid, well-formed markup.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>263.</strong> Which ARIA attribute indicates the current state of a toggleable control, such as whether a menu is expanded?</p>
+  <ul class="opts">
+    <li class="">A) aria-open</li>
+    <li class="correct-opt">B) aria-expanded <span class="tag">correct</span></li>
+    <li class="">C) aria-state</li>
+    <li class="">D) aria-toggled</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> aria-expanded (true/false) communicates whether a collapsible/expandable widget, like a dropdown menu, is currently open or closed.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>264.</strong> Which ARIA attribute marks a required form field for assistive technology, complementing (or in place of) the native HTML required attribute?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) aria-required <span class="tag">correct</span></li>
+    <li class="">B) aria-mandatory</li>
+    <li class="">C) aria-needed</li>
+    <li class="">D) aria-must</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> aria-required="true" can be used to indicate a required field to assistive technology, though using the native HTML required attribute is generally preferred when possible since it also triggers built-in validation.</p>
+</div>
+<h2 id="unit2-topic-8">Responsive Content Structuring <span class="count">(14 questions)</span></h2>
+<div class="q-block">
+  <p class="q-text"><strong>265.</strong> What does 'responsive web design' primarily aim to achieve?</p>
+  <ul class="opts">
+    <li class="">A) Making a website respond faster to server requests</li>
+    <li class="correct-opt">B) Making a website's layout and content adapt smoothly to different screen sizes and devices <span class="tag">correct</span></li>
+    <li class="">C) Making forms validate faster</li>
+    <li class="">D) Improving database query response times</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Responsive design ensures a single website adapts its layout, images, and content presentation across varying screen sizes, from mobile phones to large desktop monitors.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>266.</strong> Which meta tag is essential in &lt;head&gt; for responsive design to function properly on mobile devices?</p>
+  <ul class="opts">
+    <li class="">A) &lt;meta name="mobile" content="yes"&gt;</li>
+    <li class="correct-opt">B) &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt; <span class="tag">correct</span></li>
+    <li class="">C) &lt;meta name="responsive" content="true"&gt;</li>
+    <li class="">D) &lt;meta charset="responsive"&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Without this viewport meta tag, mobile browsers often render pages at a desktop-width scale and zoom out, breaking responsive CSS behavior.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>267.</strong> What is a 'media query' used for in responsive design?</p>
+  <ul class="opts">
+    <li class="">A) Querying a database for media files</li>
+    <li class="correct-opt">B) A CSS technique that applies different styles based on conditions like viewport width, enabling responsive layout changes <span class="tag">correct</span></li>
+    <li class="">C) An HTML tag for embedding audio</li>
+    <li class="">D) A JavaScript function for detecting mouse clicks</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Media queries (a CSS feature) let you apply different style rules conditionally based on characteristics like screen width, enabling layouts to adapt responsively.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>268.</strong> What is a 'mobile-first' approach to responsive design?</p>
+  <ul class="opts">
+    <li class="">A) Designing exclusively for mobile with no desktop consideration</li>
+    <li class="correct-opt">B) Writing base CSS styles targeting small screens first, then progressively enhancing/adjusting for larger screens via media queries <span class="tag">correct</span></li>
+    <li class="">C) Building a separate mobile-only website</li>
+    <li class="">D) Ignoring desktop users entirely</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Mobile-first design starts with base styles for small screens, then uses min-width media queries to add complexity/layout changes for progressively larger screens.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>269.</strong> Which HTML element, combined with srcset, allows different images to be loaded based on screen size or resolution, all within one &lt;img&gt; tag?</p>
+  <ul class="opts">
+    <li class="correct-opt">A) The srcset and sizes attributes directly on &lt;img&gt; <span class="tag">correct</span></li>
+    <li class="">B) The alt attribute</li>
+    <li class="">C) The loading attribute</li>
+    <li class="">D) The class attribute</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> srcset (listing multiple image sources with width/density descriptors) combined with sizes lets a single &lt;img&gt; natively adapt to different screen conditions without needing &lt;picture&gt;.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>270.</strong> Which element provides more explicit control than srcset alone, allowing entirely different image files (e.g., cropped differently) at different breakpoints?</p>
+  <ul class="opts">
+    <li class="">A) &lt;img&gt; alone</li>
+    <li class="correct-opt">B) &lt;picture&gt;, using nested &lt;source&gt; elements with media conditions <span class="tag">correct</span></li>
+    <li class="">C) &lt;svg&gt;</li>
+    <li class="">D) &lt;canvas&gt;</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> &lt;picture&gt; with &lt;source media="..."&gt; allows swapping to art-directed, differently cropped/composed images at specific breakpoints, beyond just resolution switching.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>271.</strong> Why are relative units like % , em, rem, or vw/vh often preferred over fixed px units in responsive layouts?</p>
+  <ul class="opts">
+    <li class="">A) Fixed px units are actually always better for responsiveness</li>
+    <li class="correct-opt">B) Relative units scale proportionally to their context (parent size, root font size, or viewport), adapting more fluidly across different screen sizes <span class="tag">correct</span></li>
+    <li class="">C) There's no practical difference between relative and fixed units</li>
+    <li class="">D) Relative units only work in older browsers</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Relative units automatically scale based on context (like viewport size or root font size), which helps layouts and typography adapt fluidly, unlike rigid fixed pixel values.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>272.</strong> What is the purpose of CSS Flexbox in structuring responsive content?</p>
+  <ul class="opts">
+    <li class="">A) It has no relation to responsive design</li>
+    <li class="correct-opt">B) It provides a flexible one-dimensional layout model that can easily reflow items (e.g., wrap to new lines) based on available space <span class="tag">correct</span></li>
+    <li class="">C) It's exclusively for animations</li>
+    <li class="">D) It replaces the need for HTML entirely</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Flexbox's ability to grow, shrink, and wrap items based on available container space makes it a key tool for building responsive component layouts.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>273.</strong> What is the purpose of CSS Grid's fr unit and auto-fit/auto-fill in responsive layouts?</p>
+  <ul class="opts">
+    <li class="">A) They have no responsive design use</li>
+    <li class="correct-opt">B) They allow grid tracks to flexibly distribute available space and automatically adjust the number of columns based on container width, without media queries in many cases <span class="tag">correct</span></li>
+    <li class="">C) They only work for text sizing</li>
+    <li class="">D) They control image compression</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> fr units distribute available space proportionally, and auto-fit/auto-fill with minmax() let grids automatically reflow column counts responsively, often without needing explicit media query breakpoints.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>274.</strong> Why should tables containing wide datasets be given special consideration in responsive design?</p>
+  <ul class="opts">
+    <li class="">A) Tables automatically become responsive with no extra work needed</li>
+    <li class="correct-opt">B) Wide tables can overflow small screens, so techniques like horizontal scrolling containers or restructuring the display are often needed for smaller viewports <span class="tag">correct</span></li>
+    <li class="">C) Tables should never be used on responsive websites</li>
+    <li class="">D) Tables only need width:100% and nothing else</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Because tables have many columns of fixed content, they commonly need extra responsive handling, such as wrapping them in a horizontally scrollable container on small screens.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>275.</strong> What does 'progressive enhancement' mean as a responsive/accessible design philosophy?</p>
+  <ul class="opts">
+    <li class="">A) Only building for the newest, most powerful devices</li>
+    <li class="correct-opt">B) Building a solid, functional baseline experience that works everywhere, then layering on enhanced features/styling for browsers/devices that support them <span class="tag">correct</span></li>
+    <li class="">C) Deprecating older browsers entirely</li>
+    <li class="">D) Only using JavaScript frameworks</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Progressive enhancement starts with core, universally accessible functionality and content, then adds richer interactivity/styling as an enhancement for capable browsers/devices, rather than requiring those features to function at all.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>276.</strong> Why is testing responsive designs across multiple actual screen sizes/devices (not just resizing a desktop browser) considered best practice?</p>
+  <ul class="opts">
+    <li class="">A) It's unnecessary since all browsers render identically</li>
+    <li class="correct-opt">B) Real devices can have different rendering engines, touch interaction behaviors, and performance characteristics that a simple resized desktop browser window doesn't fully replicate <span class="tag">correct</span></li>
+    <li class="">C) Desktop browser resizing is always 100% accurate</li>
+    <li class="">D) Only Safari needs separate testing</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Actual mobile/tablet devices can behave differently in rendering, touch handling, and performance compared to just shrinking a desktop browser window, making real device testing valuable.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>277.</strong> What is a 'breakpoint' in responsive design?</p>
+  <ul class="opts">
+    <li class="">A) A point where the website crashes</li>
+    <li class="correct-opt">B) A specific viewport width defined in a media query where the layout intentionally changes to better suit that screen size <span class="tag">correct</span></li>
+    <li class="">C) A JavaScript debugging tool only</li>
+    <li class="">D) A server-side caching mechanism</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> A breakpoint is a chosen viewport width threshold at which the CSS layout is adjusted (e.g., switching from a 3-column to a 1-column layout) via a media query.</p>
+</div>
+<div class="q-block">
+  <p class="q-text"><strong>278.</strong> Why is 'content reflow' (as opposed to horizontal scrolling of the whole page) generally preferred in responsive design?</p>
+  <ul class="opts">
+    <li class="">A) Horizontal scrolling of the entire page is actually the preferred modern approach</li>
+    <li class="correct-opt">B) Content that reflows (wraps, stacks, resizes) to fit the viewport avoids forcing users to scroll sideways to read content, which is generally a poor and disorienting user experience <span class="tag">correct</span></li>
+    <li class="">C) Reflow only matters for images, not text</li>
+    <li class="">D) There's no meaningful UX difference between the two approaches</li>
+  </ul>
+  <p class="explain"><em>Explanation:</em> Requiring horizontal scrolling to read normal page content is widely considered poor UX; well-structured responsive content instead reflows (wraps/stacks) to fit within the viewport width.</p>
+</div>
+</body>
+</html>
