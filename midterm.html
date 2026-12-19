@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced HTML Quiz — 150 Questions</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        max-width: 720px;
+        margin: 30px auto;
+        padding: 0 15px;
+        background: #f7f7f7;
+        color: #222;
+    }
+    h1 {
+        text-align: center;
+        margin-bottom: 5px;
+    }
+    .subtitle {
+        text-align: center;
+        color: #666;
+        margin-top: 0;
+        margin-bottom: 25px;
+    }
+
+    /* ---------- Menu screen ---------- */
+    #menuScreen {
+        background: #fff;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        padding: 25px;
+    }
+    #menuScreen h2 {
+        margin-top: 0;
+        text-align: center;
+    }
+    .part-btn {
+        display: block;
+        width: 100%;
+        text-align: left;
+        padding: 14px 16px;
+        margin: 10px 0;
+        border: 1px solid #999;
+        border-radius: 6px;
+        background: #fafafa;
+        cursor: pointer;
+        font-size: 16px;
+    }
+    .part-btn:hover {
+        background: #eef;
+        border-color: #2f5d50;
+    }
+    .part-btn .p-title {
+        font-weight: bold;
+        display: block;
+    }
+    .part-btn .p-sub {
+        font-size: 13px;
+        color: #666;
+    }
+    .part-btn .p-score {
+        float: right;
+        font-size: 13px;
+        color: #2f5d50;
+        font-weight: bold;
+    }
+
+    /* ---------- Quiz screen ---------- */
+    #progress {
+        text-align: center;
+        margin-bottom: 15px;
+        font-weight: bold;
+        color: #444;
+    }
+    .question-box {
+        background: #fff;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        padding: 20px;
+    }
+    .question-text {
+        font-size: 17px;
+        margin-bottom: 15px;
+        white-space: pre-wrap;
+        font-family: Arial, sans-serif;
+    }
+    .question-text code, .question-text.code-block {
+        font-family: Consolas, Menlo, monospace;
+    }
+    .option {
+        display: block;
+        width: 100%;
+        text-align: left;
+        padding: 10px;
+        margin: 8px 0;
+        border: 1px solid #999;
+        border-radius: 5px;
+        background: #fafafa;
+        cursor: pointer;
+        font-size: 15px;
+        font-family: Consolas, Menlo, monospace;
+    }
+    .option:hover {
+        background: #eef;
+    }
+    .correct {
+        background: #c8f7c5 !important;
+        border-color: green;
+    }
+    .wrong {
+        background: #f7c5c5 !important;
+        border-color: red;
+    }
+    #feedback {
+        margin-top: 12px;
+        font-weight: bold;
+        min-height: 20px;
+        font-family: Arial, sans-serif;
+    }
+    #explainText {
+        margin-top: 6px;
+        color: #444;
+        font-size: 14px;
+        font-family: Arial, sans-serif;
+    }
+    .btn {
+        margin-top: 15px;
+        padding: 10px 20px;
+        font-size: 15px;
+        cursor: pointer;
+        border: none;
+        border-radius: 5px;
+        color: white;
+    }
+    #nextBtn {
+        background: #2f5d50;
+        display: none;
+    }
+    #nextBtn:hover { background: #244a40; }
+    #backBtn {
+        background: #888;
+        margin-right: 8px;
+    }
+    #backBtn:hover { background: #666; }
+
+    /* ---------- Result screen ---------- */
+    #resultBox {
+        text-align: center;
+        background: #fff;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        padding: 30px;
+        display: none;
+    }
+    #resultBox h2 { margin-top: 0; }
+    #restartBtn { background: #a3512b; }
+    #restartBtn:hover { background: #83401f; }
+    #menuFromResultBtn { background: #888; margin-right: 8px; }
+    #menuFromResultBtn:hover { background: #666; }
+
+    .hidden { display: none !important; }
+</style>
+</head>
+<body>
+
+<h1>Advanced HTML Quiz</h1>
+<p class="subtitle">150 tricky questions on HTML behavior, split into 5 parts of 30</p>
+
+<!-- ================= MENU SCREEN ================= -->
+<div id="menuScreen">
+    <h2>Choose a part to begin</h2>
+    <div id="partList"></div>
+</div>
+
+<!-- ================= QUIZ SCREEN ================= -->
+<p id="progress" class="hidden"></p>
+<div class="question-box hidden" id="quizBox">
+    <div class="question-text" id="questionText"></div>
+    <div id="optionsContainer"></div>
+    <div id="feedback"></div>
+    <div id="explainText"></div>
+    <div>
+        <button class="btn" id="backBtn" onclick="backToMenu()">Back to Menu</button>
+        <button class="btn" id="nextBtn" onclick="nextQuestion()">Next Question</button>
+    </div>
+</div>
+
+<!-- ================= RESULT SCREEN ================= -->
+<div id="resultBox">
+    <h2>Part Complete!</h2>
+    <p id="scoreText"></p>
+    <button class="btn" id="menuFromResultBtn" onclick="backToMenu()">Back to Menu</button>
+    <button class="btn" id="restartBtn" onclick="restartPart()">Retry This Part</button>
+</div>
+
+<script>
+// 150 advanced HTML questions, grouped into 5 parts of 30 each.
+// Each question: { q, options[4], answer (0-3), explain }
+
+const partTitles = [
+  "Part 1 — Lists & Nesting",
+  "Part 2 — Tables & Forms",
+  "Part 3 — Attributes & Defaults",
+  "Part 4 — Semantic & Structural Edge Cases",
+  "Part 5 — Media, Links & Mixed Behavior"
+];
+
+const quizParts = [
+
+// ================= PART 1 — Lists & Nesting (30) =================
+[
+{q:"By default, how will a browser render this nesting?\n<ul>\n <li>Fruits\n  <ul>\n   <li>Apple</li>\n   <li>Banana\n    <ul><li>Yellow Banana</li></ul>\n   </li>\n  </ul>\n </li>\n</ul>",
+ options:["Disc → Circle → Square","Circle → Disc → Square","Disc → Square → Circle","Disc → Disc → Disc"],
+ answer:0, explain:"Browsers cycle bullet styles by nesting depth for <ul>: level 1 = disc, level 2 = circle, level 3 = square (by default browser stylesheet)."},
+
+{q:"What is the effect of the reversed attribute in <ol>?",
+ options:["Numbers are shown in reverse order but items remain the same","Items appear in reverse order","Both items and numbering are reversed","It has no effect"],
+ answer:0, explain:"reversed only reverses the counting direction (high to low); it does not change the physical order the <li> elements appear in the DOM."},
+
+{q:'Which attribute combination will produce output starting with "iii. Step1, iv. Step2"?',
+ options:['<ol type="I" start="3">','<ol type="i" start="3">','<ol type="i" start="2">','<ol type="1" start="3">'],
+ answer:1, explain:'type="i" gives lowercase Roman numerals; start is always a plain integer even for Roman/letter types, so start="3" begins at "iii".'},
+
+{q:"What does <ol start=\"0\"> do?",
+ options:["Throws an error","List starts numbering from 0","List starts numbering from 1 (0 is ignored)","List has no numbers"],
+ answer:1, explain:"start accepts any integer, including 0 or negative numbers; the first item is literally numbered 0."},
+
+{q:"Which nested structure is valid HTML?",
+ options:["<ul><ul><li>A</li></ul></ul>","<ul><li><ul><li>A</li></ul></li></ul>","<li><ul><li>A</li></ul></li>","<ul><li>A<li>B</ul></li>"],
+ answer:1, explain:"A nested <ul> must be placed inside an <li> of the parent list, not directly inside another <ul>."},
+
+{q:"What happens if you put a <ul> directly inside another <ul> without a wrapping <li>?",
+ options:["It's invalid but browsers still render it with adjusted indentation","It throws a parse error and the page won't load","It's converted into an <ol> automatically","It gets deleted from the DOM"],
+ answer:0, explain:"Browsers are forgiving parsers — they render invalid nesting anyway (often moving the inner list up visually), but it's not valid HTML."},
+
+{q:"Which list type displays no marker at all by default with an inline style change?",
+ options:["<ul style=\"list-style-type:none;\">","<ul type=\"none\">","<ul style=\"list-style:0;\">","<ul marker=\"none\">"],
+ answer:0, explain:"The CSS property list-style-type:none removes bullet markers; there is no HTML type=\"none\" attribute for <ul>."},
+
+{q:"In a <dl>, what does it mean to have multiple <dd> tags after one <dt>?",
+ options:["Invalid HTML, browsers will reject it","Multiple definitions for the same term","It merges into a single definition","Only the first <dd> is shown"],
+ answer:1, explain:"A single term (<dt>) can be followed by multiple <dd> elements, each representing an alternate definition/description."},
+
+{q:"What is the correct nesting for a term with two definitions?",
+ options:["<dt>Term</dt><dd>Def1</dd><dd>Def2</dd>","<dt>Term<dd>Def1</dd><dd>Def2</dd></dt>","<dl><dt>Term</dt></dl><dd>Def1</dd>","<dt>Term</dt><dl><dd>Def1</dd></dl>"],
+ answer:0, explain:"<dt> and <dd> are siblings inside <dl>; multiple <dd> tags simply follow the same <dt> in sequence."},
+
+{q:"Which of these will render Roman numerals starting at 4 (iv)?",
+ options:['<ol type="i" start="4">','<ol type="I" start="iv">','<ol type="i" value="4">','<ol type="i" reversed start="4">'],
+ answer:0, explain:"start is always numeric even with Roman/letter types; start=\"4\" with type=\"i\" renders as iv."},
+
+{q:"What does the value attribute on an individual <li> do inside an <ol>?",
+ options:["Sets that item's ordinal number and continues counting from there","Has no effect inside <ol>","Only works with <ul>","Removes the number for that item"],
+ answer:0, explain:"The value attribute on <li> overrides that item's number, and subsequent items continue counting from that new value."},
+
+{q:"Given <ol><li value=\"5\">A</li><li>B</li></ol>, what number does B get?",
+ options:["6","1","5","B has no number"],
+ answer:0, explain:"After an explicit value=\"5\" on the first item, the next item without a value continues incrementing from there, becoming 6."},
+
+{q:"Which is true about mixing <ul> and <ol> at the same nesting level under one <li>?",
+ options:["Not allowed under any circumstance","Allowed — a single <li> can contain both a <ul> and <ol> as children","Only one list type per document is allowed","It converts both into <ul>"],
+ answer:1, explain:"An <li> can contain any flow content, including multiple nested lists of different types."},
+
+{q:"What is the default list-style-type for a <ul> nested 4 levels deep (no CSS override)?",
+ options:["It keeps cycling: disc, circle, square, disc...","Disc","None — 4th level has no marker","Circle"],
+ answer:0, explain:"Default browser stylesheets cycle disc → circle → square → disc again for deeper nested <ul> levels."},
+
+{q:"What does <ol type=\"A\" start=\"27\"> render as its first marker?",
+ options:["A","AA","Z","1"],
+ answer:1, explain:"With uppercase letters, counting continues past Z into double letters; the 27th letter position is AA."},
+
+{q:"Which HTML5 attribute makes a list item independently clickable for reordering — is there such an attribute?",
+ options:["Yes, the 'draggable' attribute is list-specific","No, HTML has no native drag-reorder attribute for lists; this requires JavaScript","Yes, the 'sortable' attribute","Yes, but only inside <ol>"],
+ answer:1, explain:"HTML has no built-in list-reordering attribute. The generic 'draggable' attribute enables drag events but you must implement reordering logic yourself in JavaScript."},
+
+{q:"What's the effect of applying reversed to a list that also has an explicit start value?",
+ options:["start is ignored completely","start still sets the first item's number; reversed only affects counting direction from there","reversed is ignored","Causes invalid markup"],
+ answer:1, explain:"reversed and start can combine: start sets the first item's number, and reversed makes subsequent items count downward from it."},
+
+{q:"Is <li> allowed to exist outside of <ul>, <ol>, or <menu>?",
+ options:["Yes, anywhere in the body","No — <li> is only valid as a child of a list container","Yes, but only inside <div>","Yes, inside <table>"],
+ answer:1, explain:"<li> is only valid content when nested inside <ul>, <ol>, or <menu>."},
+
+{q:"What is rendered by <dl><dt>A</dt><dt>B</dt><dd>Shared</dd></dl>?",
+ options:["An error, since two <dt> can't share one <dd>","Two terms A and B, both associated with one definition 'Shared'","Only term B is shown","Only the <dd> is rendered"],
+ answer:1, explain:"Multiple consecutive <dt> elements can share a following <dd>, meaning both terms map to that one definition."},
+
+{q:"Which of the following correctly disables numbering visually while keeping it semantically an ordered list?",
+ options:['<ol style="list-style-type:none;">',"<ul>","<ol type=\"none\">","There's no way to do this"],
+ answer:0, explain:"Using CSS list-style-type:none on an <ol> removes the visible marker while the element remains semantically ordered."},
+
+{q:"What happens with <ol><li value=\"abc\">Test</li></ol>?",
+ options:["Browser throws a fatal error","The invalid value is ignored and default numbering (1) is used","It starts counting from letter 'a'","It hides the list item"],
+ answer:1, explain:"If value can't be parsed as an integer, browsers fall back to default numbering behavior."},
+
+{q:"Which nesting correctly produces a sub-list only under 'Banana', not under 'Apple'?",
+ options:["<ul><li>Apple</li><li>Banana<ul><li>Yellow</li></ul></li></ul>","<ul><li>Apple<ul><li>Yellow</li></ul></li><li>Banana</li></ul>","<ul><li>Apple</li><ul><li>Banana</li><li>Yellow</li></ul></ul>","<ul><li>Apple</li><li>Banana</li><ul><li>Yellow</li></ul></ul>"],
+ answer:0, explain:"To nest a sub-list under only one item, the nested <ul> must be placed inside that specific <li>'s closing tag, after Banana's text."},
+
+{q:"In a <dl>, can <dt> contain block-level elements like <p> or <div>?",
+ options:["No, <dt> can only hold plain text","No, <dt> can only hold inline-level content","Yes, but browsers strip them out","<dt> doesn't exist in HTML5"],
+ answer:1, explain:"Per the HTML spec, <dt> content is restricted to flow content but excluding sectioning/heading content — in practice it's typically inline-level content, not full block elements like <div>."},
+
+{q:"What is the effect of type=\"a\" combined with start=\"0\"?",
+ options:["Browsers render nothing for that item","It wraps around to render 'z' or an equivalent underflow marker (implementation-defined for 0/negative)","Always defaults silently to 'a'","Causes a rendering crash"],
+ answer:1, explain:"With alphabetic types, a start of 0 or negative numbers is technically out-of-range for a-z counting and is handled inconsistently/implementation-defined across browsers rather than simply defaulting."},
+
+{q:"Which is a valid way to skip numbers 2–4 in an ordered list, jumping from 1 straight to 5?",
+ options:["<li value=\"5\">","Add empty <li></li> tags for 2,3,4","Use style=\"display:none\" on skipped numbers","Not possible in HTML"],
+ answer:0, explain:"Setting value=\"5\" directly on the next <li> jumps the counter to 5 without needing placeholder items."},
+
+{q:"How deep can <ul> lists be nested in valid HTML?",
+ options:["Maximum 3 levels","Maximum 6 levels, matching heading levels","No specified limit — nesting can go arbitrarily deep","Maximum 2 levels"],
+ answer:2, explain:"The HTML spec places no limit on how deeply lists can be nested."},
+
+{q:"Which best describes what <menu> is intended for versus <ul>?",
+ options:["Menu is identical to ul in every way","Menu is a semantic alternative intended for toolbars/interactive lists of commands","Menu can only appear in the <head>","Menu automatically adds icons"],
+ answer:1, explain:"<menu> is semantically intended for lists of commands/interactive items (like a toolbar), while <ul> is for general grouped items; both render similarly by default."},
+
+{q:"What happens to numbering when an <li> is styled with display:none inside an <ol>?",
+ options:["The number sequence skips the hidden item entirely — remaining items renumber down","The hidden item's number is preserved as a gap in the sequence","Ordered list breaks completely","All numbering disappears"],
+ answer:0, explain:"When display:none removes an item from rendering, CSS counters (used for <ol> numbering) skip it and following items shift down, closing the gap."},
+
+{q:"Is it valid to put a <table> directly as a child of <li>?",
+ options:["No, <li> only accepts inline text","Yes, <li> accepts flow content and can contain a <table>","Only inside <ol>, not <ul>","Only with a wrapping <div>"],
+ answer:1, explain:"<li> permits flow content, which includes block-level elements like <table>."},
+
+{q:"Given nested <ol> lists (not <ul>), what is the default numbering style at each depth?",
+ options:["Each nested level automatically resets to a different type like Roman or letters","All levels use plain Arabic numerals (1,2,3) by default unless a type is explicitly set","Second level auto-switches to lowercase letters, third to Roman numerals","Browsers refuse to render nested <ol>"],
+ answer:1, explain:"Unlike <ul> which auto-cycles bullet shapes, nested <ol> lists all default to Arabic numerals (1,2,3) unless you explicitly set a different type attribute."}
+],
+
+// ================= PART 2 — Tables & Forms (30) =================
+[
+{q:"What happens if a <table> has multiple <tbody> elements?",
+ options:["Invalid HTML, browser removes extras","Perfectly valid — used to group rows into separate visual/logical sections","Only first <tbody> renders","Causes each row to appear twice"],
+ answer:1, explain:"HTML explicitly allows multiple <tbody> elements to group table rows into sections, e.g., for pagination-like grouping."},
+
+{q:"What does the colspan attribute do on a <td>?",
+ options:["Adds a border","Makes the cell span across multiple columns","Colors the cell","Aligns the cell content center"],
+ answer:1, explain:"colspan expands a cell horizontally to merge with adjacent columns."},
+
+{q:"What does rowspan=\"2\" on a <td> do?",
+ options:["Spans that cell across 2 rows vertically","Duplicates the row","Adds 2px padding","Splits the cell into 2 rows"],
+ answer:0, explain:"rowspan merges a cell vertically across the specified number of rows."},
+
+{q:"If <thead> appears after <tbody> in the source but with correct tags, will a browser still render the header at the top?",
+ options:["No, order in source always matches rendering","Yes — <thead> is expected first per spec, but most browsers still resort/render it first visually","Browsers throw a fatal parse error","Only Chrome supports this"],
+ answer:1, explain:"Although the correct spec order is thead, tbody, tfoot, some browsers move a misplaced thead visually via internal table model construction — however this is unreliable and not standards-compliant, so it should not be relied on."},
+
+{q:"Which input type shows a numeric spinner with up/down arrows by default in most browsers?",
+ options:['<input type="text">','<input type="number">','<input type="range">','<input type="tel">'],
+ answer:1, explain:"type=\"number\" renders native increment/decrement spin buttons in most desktop browsers."},
+
+{q:"What's the effect of setting both min and max on <input type=\"number\">, then typing a value outside that range?",
+ options:["The browser silently clamps it as you type","The value is accepted in the field but fails constraint validation when the form is submitted","The input is disabled entirely","The page crashes"],
+ answer:1, explain:"Out-of-range values can still be typed, but the input becomes :invalid and blocks form submission unless validation is bypassed (e.g., novalidate)."},
+
+{q:"Which attribute makes a form field mandatory before submission?",
+ options:["mandatory","required","validate","must"],
+ answer:1, explain:"The required boolean attribute triggers native browser validation preventing submission if the field is empty."},
+
+{q:"What does <input type=\"email\" multiple> allow?",
+ options:["Multiple file uploads","Entering several comma-separated email addresses in one field","Nothing, multiple is invalid here","Sending to multiple recipients automatically"],
+ answer:1, explain:"The multiple attribute on an email input allows a comma-separated list of valid addresses to pass validation."},
+
+{q:"What is the purpose of the novalidate attribute on <form>?",
+ options:["Disables all CSS on the form","Skips native browser validation on submit","Removes all input fields","Prevents form submission entirely"],
+ answer:1, explain:"novalidate tells the browser to skip its built-in constraint validation when the form is submitted."},
+
+{q:"Which will make a checkbox appear checked by default when the page loads?",
+ options:['<input type="checkbox" checked>','<input type="checkbox" default>','<input type="checkbox" selected>','<input type="checkbox" value="true">'],
+ answer:0, explain:"The boolean 'checked' attribute pre-selects a checkbox or radio button on page load."},
+
+{q:"If two radio buttons share the same name but different id, what happens when one is selected?",
+ options:["Both stay selected simultaneously","Only one can be selected at a time (mutually exclusive)","They act independently like checkboxes","Causes a form error"],
+ answer:1, explain:"Radio buttons sharing the same 'name' attribute form a mutually exclusive group."},
+
+{q:"What does the placeholder attribute do differently from value?",
+ options:["placeholder sets a permanent value that gets submitted","placeholder shows greyed-out hint text that disappears on typing and is NOT submitted","They are functionally identical","placeholder only works on textarea"],
+ answer:1, explain:"placeholder is just a visual hint; it's never included in form submission data, unlike value which pre-fills and does get submitted."},
+
+{q:"What's the effect of the autofocus attribute on an input?",
+ options:["Highlights the input in yellow","Automatically gives that input keyboard focus when the page loads","Auto-submits the form","Disables the input"],
+ answer:1, explain:"autofocus causes the browser to focus that element immediately after page load, without requiring a click."},
+
+{q:"Which method attribute value appends form data visibly in the URL?",
+ options:['method="post"','method="get"','method="put"','method="submit"'],
+ answer:1, explain:"GET requests append form data as URL query parameters, making it visible in the address bar."},
+
+{q:"What happens if <form> has no action attribute specified?",
+ options:["The form cannot be submitted at all","It submits to the current page's own URL by default","It throws an error","It submits to a blank page"],
+ answer:1, explain:"With no action specified, the form submits to the same URL the page was loaded from."},
+
+{q:"Which attribute links an <input> to a <form> that it is NOT nested inside?",
+ options:["form","owner","parent-form","linkform"],
+ answer:0, explain:"The 'form' attribute on an input lets it be associated with a <form> elsewhere in the document by matching the form's id, even outside the form's DOM tree."},
+
+{q:"What is the effect of <select multiple> on how options are chosen?",
+ options:["Renders as a multi-select list box allowing several selections via ctrl/cmd-click","No effect, still single-select","Converts to checkboxes automatically","Disables the select entirely"],
+ answer:0, explain:"The multiple attribute converts the dropdown into a scrollable list box permitting multiple selections."},
+
+{q:"Which of these correctly pre-selects 'Banana' in a <select>?",
+ options:['<option value="banana" selected>Banana</option>','<option value="banana" default>Banana</option>','<select value="banana">','<option value="banana" checked>Banana</option>'],
+ answer:0, explain:"The 'selected' boolean attribute on <option> marks it as the default pre-chosen value."},
+
+{q:"What's the difference between <button type=\"submit\"> and <button type=\"button\">?",
+ options:["No difference, both submit","submit triggers form submission; button does nothing unless scripted via JS","button always resets the form","submit disables the form"],
+ answer:1, explain:"type=\"submit\" is the default and triggers native form submission; type=\"button\" performs no default action and requires a JS event handler."},
+
+{q:"What happens if a form has two <button> elements with no explicit type attribute set?",
+ options:["Both default to type=\"button\"","Both default to type=\"submit\", so clicking either submits the form","The first is submit, second is reset automatically","This is invalid HTML"],
+ answer:1, explain:"The default type for <button> is \"submit\" if not specified, so both would trigger submission unless explicitly set otherwise."},
+
+{q:"Which attribute on <input> restricts accepted file types in a file upload field?",
+ options:["type","filter","accept","allow"],
+ answer:2, explain:"The 'accept' attribute on <input type=\"file\"> restricts which file types the file picker suggests/allows, e.g. accept=\"image/*\"."},
+
+{q:"What does <fieldset disabled> do to controls inside it?",
+ options:["Only disables the legend text","Disables ALL form controls nested inside the fieldset","Has no effect on child inputs","Removes the fieldset border only"],
+ answer:1, explain:"Setting 'disabled' on a <fieldset> disables every form control nested within it in one step."},
+
+{q:"Which input type is best for capturing a specific week and year (e.g., Week 32, 2026)?",
+ options:['<input type="date">','<input type="week">','<input type="month">','<input type="datetime-local">'],
+ answer:1, explain:"type=\"week\" is specifically designed for picking a week/year combination."},
+
+{q:"What's the effect of step=\"5\" on <input type=\"number\" min=\"0\">?",
+ options:["Only allows values 0, 5, 10, 15... to pass validation via the spinner/keyboard increments","Limits the field to 5 digits","Rounds all input to the nearest 5 automatically as you type","Has no real effect"],
+ answer:0, explain:"step defines the increment granularity for validation and the spinner controls; typed values not aligned to the step can fail validation, though this depends on min alignment."},
+
+{q:"What is the purpose of <label for=\"x\"> versus wrapping the input inside the label?",
+ options:["for links by ID reference; wrapping links implicitly by nesting — both achieve the same accessibility association","for is deprecated","Wrapping is invalid HTML","They serve entirely different unrelated purposes"],
+ answer:0, explain:"Both explicit (for + id) and implicit (nesting the input inside <label>) associations are valid ways to link a label to its control."},
+
+{q:"Which correctly groups an <input type=\"radio\"> so that only one can be picked among a set?",
+ options:["Give them all the same id","Give them all the same name","Wrap them in a single <label>","Give them the same value"],
+ answer:1, explain:"Shared 'name' attribute is what creates mutual exclusivity among radio buttons, not id or value."},
+
+{q:"What happens with a <table> that has <td> elements but no <tr> wrapping them?",
+ options:["Renders fine without rows","Invalid — browsers typically auto-correct by inserting implied <tr> wrappers","Crashes the page","Cells simply disappear"],
+ answer:1, explain:"HTML parsers apply table model error-correction, often inserting missing <tr> elements automatically so the table still displays, even though the source markup is invalid."},
+
+{q:"Which attribute prevents a specific <option> from being selectable in a dropdown?",
+ options:["hidden","disabled","readonly","locked"],
+ answer:1, explain:"The 'disabled' attribute on an <option> grays it out and prevents it from being selected."},
+
+{q:"What's the effect of wrapping table content with <caption> placed AFTER the first <tr> instead of right after <table>?",
+ options:["Renders fine anywhere in the table","Invalid — <caption> must be the first child of <table> to be valid/render correctly","Automatically moves to the bottom","Causes the whole table to disappear"],
+ answer:1, explain:"Per spec, <caption> must be the first child of <table> immediately after the opening tag; placing it elsewhere is invalid."},
+
+{q:"Which input type restricts entry to a single line with characters masked as dots?",
+ options:['type="hidden"','type="password"','type="mask"','type="secure"'],
+ answer:1, explain:"type=\"password\" masks each typed character, typically as dots or asterisks."}
+],
+
+// ================= PART 3 — Attributes & Defaults (30) =================
+[
+{q:"What is the default value of the type attribute on <input> if omitted entirely?",
+ options:['"button"','"text"','"submit"',"No default — it's invalid without type"],
+ answer:1, explain:"If the type attribute is omitted, browsers default <input> to behave as type=\"text\"."},
+
+{q:"What is the default target behavior of a link with no target attribute?",
+ options:["Opens in a new tab","Opens in the same window/tab (_self)","Opens in a popup","Depends on browser settings only"],
+ answer:1, explain:"Without a target attribute, links default to _self, opening in the same browsing context."},
+
+{q:"Which target value opens a link in a brand new, unnamed browsing context (tab/window)?",
+ options:["_self","_parent","_blank","_top"],
+ answer:2, explain:"_blank opens the link in a new, unnamed tab or window."},
+
+{q:"What does rel=\"noopener\" do when combined with target=\"_blank\"?",
+ options:["Prevents the new page from accessing window.opener, improving security","Opens the link without any styling","Disables the link entirely","Forces the link to download instead of navigate"],
+ answer:0, explain:"noopener prevents the newly opened page from gaining a reference back to the originating window via window.opener, protecting against tab-nabbing."},
+
+{q:"What is the default display value of a <span> in the browser's default stylesheet?",
+ options:["block","inline","inline-block","flex"],
+ answer:1, explain:"<span> is inline by default, unlike <div> which is block-level."},
+
+{q:"What is the default display value of a <div>?",
+ options:["inline","block","inline-block","none"],
+ answer:1, explain:"<div> is a block-level element by default, taking up the full available width and starting on a new line."},
+
+{q:"Which of these is a void element that cannot have a closing tag or children?",
+ options:["<span>","<img>","<div>","<p>"],
+ answer:1, explain:"<img> is a void element — it's self-closing by nature and cannot wrap child content."},
+
+{q:"Which is NOT a void element?",
+ options:["<br>","<hr>","<script>","<input>"],
+ answer:2, explain:"<script> requires both an opening and closing tag (even if empty, when src is used); br, hr, and input are void elements."},
+
+{q:"What happens if you nest a <p> tag inside another <p> tag?",
+ options:["Renders as nested paragraphs fine","Invalid — browsers auto-close the first <p> before starting the new one","Throws a JavaScript error","Both paragraphs merge into one line"],
+ answer:1, explain:"Per the HTML parsing algorithm, <p> cannot contain another <p>; encountering a new <p> start tag implicitly closes the open one first."},
+
+{q:"What is the default behavior when an <a> tag has no href attribute?",
+ options:["It's invalid and won't render","It renders as a placeholder link (no navigation) and isn't focusable/keyboard-accessible by default","It behaves exactly like a normal link","It automatically links to the current page"],
+ answer:1, explain:"Without href, <a> is not a hyperlink; it renders without the pointer cursor and default link styling and isn't part of the tab order."},
+
+{q:"What is the effect of the download attribute on an <a> tag?",
+ options:["Opens the link in a downloader app","Prompts the browser to download the linked resource rather than navigate to it","Compresses the file before download","Has no real effect in modern browsers"],
+ answer:1, explain:"The download attribute tells the browser to save the linked resource to disk instead of navigating to/rendering it."},
+
+{q:"What happens to an <img> with a broken/missing src if it has no alt attribute?",
+ options:["Shows a large broken image icon with the filename as fallback text in most browsers","Renders nothing at all, completely invisible","Removes itself from the DOM automatically","Shows a placeholder gray box always"],
+ answer:0, explain:"With a broken src and no alt, most browsers show a broken-image icon, sometimes alongside the image's file path/filename as default fallback."},
+
+{q:"Which attribute on <script> prevents it from blocking HTML parsing while downloading, and executes it as soon as it's ready (not necessarily in order)?",
+ options:["defer","async","nowait","preload"],
+ answer:1, explain:"async downloads the script without blocking parsing and executes it as soon as it's available, potentially out of order relative to other scripts."},
+
+{q:"How does defer differ from async on <script>?",
+ options:["defer executes immediately on download; async waits for DOMContentLoaded","defer waits until HTML parsing is complete and executes scripts in order; async executes as soon as ready, order not guaranteed","They are identical","defer only works with external CSS"],
+ answer:1, explain:"defer scripts run in document order after parsing finishes; async scripts run immediately upon download completion, without preserving order."},
+
+{q:"What is the default value of the target attribute for a <form>'s submission, in terms of window context?",
+ options:["_blank by default","_self by default, same as links","Depends on the browser's homepage setting","There's no default; it must always be specified"],
+ answer:1, explain:"Like links, forms default their target to _self if not specified, submitting within the same browsing context."},
+
+{q:"What's the effect of setting contenteditable=\"true\" on a <div>?",
+ options:["Makes the div a form input","Allows the user to directly edit the div's text content in the browser","Locks the div from any changes","Has no visible effect"],
+ answer:1, explain:"contenteditable turns any element into an in-place editable region a user can type into directly in the rendered page."},
+
+{q:"Which attribute, when present (even with no value), makes an element non-editable and grayed out, but its value still gets submitted with the form?",
+ options:["disabled","readonly","locked","frozen"],
+ answer:1, explain:"readonly prevents editing but the field's value is still included in form submission, unlike disabled which excludes the value entirely."},
+
+{q:"What's the key difference between disabled and readonly on an <input>?",
+ options:["No difference","disabled fields are excluded from form submission; readonly fields are still submitted","readonly fields are excluded; disabled fields are submitted","Both are excluded from submission"],
+ answer:1, explain:"A disabled input's value is never sent on form submit, while a readonly input's value IS sent, just not editable by the user."},
+
+{q:"What is the default type for the <style> tag's content in HTML5 (do you need type=\"text/css\")?",
+ options:["Yes, it's required for validation","No — text/css is the implied default in HTML5, so the type attribute is unnecessary","Only required in XHTML","Required only for external stylesheets"],
+ answer:1, explain:"In HTML5, <style> defaults to text/css; specifying type=\"text/css\" is unnecessary (though not an error)."},
+
+{q:"What does the tabindex=\"-1\" attribute do to an element?",
+ options:["Removes it from the natural tab order but still allows it to be focused programmatically (e.g. via JS)","Makes it the very first tabbable element","Disables the element","Has no effect on focus behavior"],
+ answer:0, explain:"tabindex=\"-1\" removes an element from keyboard Tab navigation while still allowing it to receive focus via script (element.focus())."},
+
+{q:"What's the effect of tabindex=\"0\" on a non-interactive element like <div>?",
+ options:["No effect at all, divs can never be focused","Inserts it into the natural tab order at its DOM position, making it keyboard-focusable","Moves it to the very end of tab order always","Removes it from tab order"],
+ answer:1, explain:"tabindex=\"0\" makes a normally non-focusable element part of the natural keyboard tab sequence, in its document order position."},
+
+{q:"Which meta tag configures the character encoding, and where must it appear?",
+ options:['<meta charset="UTF-8">, anywhere in <body>','<meta charset="UTF-8">, within the first 1024 bytes of the document, typically first in <head>','<meta encoding="UTF-8">, at the very end of <head>','It cannot be set via meta tag'],
+ answer:1, explain:"The charset meta tag should appear early in <head> (within the first 1024 bytes) so the browser can correctly decode the rest of the document."},
+
+{q:"What happens if a document has NO doctype declaration at all?",
+ options:["The browser refuses to render it","The browser renders it in 'quirks mode', which can alter CSS box model and other layout behaviors","It's automatically treated as XML","Only affects SEO, not rendering"],
+ answer:1, explain:"A missing or malformed doctype triggers quirks mode, which changes several rendering behaviors (like box-sizing calculations) compared to standards mode."},
+
+{q:"What's the difference between the lang attribute on <html> versus on an individual <span>?",
+ options:["No difference in effect","html lang sets the default document language; a lang on a specific element overrides it just for that element's content (useful for foreign phrases)","lang only works on <html>, ignored elsewhere","lang affects only screen readers, never visual rendering"],
+ answer:1, explain:"lang can be applied to any element to override the document's default language for that specific piece of content, which matters for accessibility tools and spell-checking."},
+
+{q:"What does the hidden attribute do to an element, by default?",
+ options:["Sets CSS display:none, removing it from layout and accessibility tree","Only removes it visually but keeps its layout space","Only hides it from screen readers, still visible visually","Makes text transparent but clickable"],
+ answer:0, explain:"The hidden boolean attribute applies default styling equivalent to display:none, removing the element from both visual rendering and the accessibility tree."},
+
+{q:"Which of these correctly makes an element's content NOT selectable/copyable by the user via CSS alone?",
+ options:["contenteditable=\"false\"","style=\"user-select: none;\"","draggable=\"false\"","hidden"],
+ answer:1, explain:"The CSS property user-select: none prevents text selection, though it doesn't stop copying via other means like viewing source."},
+
+{q:"What is the effect of the loading=\"lazy\" attribute on <img>?",
+ options:["Compresses image quality automatically","Defers loading the image until it's near the viewport, improving initial page load","Disables the image entirely until clicked","Only works on <video>, not <img>"],
+ answer:1, explain:"loading=\"lazy\" is a native browser hint to defer offscreen image loading until the user scrolls near it."},
+
+{q:"What is the default 'referrerpolicy' behavior for links if not explicitly set?",
+ options:["No referrer is ever sent","Browser uses its own default policy, commonly strict-origin-when-cross-origin in modern browsers","Full URL is always sent regardless of destination","Referrer policy cannot be controlled via HTML"],
+ answer:1, explain:"Modern browsers default to a policy like strict-origin-when-cross-origin when no referrerpolicy attribute or meta tag is specified."},
+
+{q:"Which is true about the crossorigin attribute on <img> or <script>?",
+ options:["It has no real use case","It configures CORS settings for fetching the resource, relevant for canvas pixel access or subresource integrity checks","It blocks the resource from loading entirely","It only works with video, not images"],
+ answer:1, explain:"crossorigin controls whether a request is made with CORS, which matters for things like reading pixel data from cross-origin images on a <canvas> or using integrity checks."},
+
+{q:"What's the default 'method' for an HTML <form> if not specified at all?",
+ options:['"post"','"get"','"put"','No default, form fails silently'],
+ answer:1, explain:"If method is omitted, forms default to the GET method."}
+],
+
+// ================= PART 4 — Semantic & Structural Edge Cases (30) =================
+[
+{q:"Can a document validly contain more than one <main> element?",
+ options:["Yes, any number is fine","No — there should be only one visible <main> per page (others must have hidden attribute)","Yes, but only two max","No, main is deprecated entirely"],
+ answer:1, explain:"The spec states there must not be more than one visible <main> element in a document; any additional ones must carry the hidden attribute."},
+
+{q:"Is it valid to nest an <article> inside another <article>?",
+ options:["No, never allowed","Yes — e.g., blog comments as nested articles within a parent article","Only inside <section>, never directly","Causes infinite recursion errors"],
+ answer:1, explain:"Nested <article> elements are valid and common, e.g. representing comments that are themselves self-contained content within a parent article."},
+
+{q:"What distinguishes <section> from <div> semantically?",
+ options:["No real difference, purely stylistic naming","<section> implies a thematic grouping that typically should have a heading; <div> carries no semantic meaning","<section> can only appear once per page","<div> is deprecated in HTML5"],
+ answer:1, explain:"<section> is meant for thematically related content, ideally introduced by a heading, whereas <div> is a generic, meaning-free container."},
+
+{q:"Where can <figcaption> be placed relative to its media inside <figure>?",
+ options:["Only immediately after the media, never before","As either the first or last child of <figure> — it can precede or follow the content","Only allowed outside of <figure>","Must always be wrapped in a <p>"],
+ answer:1, explain:"<figcaption> can be the first child (a caption above content) or the last child (a caption below), but must be directly inside <figure>."},
+
+{q:"Is it valid to have multiple <figcaption> elements inside one <figure>?",
+ options:["Yes, unlimited captions are allowed","No — a <figure> can contain at most one <figcaption>","Only two are allowed, for a title and subtitle","Figcaption must always be duplicated for accessibility"],
+ answer:1, explain:"Per spec, a <figure> element must not contain more than one <figcaption> child."},
+
+{q:"Can <aside> be nested inside an <article>?",
+ options:["No, aside can only be a direct child of body","Yes — an aside nested in an article represents content tangential to just that article (like a pull-quote)","Only if the article has no other children","This causes a validation error"],
+ answer:1, explain:"An <aside> inside an <article> is interpreted as being related tangentially to that specific article's content, such as a pull quote."},
+
+{q:"What's the correct heading structure rule: should heading levels (h1-h6) ever skip a level, e.g. h1 then h3?",
+ options:["It's required behavior for SEO","It's technically allowed by HTML parsing but is discouraged for accessibility/document outline clarity","It causes an immediate parse error","h3 automatically becomes h2 if h2 is missing"],
+ answer:1, explain:"Browsers won't reject skipped heading levels, but doing so is considered bad practice since it breaks a logical, accessible document outline."},
+
+{q:"Which is true about using multiple <h1> tags in a single HTML5 document?",
+ options:["Strictly forbidden and invalid HTML","Technically valid HTML5 (each <section>/<article> can have its own h1 in the old 'outline algorithm' concept), though modern practice generally favors one page-level h1","Causes the page not to render","Only allowed inside <table>"],
+ answer:1, explain:"HTML5 permits multiple h1s (especially the sectioning-based outline model), but many current accessibility guidelines still recommend a single primary h1 per page since browsers never fully implemented that outline algorithm."},
+
+{q:"What content model restriction applies to <header>? Can it contain another <header>?",
+ options:["headers can be nested infinitely","A <header> must NOT contain another <header> or a <footer> element as descendants","Only two levels of nested headers allowed","No restriction exists"],
+ answer:1, explain:"Per spec, <header> and <footer> elements cannot contain another <header> or <footer> as a descendant."},
+
+{q:"Can a <footer> exist inside an <article> as well as at the page's <body> level?",
+ options:["No, only one footer allowed per document","Yes — each sectioning element (article, section) can have its own footer, distinct from the page's overall footer","Footers can only exist directly in <body>","Causes a duplicate ID error"],
+ answer:1, explain:"Multiple <footer> elements are valid; each applies to its nearest sectioning ancestor (like an article), not just the whole page."},
+
+{q:"What is the semantic difference between <b> and <strong> in terms of accessibility?",
+ options:["Identical treatment by screen readers","<strong> is conveyed with added emphasis/importance by assistive tech; <b> typically is not announced with extra emphasis","<b> is always read louder by default","There is no difference; both are deprecated"],
+ answer:1, explain:"Screen readers generally treat <strong> as conveying importance, while <b> is treated as purely stylistic with no semantic emphasis announced."},
+
+{q:"Is <nav> required to be a child of <header>?",
+ options:["Yes, nav must always be inside header","No — <nav> can appear anywhere in the document, including standalone, in the footer, or in the header","No, but it can only appear once per page","Nav is deprecated in favor of ul"],
+ answer:1, explain:"<nav> has no required parent; it can be used wherever a block of navigation links makes sense, including multiple times per page (e.g., primary nav and footer nav)."},
+
+{q:"Can an <a> tag legally wrap block-level elements like a whole <div> containing multiple paragraphs?",
+ options:["No, <a> can only wrap inline text","Yes, in HTML5 <a> can wrap block-level content, effectively making an entire card/block clickable","Only if the div has a single child","This was possible only in HTML4"],
+ answer:1, explain:"HTML5 relaxed <a>'s content model to allow it to wrap block-level content, a common pattern for making entire cards clickable."},
+
+{q:"What happens semantically if you place interactive content (like a <button>) inside an <a> tag?",
+ options:["Perfectly fine and encouraged","Invalid — interactive content cannot be nested inside another interactive element like <a>","Browsers auto-remove the outer <a>","No issue as long as it's inside a <div> first"],
+ answer:1, explain:"The spec disallows nesting interactive content (buttons, links, form controls) inside other interactive elements like <a>; it creates ambiguous/broken accessibility behavior."},
+
+{q:"Can <label> and <button> both be nested inside each other?",
+ options:["Yes, freely in both directions","No — a <label> cannot contain a <button>, since button is interactive content and labels have content restrictions around interactive elements","Only <button> can contain <label>, not reverse","There's no restriction either way"],
+ answer:2, explain:"A <label> element's content model excludes other labelable/interactive elements in problematic ways for its 'labelable' association, though a <button> CAN contain a <label>-like text; strictly, nesting a <button> inside a <label> intended to control a different control is discouraged/invalid, while the reverse (label text inside button) is fine since button text isn't a labelable control target."},
+
+{q:"Is it valid to have a <form> element as a descendant of a <table>?",
+ options:["No, forms cannot appear inside tables at all","Yes, but historically caused rendering quirks; today <form> can wrap or sit within table structure with caveats about which table elements it may directly contain","Only inside <caption>","Causes the whole table to be deleted"],
+ answer:1, explain:"Forms can technically be used within tables, though there are historical browser quirks and content-model caveats about a form containing parts of a table structure like <tr>/<td> directly as its own children."},
+
+{q:"What is the significance of the <template> tag's content in terms of rendering and scripting?",
+ options:["Its content renders immediately like a hidden div","Its content is inert (not rendered, not executed, e.g. scripts inside don't run) until explicitly cloned/inserted into the DOM via JavaScript","It's identical to a comment, always ignored","Its content can only ever contain text"],
+ answer:1, explain:"<template> content is parsed but kept inert — images don't load, scripts don't execute — until it's cloned and inserted into the active document via JS."},
+
+{q:"Can <svg> markup be embedded directly inline within a regular HTML document without an <object> or <img> wrapper?",
+ options:["No, svg always requires object/embed/img","Yes, HTML5 allows inline <svg> as native markup mixed with HTML elements","Only inside <canvas>","Only in XHTML documents"],
+ answer:1, explain:"HTML5 parsing rules explicitly support embedding SVG markup inline, treated as foreign content within the HTML DOM."},
+
+{q:"Is <video> allowed to have multiple <source> children with different formats?",
+ options:["No, only one source per video","Yes — multiple sources let the browser pick the first one it supports based on type/media","This causes all sources to play simultaneously","Only two sources max are allowed"],
+ answer:1, explain:"<video> (and <audio>, <picture>) support multiple <source> elements as fallbacks; the browser selects the first one whose type it can play."},
+
+{q:"What's the fallback behavior if a browser doesn't support any <source> formats inside a <video> tag?",
+ options:["The video element disappears entirely with no trace","Any content placed directly inside <video> after the sources (like text or a download link) is displayed as fallback","The page crashes","It automatically converts to an image"],
+ answer:1, explain:"Content placed inside <video>...</video> after the <source> tags acts as fallback, shown only if none of the source formats are supported."},
+
+{q:"Can an <iframe> legally be placed inside a <button>?",
+ options:["Yes, with no restriction","No — button's content model disallows interactive content (which iframe counts as) as descendants","Only in Firefox","Yes, but only for video iframes"],
+ answer:1, explain:"<iframe> is categorized as interactive content, and interactive content cannot be nested inside a <button>, which also has content model restrictions preventing interactive descendants."},
+
+{q:"What happens to the accessible name of an <img> if BOTH alt and aria-label are provided with different text?",
+ options:["alt always wins over aria-label","aria-label takes precedence over alt for the accessible name computation","Both are read one after another","Causes a fatal accessibility error"],
+ answer:1, explain:"Per the accessible name computation spec, aria-label (when present) overrides the alt attribute for how assistive technology announces the element's name."},
+
+{q:"Is a <caption> allowed to contain a heading like <h2> inside it?",
+ options:["No, caption can only hold plain text","Yes, caption can contain flow content including headings, though a plain text caption is more common practice","Causes it to render as a table header row","Only <span> is allowed inside caption"],
+ answer:1, explain:"<caption>'s content model permits flow content, technically allowing headings or other block content, even though simple text is the typical use case."},
+
+{q:"Can <summary> contain heading elements like <h3> inside it?",
+ options:["No, summary can only be plain text","Yes, summary permits phrasing content plus certain heading content per spec, though this is uncommon in practice","This always throws a validation error","Summary is deprecated"],
+ answer:1, explain:"The <summary> element's content model allows phrasing content, and as of the current spec, heading content is also permitted as a first child in some interpretations, though plain text/phrasing content is far more typical."},
+
+{q:"What is the effect of open on the very first render of a <details> element?",
+ options:["Renders collapsed by default regardless","Renders already expanded, showing its content without needing a click","Has no effect on initial state","Causes a JavaScript error if present without a value"],
+ answer:1, explain:"The boolean 'open' attribute on <details> makes it render already expanded on initial page load."},
+
+{q:"Is it valid to have block-level content, like a <ul>, directly inside a <p> tag?",
+ options:["Yes, this is fully valid nesting","No — <p> only permits phrasing (inline-level) content, so a nested block element implicitly closes the <p> early","Only allowed with a <br> before it","Only valid in XHTML strict"],
+ answer:1, explain:"Because <p>'s content model is limited to phrasing content, a browser encountering a block-level start tag inside an open <p> will implicitly close that paragraph first."},
+
+{q:"Can <address> contain other block-level structural elements like <section> inside it?",
+ options:["Yes, freely","No — <address> content model explicitly excludes headings, sectioning content (article/section/nav/aside), and other address elements","Only one nested address max","Address has no content restrictions"],
+ answer:1, explain:"<address>'s spec explicitly disallows nested address elements, headings, and sectioning content as descendants."},
+
+{q:"What's the behavior of the <base> tag when placed in <head>?",
+ options:["Sets a default background for the whole page","Defines a base URL that all relative links/resources in the document resolve against","Sets the base font size","Deprecated and ignored by all browsers"],
+ answer:1, explain:"<base href=\"...\"> establishes the base URL used to resolve every relative URL reference in the document (links, images, etc.)."},
+
+{q:"Can a document validly contain more than one <base> element?",
+ options:["Yes, unlimited number allowed","No — only the FIRST <base> element in the document is used; any subsequent ones are ignored","Yes, but max two","Causes the whole page to fail loading"],
+ answer:1, explain:"Per spec, only the first <base> element (in tree order) has any effect; additional ones are ignored for the href/target it sets."},
+
+{q:"Is <picture> allowed to have raw text content as a direct child, outside of <source> and <img>?",
+ options:["Yes, any content is allowed","No — <picture>'s content model only permits zero or more <source> elements followed by exactly one <img>, plus script-supporting elements","Only comments are allowed","It can contain multiple <img> tags"],
+ answer:1, explain:"<picture>'s content model is strict: any number of <source> elements, then one required <img>, with no other content types permitted (aside from script-supporting elements)."}
+],
+
+// ================= PART 5 — Media, Links & Mixed Behavior (30) =================
+[
+{q:"What's the effect of the muted attribute on <video> combined with autoplay in modern browsers?",
+ options:["autoplay is blocked regardless of muted status","Most modern browsers only allow autoplay to succeed without user interaction if the video is also muted","muted has no bearing on autoplay policy","Autoplay always works fine regardless"],
+ answer:1, explain:"Modern browser autoplay policies generally require the media to be muted for autoplay to be permitted without prior user interaction."},
+
+{q:"What does the poster attribute on <video> specify?",
+ options:["The video's file format","An image shown before the video plays / while it's loading","The name of the video's author","A required attribute with no default"],
+ answer:1, explain:"poster points to an image displayed in place of the video frame before playback starts or while the video is downloading."},
+
+{q:"Which <track> kind attribute value is used for translated dialogue displayed as text overlay?",
+ options:["chapters","captions or subtitles","descriptions","metadata"],
+ answer:1, explain:"subtitles are typically for translated dialogue; captions include dialogue plus non-speech audio cues (like [door slams]) — both display as text overlays, unlike chapters/descriptions/metadata which serve other purposes."},
+
+{q:"What does preload=\"none\" on <video> tell the browser to do?",
+ options:["Preload the entire video immediately","Hint that the browser should not begin loading the video file until the user interacts with it","Prevent the video from ever playing","Disable the poster image"],
+ answer:1, explain:"preload=\"none\" is a hint (not a strict rule) telling the browser to avoid pre-fetching video data before the user chooses to play it."},
+
+{q:"Can the same <audio> element have both a src attribute AND nested <source> children?",
+ options:["Yes, both work together seamlessly always","If src is present directly on <audio>, nested <source> elements are ignored — you should use one approach or the other","Nested source always overrides the direct src","This is invalid HTML and won't render"],
+ answer:1, explain:"When a media element has a direct src attribute, it takes precedence and any nested <source> elements are not considered/used."},
+
+{q:"What happens with an <a href=\"#\"> (just a hash, no ID) when clicked?",
+ options:["Does nothing at all, completely inert","Typically scrolls to the top of the page and may add # to the URL","Throws a JavaScript error","Opens a new blank tab"],
+ answer:1, explain:"An empty hash link commonly scrolls the page to the top (as it targets an empty/non-existent fragment) and appends # to the URL, though this is often used as a JS placeholder link too."},
+
+{q:"What does <a href=\"#section2\"> do if no element with id=\"section2\" exists on the page?",
+ options:["Throws a 404 error","Does nothing visible — no scrolling occurs since there's no matching anchor","Automatically creates that element","Redirects to a search results page"],
+ answer:1, explain:"If no element with that id (or a matching name on an anchor) exists, clicking the link performs no scroll action since there's nothing to jump to."},
+
+{q:"Which attribute can also be targeted by a URL fragment besides id?",
+ options:["class","name (specifically on the older <a name=\"x\"> anchor pattern)","title","data-target"],
+ answer:1, explain:"Historically, named anchors used <a name=\"x\">; modern HTML uses id on any element, but browsers still support name-based anchor targeting for legacy compatibility on <a> tags specifically."},
+
+{q:"What's the effect of the ping attribute on an <a> tag?",
+ options:["Checks if the destination server is online before navigating","Sends a background POST request to the specified URLs when the link is clicked/followed, for tracking purposes","Adds a loading spinner to the link","Pings the destination and shows latency"],
+ answer:1, explain:"ping specifies a space-separated list of URLs that receive a background notification ping when the hyperlink is followed, often used for click tracking."},
+
+{q:"What is the effect of hreflang on an <a> tag?",
+ options:["Changes the browser's language setting","Provides a hint about the language of the linked resource, mainly useful for SEO/accessibility, without affecting rendering","Forces a translation of the link text","Disables the link in non-matching locales"],
+ answer:1, explain:"hreflang is advisory information about the linked document's language; it doesn't alter behavior but helps search engines and assistive tech."},
+
+{q:"Which best describes what a mailto: link's subject/body parameters do?",
+ options:["mailto:x@example.com?subject=Hi&body=Hello pre-fills subject/body in the user's mail client","They are ignored by all mail clients","subject and body must be Base64 encoded","This syntax only works in Outlook"],
+ answer:0, explain:"mailto: links support query-string-like parameters (subject, body, cc, etc.) to pre-fill fields in the user's default email client."},
+
+{q:"What's the effect of a tel: link on a device without calling capability, like a desktop browser?",
+ options:["Always throws a hard error","Browsers typically either do nothing, prompt for a calling app, or ignore it gracefully — no crash occurs","Automatically opens a text editor","Redirects to a phone store website"],
+ answer:1, explain:"tel: links degrade gracefully on non-calling devices; the browser may prompt for an appropriate app or simply do nothing, without erroring."},
+
+{q:"Which correctly links to an external CSS file that should only apply when printing?",
+ options:['<link rel="stylesheet" href="print.css" media="print">','<link rel="print" href="print.css">','<style media="print" src="print.css">','<link rel="stylesheet" href="print.css" type="print">'],
+ answer:0, explain:"The media attribute on <link> (e.g., media=\"print\") scopes when that stylesheet applies, such as only during printing."},
+
+{q:"What happens with two <link rel=\"stylesheet\"> tags that define conflicting CSS rules for the same selector?",
+ options:["Browser throws a CSS error and ignores both","Normal CSS cascade rules apply — the later-loaded/declared stylesheet's rule wins (all else equal in specificity)","The first stylesheet always wins regardless of order","Both rules apply simultaneously, causing a visual glitch every time"],
+ answer:1, explain:"Multiple stylesheets follow standard CSS cascade rules; with equal specificity, the rule declared later in the source order takes precedence."},
+
+{q:"What is the purpose of rel=\"preload\" on a <link> tag?",
+ options:["Immediately renders the resource visually before the page loads","Tells the browser to fetch a critical resource early, before it's discovered normally, to speed up loading","Preloads all links on the page","Disables caching for that resource"],
+ answer:1, explain:"rel=\"preload\" is a performance hint instructing the browser to fetch a resource with high priority early, since it will be needed soon (e.g., a critical font or script)."},
+
+{q:"What does rel=\"icon\" combined with sizes=\"32x32\" specify on a <link> tag?",
+ options:["Crops any provided image down to 32x32 forcibly","Declares that the specified favicon file itself is exactly 32x32 pixels, letting the browser pick the best-fit icon among multiple options","Sets the maximum size the icon can be displayed at","Has no real functional purpose"],
+ answer:1, explain:"The sizes attribute tells the browser the actual dimensions of that icon file, useful when multiple favicon sizes are declared for different contexts (tab icon vs. home screen icon)."},
+
+{q:"What does <img srcset=\"small.jpg 480w, large.jpg 1024w\" sizes=\"100vw\"> allow the browser to do?",
+ options:["Nothing without JavaScript","Automatically choose the most appropriate image resolution based on viewport size and pixel density","Load both images every time","Only works in <picture>, not plain <img>"],
+ answer:1, explain:"srcset combined with sizes lets the browser natively select the best-fit image source based on the viewport width and device pixel ratio, directly on <img> without needing <picture>."},
+
+{q:"What's the difference between the w descriptor and x descriptor in an srcset value?",
+ options:["No difference, purely stylistic","w describes an image's intrinsic width in pixels (used with sizes); x describes a pixel-density multiplier (like 2x for retina)","x describes width, w describes pixel density","Both must always be used together"],
+ answer:1, explain:"The w descriptor pairs with the sizes attribute to describe real image widths, while x descriptors indicate pixel-density variants (1x, 2x, 3x) for fixed-size images."},
+
+{q:"Which media query context is typically used inside <source media=\"...\"> within a <picture> element?",
+ options:["Only screen resolution can be tested","Standard CSS media queries, e.g. checking viewport width, to decide which source to use","Only print vs screen distinction is allowed","JavaScript expressions only"],
+ answer:1, explain:"The media attribute on <picture>'s <source> accepts standard CSS media query syntax, most commonly used to swap images at different viewport widths."},
+
+{q:"What happens if none of a <picture>'s <source> media conditions match?",
+ options:["No image renders at all","The browser falls back to rendering the required <img> element at the end","The first source is used regardless","Throws a broken image icon always"],
+ answer:1, explain:"The <img> tag inside <picture> acts as the default/fallback and is used whenever no <source> condition matches (or as a fallback for browsers without picture support)."},
+
+{q:"Which correctly embeds a Google Map or YouTube video securely within a page?",
+ options:["<embed> only, iframe is deprecated for this","<iframe src=\"...\" loading=\"lazy\" title=\"...\"> is the standard modern approach","<object> is required, iframe cannot be used for video","<video> tag directly with a YouTube URL as src"],
+ answer:1, explain:"<iframe> remains the standard way to embed third-party widgets like maps or video players, ideally with a title for accessibility and loading=\"lazy\" for performance."},
+
+{q:"What's the effect of the sandbox attribute (empty, with no values) on an <iframe>?",
+ options:["Has no effect since it's empty","Applies maximum restrictions: disables scripts, forms, and other capabilities inside the iframe entirely","Only restricts CSS from loading","Sandbox with no value is invalid and ignored"],
+ answer:1, explain:"An empty sandbox attribute applies all available restrictions (no scripts, no form submission, no same-origin access, etc.); specific tokens like allow-scripts must be added to re-enable individual capabilities."},
+
+{q:"Which sandbox token specifically re-enables JavaScript execution inside a sandboxed iframe?",
+ options:["allow-same-origin","allow-scripts","allow-forms","allow-popups"],
+ answer:1, explain:"allow-scripts specifically permits JavaScript execution within an otherwise sandboxed iframe."},
+
+{q:"What is the effect of the allowfullscreen attribute on an <iframe>?",
+ options:["Automatically makes the iframe fullscreen on page load","Permits content inside the iframe (like an embedded video player) to request fullscreen mode via the Fullscreen API","Forces the entire page into fullscreen","Has no browser support anymore"],
+ answer:1, explain:"allowfullscreen permits embedded content to programmatically request fullscreen display, commonly needed for video players like YouTube embeds."},
+
+{q:"What's the correct way to make an <iframe> accessible to screen reader users regarding its purpose?",
+ options:["It's automatically accessible with no extra work needed","Provide a descriptive title attribute summarizing the embedded content's purpose","Use alt instead of title, like images","Iframes cannot be made accessible"],
+ answer:1, explain:"The title attribute on <iframe> is the standard way to give assistive technology users a meaningful description of the embedded frame's content/purpose."},
+
+{q:"What happens to a <canvas> element's content if JavaScript is disabled in the browser?",
+ options:["Canvas renders a default placeholder graphic","Canvas remains blank/empty since it relies entirely on script to draw anything, but any fallback content placed inside the tags is shown instead","The page fails to load entirely","Canvas automatically converts into an img tag"],
+ answer:1, explain:"With no JS, a <canvas> stays empty since drawing requires script execution; however, fallback content nested inside the canvas tags (for non-supporting/no-script cases) will display instead."},
+
+{q:"Which correctly describes getContext(\"2d\") versus getContext(\"webgl\") on <canvas>?",
+ options:["Both are identical rendering contexts with different names","2d provides a flat drawing API (paths, shapes, text, images); webgl provides a 3D/GPU-accelerated rendering context based on OpenGL ES","webgl is just a faster version of 2d with no functional differences","2d is deprecated in favor of webgl entirely"],
+ answer:1, explain:"The 2d context offers standard flat/vector-style drawing commands, while webgl exposes a lower-level, GPU-accelerated 3D graphics API."},
+
+{q:"What's the effect of setting width and height attributes directly on <canvas> vs. setting them via CSS?",
+ options:["No difference whatsoever in any case","HTML width/height attributes set the actual drawing surface resolution/coordinate system; CSS width/height only stretch/scale the rendered output, which can cause blurriness if mismatched","CSS sizing always takes priority for the coordinate system too","Canvas ignores CSS sizing entirely, always using only attributes"],
+ answer:1, explain:"The HTML attributes define canvas's internal pixel grid/coordinate space; using CSS alone to resize it just visually stretches that fixed-resolution bitmap, often causing blurry or distorted results."},
+
+{q:"Does an <object> tag require a closing tag even when it has no fallback content?",
+ options:["No, it can be self-closed like <img>","Yes — <object> is not a void element and always requires an explicit closing tag </object>","Only in XHTML documents","Depends on the embedded file type"],
+ answer:1, explain:"<object> is not in the void elements list; it always requires a proper closing tag, even if no fallback content is placed between the tags."},
+
+{q:"What is rendered if an <embed> tag's src points to a file type the browser has no plugin/support for?",
+ options:["Browser always crashes","Typically nothing is displayed or a small blank/broken placeholder appears, since embed has no native fallback content mechanism (unlike object)","Falls back automatically to a download prompt in all browsers","Converts into an iframe automatically"],
+ answer:1, explain:"Unlike <object>, which supports fallback content between its tags, <embed> has no equivalent fallback mechanism, so unsupported content typically renders as blank or a small broken plugin icon."}
+]
+
+];
+</script>
+<script>
+    let currentPart = 0;
+    let currentIndex = 0;
+    let score = 0;
+    let answered = false;
+    let bestScores = {}; // partIndex -> best score achieved
+
+    const menuScreen = document.getElementById("menuScreen");
+    const partList = document.getElementById("partList");
+    const progress = document.getElementById("progress");
+    const quizBox = document.getElementById("quizBox");
+    const resultBox = document.getElementById("resultBox");
+    const questionText = document.getElementById("questionText");
+    const optionsContainer = document.getElementById("optionsContainer");
+    const feedback = document.getElementById("feedback");
+    const explainText = document.getElementById("explainText");
+    const nextBtn = document.getElementById("nextBtn");
+    const scoreText = document.getElementById("scoreText");
+
+    function buildMenu() {
+        partList.innerHTML = "";
+        partTitles.forEach(function (title, index) {
+            const btn = document.createElement("button");
+            btn.className = "part-btn";
+            const best = bestScores[index];
+            const bestLabel = (best !== undefined) ? '<span class="p-score">Best: ' + best + '/30</span>' : '';
+            btn.innerHTML = '<span class="p-title">' + title + bestLabel + '</span>' +
+                             '<span class="p-sub">30 questions</span>';
+            btn.onclick = function () { startPart(index); };
+            partList.appendChild(btn);
+        });
+    }
+
+    function startPart(partIndex) {
+        currentPart = partIndex;
+        currentIndex = 0;
+        score = 0;
+
+        menuScreen.classList.add("hidden");
+        resultBox.style.display = "none";
+        progress.classList.remove("hidden");
+        quizBox.classList.remove("hidden");
+
+        loadQuestion();
+    }
+
+    function loadQuestion() {
+        answered = false;
+        feedback.textContent = "";
+        explainText.textContent = "";
+        nextBtn.style.display = "none";
+
+        const partQuestions = quizParts[currentPart];
+        const current = partQuestions[currentIndex];
+
+        progress.textContent = partTitles[currentPart] + " — Question " + (currentIndex + 1) + " of " + partQuestions.length + " — Score: " + score;
+        questionText.textContent = (currentIndex + 1) + ". " + current.q;
+
+        optionsContainer.innerHTML = "";
+        current.options.forEach(function (optionText, index) {
+            const btn = document.createElement("button");
+            btn.className = "option";
+            btn.textContent = String.fromCharCode(65 + index) + ") " + optionText;
+            btn.onclick = function () { selectAnswer(index); };
+            optionsContainer.appendChild(btn);
+        });
+    }
+
+    function selectAnswer(selectedIndex) {
+        if (answered) return;
+        answered = true;
+
+        const partQuestions = quizParts[currentPart];
+        const current = partQuestions[currentIndex];
+        const buttons = optionsContainer.querySelectorAll(".option");
+
+        buttons.forEach(function (btn, index) {
+            btn.onclick = null;
+            if (index === current.answer) {
+                btn.classList.add("correct");
+            } else if (index === selectedIndex) {
+                btn.classList.add("wrong");
+            }
+        });
+
+        if (selectedIndex === current.answer) {
+            score++;
+            feedback.textContent = "Correct!";
+            feedback.style.color = "green";
+        } else {
+            feedback.textContent = "Incorrect. The correct answer is: " + String.fromCharCode(65 + current.answer) + ") " + current.options[current.answer];
+            feedback.style.color = "#b00";
+        }
+
+        explainText.textContent = current.explain;
+
+        progress.textContent = partTitles[currentPart] + " — Question " + (currentIndex + 1) + " of " + partQuestions.length + " — Score: " + score;
+        nextBtn.style.display = "inline-block";
+        nextBtn.textContent = (currentIndex === partQuestions.length - 1) ? "See Results" : "Next Question";
+    }
+
+    function nextQuestion() {
+        currentIndex++;
+        const partQuestions = quizParts[currentPart];
+        if (currentIndex < partQuestions.length) {
+            loadQuestion();
+        } else {
+            showResults();
+        }
+    }
+
+    function showResults() {
+        quizBox.classList.add("hidden");
+        progress.classList.add("hidden");
+        resultBox.style.display = "block";
+
+        const partQuestions = quizParts[currentPart];
+        const percent = Math.round((score / partQuestions.length) * 100);
+        scoreText.textContent = "You scored " + score + " out of " + partQuestions.length + " (" + percent + "%) on " + partTitles[currentPart];
+
+        if (bestScores[currentPart] === undefined || score > bestScores[currentPart]) {
+            bestScores[currentPart] = score;
+        }
+    }
+
+    function restartPart() {
+        startPart(currentPart);
+    }
+
+    function backToMenu() {
+        quizBox.classList.add("hidden");
+        progress.classList.add("hidden");
+        resultBox.style.display = "none";
+        menuScreen.classList.remove("hidden");
+        buildMenu();
+    }
+
+    buildMenu();
+</script>
+
+</body>
+</html>
